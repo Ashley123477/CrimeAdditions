@@ -1,0 +1,290 @@
+{
+  "mods_directory": "C:\\Users\\Ashley\\curseforge\\minecraft\\Instances\\Calemi & Krays Organized Crime 1.21.1\\mods",
+  "matches": {
+    "appliedenergistics2-19.2.18.jar": {
+      "sha256": "df15a07f86ca1ca93aa66373f9d5d84dd3d4586631fceb38f4fbc85dad591e39",
+      "matching_paths": [
+        "data/ae2/recipe/matter_cannon/nuggets/sulfur.json"
+      ]
+    },
+    "create-1.21.1-6.0.10.jar": {
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+      "matching_paths": [
+        "data/create/recipe/crushing/compat/thermal/niter_ore.json",
+        "data/create/recipe/crushing/compat/thermal/sulfur_ore.json"
+      ]
+    },
+    "ImmersiveEngineering-1.21.1-12.4.2-194.jar": {
+      "sha256": "45942985a4a4aebf265b8e22a0c54a96208637471f36f2532ff5d4911322debc",
+      "matching_paths": [
+        "assets/immersiveengineering/models/item/dust_saltpeter.json",
+        "assets/immersiveengineering/models/item/dust_sulfur.json",
+        "data/c/tags/item/dusts/saltpeter.json",
+        "data/c/tags/item/dusts/sulfur.json",
+        "data/immersiveengineering/recipe/fertilizer/saltpeter.json",
+        "data/immersiveengineering/recipe/fertilizer/sulfur.json"
+      ]
+    },
+    "ImmersivePetroleum-1.21.1-4.5.0-39.jar": {
+      "sha256": "c1bfef3290dd8c2c68519155e395059766f5d258a52d5e08faf63eb627312e8b",
+      "matching_paths": [
+        "assets/immersivepetroleum/models/item/diesel_sulfur_bucket.json",
+        "data/c/tags/fluid/diesel_sulfur.json",
+        "data/immersivepetroleum/recipe/fuels/diesel_sulfur.json",
+        "data/immersivepetroleum/recipe/hydrotreater/sulfur_recovery.json"
+      ]
+    },
+    "Mekanism-1.21.1-10.7.19.85.jar": {
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+      "matching_paths": [
+        "assets/mekanism/models/item/dust_sulfur.json",
+        "assets/mekanism/models/item/sulfur_dioxide_bucket.json",
+        "assets/mekanism/models/item/sulfur_trioxide_bucket.json",
+        "assets/mekanism/models/item/sulfuric_acid_bucket.json",
+        "data/c/tags/fluid/sulfur_dioxide.json",
+        "data/c/tags/fluid/sulfur_trioxide.json",
+        "data/c/tags/fluid/sulfuric_acid.json",
+        "data/c/tags/item/buckets/sulfur_dioxide.json",
+        "data/c/tags/item/buckets/sulfur_trioxide.json",
+        "data/c/tags/item/buckets/sulfuric_acid.json",
+        "data/c/tags/item/dusts/sulfur.json",
+        "data/mekanism/recipe/sulfur_dye.json",
+        "data/mekanism/recipe/chemical_conversion/sulfur_to_sulfuric_acid.json",
+        "data/mekanism/recipe/chemical_infusing/sulfur_trioxide.json",
+        "data/mekanism/recipe/chemical_infusing/sulfuric_acid.json",
+        "data/mekanism/recipe/enriching/conversion/sulfur_to_gunpowder.json",
+        "data/mekanism/recipe/injecting/gunpowder_to_sulfur.json",
+        "data/mekanism/recipe/oxidizing/sulfur_dioxide.json",
+        "data/mekanism/recipe/processing/uranium/sulfuric_acid.json",
+        "data/mekanism/recipe/rotary/sulfur_dioxide.json",
+        "data/mekanism/recipe/rotary/sulfur_trioxide.json",
+        "data/mekanism/recipe/rotary/sulfuric_acid.json"
+      ]
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar": {
+      "sha256": "d57654258885a1a6a42bf0933ee2ff5e334098f8a9aaab86867207fe31dacdb7",
+      "matching_paths": [
+        "assets/moremekanismprocessing/models/item/clump_niter.json",
+        "assets/moremekanismprocessing/models/item/clump_sulfur.json",
+        "assets/moremekanismprocessing/models/item/crystal_niter.json",
+        "assets/moremekanismprocessing/models/item/crystal_sulfur.json",
+        "assets/moremekanismprocessing/models/item/dirty_dust_niter.json",
+        "assets/moremekanismprocessing/models/item/dirty_dust_sulfur.json",
+        "assets/moremekanismprocessing/models/item/dust_niter.json",
+        "assets/moremekanismprocessing/models/item/gem_niter.json",
+        "assets/moremekanismprocessing/models/item/shard_niter.json",
+        "assets/moremekanismprocessing/models/item/shard_sulfur.json",
+        "data/c/tags/item/clumps/niter.json",
+        "data/c/tags/item/clumps/sulfur.json",
+        "data/c/tags/item/crystals/niter.json",
+        "data/c/tags/item/crystals/sulfur.json",
+        "data/c/tags/item/dirty_dusts/niter.json",
+        "data/c/tags/item/dirty_dusts/sulfur.json",
+        "data/c/tags/item/dusts/niter.json",
+        "data/c/tags/item/dusts/sulfur.json",
+        "data/c/tags/item/gems/niter.json",
+        "data/c/tags/item/ores/niter.json",
+        "data/c/tags/item/ores/sulfur.json",
+        "data/c/tags/item/shards/niter.json",
+        "data/c/tags/item/shards/sulfur.json",
+        "data/moremekanismprocessing/recipe/processing/niter/clump/from_ore.json",
+        "data/moremekanismprocessing/recipe/processing/niter/clump/from_shard.json",
+        "data/moremekanismprocessing/recipe/processing/niter/crystal/from_slurry.json",
+        "data/moremekanismprocessing/recipe/processing/niter/dirty_dust/from_clump.json",
+        "data/moremekanismprocessing/recipe/processing/niter/dust/from_dirty_dust.json",
+        "data/moremekanismprocessing/recipe/processing/niter/dust/from_gem.json",
+        "data/moremekanismprocessing/recipe/processing/niter/gem/from_dust.json",
+        "data/moremekanismprocessing/recipe/processing/niter/gem/from_ore.json",
+        "data/moremekanismprocessing/recipe/processing/niter/shard/from_crystal.json",
+        "data/moremekanismprocessing/recipe/processing/niter/shard/from_ore.json",
+        "data/moremekanismprocessing/recipe/processing/niter/slurry/clean.json",
+        "data/moremekanismprocessing/recipe/processing/niter/slurry/dirty/ore.json",
+        "data/moremekanismprocessing/recipe/processing/sulfur/clump/from_ore.json",
+        "data/moremekanismprocessing/recipe/processing/sulfur/clump/from_shard.json",
+        "data/moremekanismprocessing/recipe/processing/sulfur/crystal/from_slurry.json",
+        "data/moremekanismprocessing/recipe/processing/sulfur/dirty_dust/from_clump.json",
+        "data/moremekanismprocessing/recipe/processing/sulfur/dust/from_dirty_dust.json",
+        "data/moremekanismprocessing/recipe/processing/sulfur/dust/from_ore.json",
+        "data/moremekanismprocessing/recipe/processing/sulfur/shard/from_crystal.json",
+        "data/moremekanismprocessing/recipe/processing/sulfur/shard/from_ore.json",
+        "data/moremekanismprocessing/recipe/processing/sulfur/slurry/clean.json",
+        "data/moremekanismprocessing/recipe/processing/sulfur/slurry/dirty/ore.json"
+      ]
+    },
+    "niftyblocks-1.35.6-1.21.1-neoforge.jar": {
+      "sha256": "e594449ac6ddcd8ebb128fbc61745e86067431bb1697ba3e1f1d4df553fd7f67",
+      "matching_paths": [
+        "assets/nifty/models/item/block_sulfur.json",
+        "assets/nifty/models/item/ore_sulfur.json",
+        "assets/nifty/models/item/sulfur.json",
+        "assets/nifty/models/item/sulfur_ore.json",
+        "data/nifty/loot_table/blocks/sulfur_ore.json",
+        "data/nifty/neoforge/biome_modifier/sulfur_ore.json",
+        "data/nifty/recipe/gunpowder_from_sulfur.json",
+        "data/nifty/worldgen/configured_feature/sulfur_ore.json",
+        "data/nifty/worldgen/placed_feature/sulfur_ore_placed.json"
+      ]
+    },
+    "supplementaries-1.21.1-3.9.9-neoforge.jar": {
+      "sha256": "d6876ad959d0da4bab0ba182839a0af0e38ef3571345e5e7aea0be572f958e05",
+      "matching_paths": [
+        "data/c/tags/item/tools/igniter.json"
+      ]
+    }
+  },
+  "verified_json": {
+    "ImmersiveEngineering-1.21.1-12.4.2-194.jar!/data/c/tags/item/dusts/saltpeter.json": {
+      "values": [
+        "immersiveengineering:dust_saltpeter"
+      ]
+    },
+    "ImmersiveEngineering-1.21.1-12.4.2-194.jar!/data/c/tags/item/dusts/sulfur.json": {
+      "values": [
+        "immersiveengineering:dust_sulfur"
+      ]
+    },
+    "Mekanism-1.21.1-10.7.19.85.jar!/data/c/tags/item/buckets/sulfur_dioxide.json": {
+      "values": [
+        "mekanism:sulfur_dioxide_bucket"
+      ]
+    },
+    "Mekanism-1.21.1-10.7.19.85.jar!/data/c/tags/item/buckets/sulfur_trioxide.json": {
+      "values": [
+        "mekanism:sulfur_trioxide_bucket"
+      ]
+    },
+    "Mekanism-1.21.1-10.7.19.85.jar!/data/c/tags/item/buckets/sulfuric_acid.json": {
+      "values": [
+        "mekanism:sulfuric_acid_bucket"
+      ]
+    },
+    "Mekanism-1.21.1-10.7.19.85.jar!/data/c/tags/item/dusts/sulfur.json": {
+      "values": [
+        "mekanism:dust_sulfur"
+      ]
+    },
+    "Mekanism-1.21.1-10.7.19.85.jar!/data/mekanism/recipe/oxidizing/sulfur_dioxide.json": {
+      "type": "mekanism:oxidizing",
+      "input": {
+        "count": 1,
+        "tag": "c:dusts/sulfur"
+      },
+      "output": {
+        "amount": 100,
+        "id": "mekanism:sulfur_dioxide"
+      }
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/clumps/niter.json": {
+      "values": [
+        {
+          "id": "moremekanismprocessing:clump_niter",
+          "required": false
+        }
+      ]
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/clumps/sulfur.json": {
+      "values": [
+        {
+          "id": "moremekanismprocessing:clump_sulfur",
+          "required": false
+        }
+      ]
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/crystals/niter.json": {
+      "values": [
+        {
+          "id": "moremekanismprocessing:crystal_niter",
+          "required": false
+        }
+      ]
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/crystals/sulfur.json": {
+      "values": [
+        {
+          "id": "moremekanismprocessing:crystal_sulfur",
+          "required": false
+        }
+      ]
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/dirty_dusts/niter.json": {
+      "values": [
+        {
+          "id": "moremekanismprocessing:dirty_dust_niter",
+          "required": false
+        }
+      ]
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/dirty_dusts/sulfur.json": {
+      "values": [
+        {
+          "id": "moremekanismprocessing:dirty_dust_sulfur",
+          "required": false
+        }
+      ]
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/dusts/niter.json": {
+      "values": [
+        {
+          "id": "moremekanismprocessing:dust_niter",
+          "required": false
+        }
+      ]
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/dusts/sulfur.json": {
+      "values": [
+        {
+          "id": "mekanism:dust_sulfur",
+          "required": false
+        }
+      ]
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/gems/niter.json": {
+      "values": [
+        {
+          "id": "moremekanismprocessing:gem_niter",
+          "required": false
+        }
+      ]
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/ores/niter.json": {
+      "values": []
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/ores/sulfur.json": {
+      "values": []
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/shards/niter.json": {
+      "values": [
+        {
+          "id": "moremekanismprocessing:shard_niter",
+          "required": false
+        }
+      ]
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/c/tags/item/shards/sulfur.json": {
+      "values": [
+        {
+          "id": "moremekanismprocessing:shard_sulfur",
+          "required": false
+        }
+      ]
+    },
+    "MoreMekanismProcessing-1.21.1-6.8.jar!/data/moremekanismprocessing/recipe/processing/niter/dust/from_gem.json": {
+      "neoforge:conditions": [
+        {
+          "type": "moremekanismprocessing:processing_level",
+          "materialType": "niter",
+          "requireLevel": 2
+        }
+      ],
+      "type": "moremekanismprocessing:tag_crushing",
+      "input": {
+        "count": 1,
+        "tag": "c:gems/niter"
+      },
+      "output": {
+        "count": 1,
+        "tag": "c:dusts/niter"
+      }
+    }
+  }
+}

@@ -1,0 +1,1115 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_town_of_yesteryear"
+	group: "3548E6591A580400"
+	id: "4A6160B1BB129669"
+	images: [ ]
+	order_index: 5
+	quest_links: [
+		{
+			id: "3B7B6EE62CCED0A4"
+			linked_quest: "6BF5DCE02F72A10A"
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "005560C816A0FD6F"
+			linked_quest: "1AA7DF4621894469"
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			id: "3B32E69D6E8728BF"
+			linked_quest: "532061609AF4C382"
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			id: "32157B2C4D555739"
+			linked_quest: "4D03F1CEAA6DB6E1"
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			id: "268A38A177EF5893"
+			linked_quest: "57BEEE191C626AF3"
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			id: "29B50D6DD60F833F"
+			linked_quest: "5CC548D05ECA7AD1"
+			x: 2.5d
+			y: 9.0d
+		}
+		{
+			id: "68DA394187E57383"
+			linked_quest: "00746C047612C352"
+			x: 2.5d
+			y: 10.5d
+		}
+		{
+			id: "6512080E32059FD9"
+			linked_quest: "54DCA32702615524"
+			size: 0.6d
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			id: "29E3B913499A3983"
+			linked_quest: "0992218D6EEBF495"
+			size: 0.6d
+			x: 12.5d
+			y: 0.5d
+		}
+		{
+			id: "749EE5B1F7EEFB3A"
+			linked_quest: "0992218D6EEBF495"
+			size: 0.6d
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			id: "525F74C747E2661E"
+			linked_quest: "73ABA6AE5048B561"
+			size: 0.6d
+			x: 3.5d
+			y: 5.0d
+		}
+		{
+			id: "589081641D96B17C"
+			linked_quest: "4AB7CC3CBEA2463F"
+			size: 0.6d
+			x: 13.5d
+			y: 0.5d
+		}
+		{
+			id: "63A8BACC17A194D5"
+			linked_quest: "7DD6986DE92C45AA"
+			size: 0.6d
+			x: 3.5d
+			y: 3.5d
+		}
+	]
+	quests: [
+		{
+			id: "53FFFC7A18D33EEE"
+			rewards: [{
+				id: "1FBD1FBF839BFA59"
+				item: {
+					count: 1
+					id: "ceconomy:cheap_money_bag"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "0BC27BA606143771"
+				ignore_dimension: false
+				position: [I;
+					712
+					-500
+					27
+				]
+				size: [I;
+					300
+					1000
+					135
+				]
+				type: "location"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"53FFFC7A18D33EEE"
+				"6BF5DCE02F72A10A"
+				"1AA7DF4621894469"
+				"4D03F1CEAA6DB6E1"
+				"57BEEE191C626AF3"
+				"5CC548D05ECA7AD1"
+				"00746C047612C352"
+			]
+			icon: {
+				id: "calemicrime:heroin"
+			}
+			id: "7A6C6708954B7F64"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "5672D69D70EC6694"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A6C6708954B7F64"]
+			id: "6094DD965D950635"
+			tasks: [{
+				count: 5L
+				id: "2A49AD7612E984F1"
+				item: { count: 1, id: "minecraft:poppy" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2A6EEACBA8E9E608"
+				"7492B7819DEFAADD"
+			]
+			icon: {
+				id: "mekanism:sulfur_trioxide_bucket"
+			}
+			id: "7258E68DF6E109D4"
+			tasks: [{
+				id: "19AD4D4B16ABE7FB"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6094DD965D950635"]
+			icon: {
+				id: "calemicrime:morphine_bucket"
+			}
+			id: "1463F407CF43E25B"
+			tasks: [{
+				id: "131387882667D2EB"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6DD29999260D32C5"]
+			icon: {
+				id: "mekanism:sulfuric_acid_bucket"
+			}
+			id: "3A8DE525923489AB"
+			tasks: [{
+				id: "474E8D08A5EEB4A4"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A8DE525923489AB"]
+			icon: {
+				id: "mekanism:hydrofluoric_acid_bucket"
+			}
+			id: "55B7068443565EB1"
+			tasks: [{
+				id: "17BD646CDA69CB55"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"55B7068443565EB1"
+				"1463F407CF43E25B"
+			]
+			id: "25443C167E6DD92E"
+			tasks: [{
+				id: "75AE0039BB0B6244"
+				item: { count: 1, id: "calemicrime:heroin" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A6C6708954B7F64"]
+			id: "3C39274460CEEFD7"
+			tasks: [{
+				id: "033164B179E282B4"
+				item: { count: 1, id: "calemicrime:bag" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"25443C167E6DD92E"
+				"3C39274460CEEFD7"
+			]
+			id: "148470F26B45EC2D"
+			tasks: [{
+				id: "5900228EAA24B2B6"
+				item: { count: 1, id: "calemicrime:teenth_of_heroin" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["148470F26B45EC2D"]
+			icon: {
+				id: "ceconomy:trading_post"
+			}
+			id: "6589CDC777496358"
+			rewards: [{
+				id: "33B6C59BA80D0634"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Pool: "cosmetic"
+						}
+					}
+					count: 1
+					id: "calemicrime:loot_box"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "5A6D40DC01DC0F42"
+				item: { count: 1, id: "calemicrime:teenth_of_heroin" }
+				type: "calemicrime:sell"
+			}]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53FFFC7A18D33EEE"]
+			id: "13C9C138DAA56853"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "43139C3279E786DF"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13C9C138DAA56853"]
+			id: "6DDB0CEA1F94A5C4"
+			tasks: [{
+				id: "0B64E619676B0780"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DDB0CEA1F94A5C4"]
+			id: "1E2C6C40DA75D80D"
+			min_required_dependencies: 1
+			tasks: [{
+				id: "4B5487FBE65C1C4E"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E2C6C40DA75D80D"]
+			id: "01991BE55F050960"
+			min_required_dependencies: 1
+			tasks: [{
+				id: "360A363377F93575"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01991BE55F050960"]
+			id: "5F176DF2F31C6579"
+			min_required_dependencies: 1
+			progression_mode: "linear"
+			tasks: [{
+				id: "23A1FE12294BE489"
+				type: "checkmark"
+			}]
+			x: -13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F176DF2F31C6579"]
+			id: "63F309F062AF7C42"
+			rewards: [{
+				id: "7A07F90E67E78A22"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Pool: "cosmetic"
+						}
+					}
+					count: 1
+					id: "calemicrime:loot_box"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "5B296EA5A0A49656"
+				type: "checkmark"
+			}]
+			x: -17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2FB32E5BB778AEE8"]
+			hide_until_deps_visible: true
+			id: "516D3E35C7F71CA7"
+			rewards: [{
+				auto: "enabled"
+				id: "649A5B929D84DF13"
+				type: "custom"
+			}]
+			tasks: [{
+				icon: {
+					id: "supplementaries:speaker_block"
+				}
+				id: "35649B6945602D6A"
+				type: "custom"
+			}]
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["516D3E35C7F71CA7"]
+			hide_until_deps_visible: true
+			id: "166BCD073984C1B6"
+			tasks: [{
+				icon: {
+					id: "supplementaries:speaker_block"
+				}
+				id: "041AEE0130B3507B"
+				type: "custom"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["166BCD073984C1B6"]
+			hide_until_deps_visible: true
+			id: "72BC0E8400BF4D13"
+			rewards: [{
+				auto: "invisible"
+				id: "0447B090EA50A995"
+				type: "custom"
+			}]
+			tasks: [{
+				id: "6ADB20187A4DD346"
+				item: { components: { "minecraft:custom_name": "\"Ginger\"" }, count: 1, id: "moa_toys:p_gato_calico" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["72BC0E8400BF4D13"]
+			hide_until_deps_visible: true
+			id: "3D2AAC3BB63AB983"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2140326377206D9F"
+					item: {
+						components: {
+							"minecraft:written_book_content": {
+								author: "The Veiled One"
+								generation: 3
+								pages: [
+									{
+										raw: "\"Seek thee within the shadowed tome, where whispers of forgotten hours dwell. Amidst the eldritch script of yore, find solace in the depths of arcane knowledge.\\n \""
+									}
+									{
+										raw: "\"Let your eyes dance with the stars and the sun, for the heavens hold secrets untold. The northern star will guide your way.\""
+									}
+									{
+										raw: "\"In the chamber of eternity, 'neath the cloak of shadows, the letter \\\"R\\\" shall guard the gateway to the temple of the eclipsed enigma. Whence the hands of the clock align, and the pendulum swings true, the key to reshape time's very fabric shall be revealed.\""
+									}
+									{
+										raw: "\"Beware, for the abyss may swallow the foolhardy. Yet for the seeker of ascendance, the enigma awaits, and the enigma beckons.\""
+									}
+								]
+								title: {
+									raw: "Enigmatic Tome"
+								}
+							}
+						}
+						count: 1
+						id: "minecraft:written_book"
+					}
+					only_one: true
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "0C245F5D42524CCA"
+					type: "custom"
+				}
+			]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "1C70E83281AD5D80"
+				ignore_dimension: false
+				position: [I;
+					853
+					78
+					50
+				]
+				size: [I;
+					3
+					2
+					3
+				]
+				type: "location"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3D2AAC3BB63AB983"]
+			hide_until_deps_visible: true
+			id: "27C368EF5B7BA972"
+			rewards: [{
+				id: "40FCD36FCAF38DF6"
+				type: "custom"
+			}]
+			tasks: [{
+				icon: {
+					id: "supplementaries:speaker_block"
+				}
+				id: "2B4D211A95F3EBB7"
+				type: "custom"
+			}]
+			x: 7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["27C368EF5B7BA972"]
+			hide_until_deps_visible: true
+			id: "67F486795DC62861"
+			rewards: [{
+				auto: "enabled"
+				id: "0C03086449D3D60A"
+				type: "custom"
+			}]
+			tasks: [{
+				id: "162A45EB806CA260"
+				item: { components: { "minecraft:written_book_content": { author: "Tina Ravenscroft", pages: [{ raw: "{\"bold\":true,\"color\":\"light_purple\",\"italic\":true,\"text\":\"This dirt bag got me the candy. Translate the stupid book for them. By the way pop pop, I want more cookies from the store!!!\"}" }], title: { raw: "Notebook" } } }, count: 1, id: "minecraft:written_book" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["67F486795DC62861"]
+			hide_until_deps_visible: true
+			icon: {
+				id: "supplementaries:speaker_block"
+			}
+			id: "39CC7CFA5FBE7FDD"
+			rewards: [{
+				icon: {
+					id: "neoncraft:r_red"
+				}
+				id: "6A9C6E8E9BC7D960"
+				type: "custom"
+			}]
+			tasks: [{
+				icon: {
+					id: "supplementaries:speaker_block"
+				}
+				id: "7C72D74A9E76606D"
+				type: "custom"
+			}]
+			x: 10.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["39CC7CFA5FBE7FDD"]
+			hide_until_deps_visible: true
+			id: "6397891CE2A2EB3F"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "2E81CA653DF120FC"
+				ignore_dimension: false
+				position: [I;
+					716
+					133
+					-49
+				]
+				size: [I;
+					1
+					1
+					1
+				]
+				type: "location"
+			}]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6397891CE2A2EB3F"]
+			hide_until_deps_visible: true
+			id: "48F0669EA2BEC202"
+			rewards: [{
+				auto: "enabled"
+				id: "5B65A2287E05D453"
+				type: "custom"
+			}]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:pointed_dripstone"
+				}
+				id: "77668CFB4EFCF9ED"
+				ignore_dimension: false
+				position: [I;
+					714
+					58
+					-36
+				]
+				size: [I;
+					1
+					1
+					1
+				]
+				type: "location"
+			}]
+			x: 13.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["48F0669EA2BEC202"]
+			hide_until_deps_visible: true
+			id: "3045DA47E75A059E"
+			rewards: [
+				{
+					auto: "enabled"
+					icon: {
+						id: "simplehats:bigbrain"
+					}
+					id: "1D96FA3BE0E8C8F2"
+					type: "custom"
+				}
+				{
+					auto: "enabled"
+					id: "270D33F6CC595B53"
+					item: {
+						components: {
+							"minecraft:written_book_content": {
+								author: "Susan McSpell"
+								generation: 3
+								pages: [
+									{
+										raw: "{\"extra\":[{\"bold\":true,\"text\":\"Journal Entry\"},{\"bold\":false,\"color\":\"white\",\"italic\":false,\"obfuscated\":false,\"strikethrough\":false,\"text\":\":\\nI have ventured deep into this cave. My equipment has led me here to the epicenter of the earthquakes. I have found a lot of traps and interesting things about this tunnel. \",\"underlined\":false}],\"text\":\"\"}"
+									}
+									{
+										raw: "{\"extra\":[\"I am writing this entry and leaving it behind with the intention of helping others find their way. After many days down here I have finally figured a way to cross the strange hallway. \",{\"bold\":true,\"text\":\"Look up\"},{\"bold\":false,\"color\":\"white\",\"italic\":false,\"obfuscated\":false,\"strikethrough\":false,\"text\":\" and it shall guide your way. \",\"underlined\":false}],\"text\":\"\"}"
+									}
+									{
+										raw: "{\"extra\":[\"I have decided to venture deeper. I have noticed a common pattern. \",{\"bold\":true,\"color\":\"dark_purple\",\"italic\":true,\"text\":\"Purple\"},{\"bold\":false,\"color\":\"white\",\"italic\":false,\"obfuscated\":false,\"strikethrough\":false,\"text\":\" and \",\"underlined\":false},{\"bold\":true,\"italic\":true,\"text\":\"Black\"},{\"bold\":false,\"color\":\"white\",\"italic\":false,\"obfuscated\":false,\"strikethrough\":false,\"text\":\". I fear the worst is yet to come. The Professor warned me about these colors years ago. They follow these anomalies. \",\"underlined\":false}],\"text\":\"\"}"
+									}
+									{
+										raw: "\"If you are reading this, I may not be alive anymore. Please continue my research into timeline theory. I know my research is correct on assuming their are infinite timelines out there with multiple convergence anomalies. I just can't prove it yet. \""
+									}
+								]
+								title: {
+									raw: "Journal"
+								}
+							}
+						}
+						count: 1
+						id: "minecraft:written_book"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "moa_science:lupa"
+				}
+				id: "7543A11CEBE6A414"
+				ignore_dimension: false
+				position: [I;
+					671
+					68
+					-89
+				]
+				size: [I;
+					1
+					1
+					1
+				]
+				type: "location"
+			}]
+			x: 15.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3045DA47E75A059E"]
+			hide_until_deps_visible: true
+			id: "1C07DD6755A4DB6A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/minecraft:tp @p 713 23 -41"
+					id: "51F5B0EF8D498A8B"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:effect give @p blindness"
+					id: "52BFC3CEA4501EF7"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:playsound quark:block.monster_box.growl ambient @p"
+					id: "31A381E7A1ABF7C1"
+					type: "command"
+				}
+			]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "architects_palette:unobtanium_block"
+				}
+				id: "05D1978267DDADB8"
+				ignore_dimension: false
+				position: [I;
+					711
+					15
+					-36
+				]
+				size: [I;
+					1
+					1
+					1
+				]
+				type: "location"
+			}]
+			x: 16.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1C07DD6755A4DB6A"]
+			id: "24DC14CB8A51C014"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/minecraft:tp @p 694 29 -40"
+					id: "083D3CDB8EAB4B18"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:effect give @p blindness"
+					id: "37F37EAF65452187"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:playsound quark:block.monster_box.growl player @p"
+					id: "627BF4A70AE5141B"
+					type: "command"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "supplementaries:speaker_block"
+				}
+				id: "4CC42D52283BC137"
+				type: "custom"
+			}]
+			x: 18.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["24DC14CB8A51C014"]
+			hide_until_deps_visible: true
+			id: "79CB9044BFE6A436"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				command: "/minecraft:tp @p 689 43 -41"
+				id: "1CE119A29E18F688"
+				type: "command"
+			}]
+			tasks: [{
+				icon: {
+					id: "supplementaries:speaker_block"
+				}
+				id: "7FE94A40255A72C5"
+				type: "custom"
+			}]
+			x: 19.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["79CB9044BFE6A436"]
+			hide_text_until_complete: true
+			hide_until_deps_visible: true
+			id: "7DDFA1DE4575D604"
+			invisible: true
+			rewards: [
+				{
+					auto: "enabled"
+					icon: {
+						id: "minecraft:bone_block"
+					}
+					id: "0E6A8B2D47013918"
+					type: "custom"
+				}
+				{
+					auto: "enabled"
+					id: "6B347206C9D4A960"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"dark_gray\",\"italic\":false,\"text\":\"Theobalds Remains\"}"
+							"minecraft:lore": ["{\"color\":\"#333333\",\"italic\":false,\"text\":\"These are the charred ashes of Theobald\"}"]
+						}
+						count: 1
+						id: "minecraft:bone_block"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:tp @p 420 80 223"
+					id: "0845B2917C1ACE60"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:effect give @p blindness"
+					id: "7DCE0FEA74F2D1A1"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:playsound quark:block.monster_box.growl player @p"
+					id: "48989EC2130DFCBB"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/scoreboard players set @p Frej 1"
+					id: "1CCF28FF16AAF69C"
+					type: "command"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "supplementaries:speaker_block"
+				}
+				id: "367DDC7015146DDA"
+				type: "custom"
+			}]
+			x: 21.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7DDFA1DE4575D604"]
+			id: "419B1EE3E7425D87"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/minecraft:tp @p 715 15 -47"
+					id: "07A5C84F4D8C1867"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:playsound quark:block.monster_box.growl player @p"
+					id: "419381241CED3D53"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:playsound minecraft:entity.lightning_bolt.thunder player @p ^ ^ ^ 1 .01"
+					id: "01937941FD671411"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:effect give @p cgm:blinded 5"
+					id: "5700673FA820AE34"
+					type: "command"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "manyideas_halloween:gravestone"
+				}
+				id: "75085AF8500E376D"
+				type: "custom"
+			}]
+			x: 22.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["419B1EE3E7425D87"]
+			id: "354050B5CC506E73"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/minecraft:tp @p 420 80 223"
+					id: "000ACA583E1ACDC6"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:playsound quark:block.monster_box.growl player @p"
+					id: "15292E8180598E58"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:effect give @p cgm:blinded 5"
+					id: "1FDF6490597AE513"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/scoreboard players set @p Frej 2"
+					id: "5B64B38B27C85E09"
+					type: "command"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "neoncraft:f_magenta"
+				}
+				id: "63A0AD5C4E915C7F"
+				secret: true
+				type: "custom"
+			}]
+			x: 24.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["354050B5CC506E73"]
+			hide_text_until_complete: true
+			hide_until_deps_visible: true
+			id: "4C86B2E3F72302CA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/scoreboard players set @p Frej 3"
+					id: "18A4B3E65EB3AD40"
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					icon: {
+						id: "minecraft:iron_door"
+					}
+					id: "710CFBDE299ED1A7"
+					type: "custom"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "neoncraft:d_lime"
+				}
+				id: "5476B7A6251AB1E9"
+				type: "custom"
+			}]
+			x: 25.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4C86B2E3F72302CA"]
+			hide_text_until_complete: true
+			hide_until_deps_visible: true
+			id: "3CFE7C7E71B97A63"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.timelineunknown"
+					id: "4E8AA16731F8F966"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on completing Part 1 of the Timeline Quest Series and getting the Timeline Unknown Tag! Check back here soon for Part 2!"
+					id: "0A0CED7D36A03ADE"
+					type: "command"
+				}
+				{
+					id: "7FB61A6B95A74C1F"
+					item: {
+						components: {
+							"minecraft:custom_data": {
+								Pool: "cosmetic"
+							}
+						}
+						count: 1
+						id: "calemicrime:loot_box"
+					}
+					type: "item"
+				}
+				{
+					id: "1285E7049A66F74A"
+					item: {
+						components: {
+							"minecraft:custom_data": {
+								Pool: "cape"
+							}
+						}
+						count: 1
+						id: "calemicrime:loot_box"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "moa_science:calculadora"
+				}
+				id: "4229AB272A23ABE8"
+				ignore_dimension: false
+				position: [I;
+					802
+					-43
+					-896
+				]
+				size: [I;
+					1
+					1
+					1
+				]
+				type: "location"
+			}]
+			x: 27.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["53FFFC7A18D33EEE"]
+			id: "2FB32E5BB778AEE8"
+			rewards: [{
+				auto: "enabled"
+				id: "2F876FDF8DA840EA"
+				type: "custom"
+			}]
+			tasks: [{
+				icon: {
+					id: "supplementaries:speaker_block"
+				}
+				id: "0BEFD1879A2EA9ED"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"39A72062B73FF728"
+				"7258E68DF6E109D4"
+			]
+			icon: {
+				id: "mekanism:sulfuric_acid_bucket"
+			}
+			id: "6DD29999260D32C5"
+			tasks: [{
+				id: "6483DBE0160978B3"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7A6C6708954B7F64"]
+			icon: {
+				id: "mekanism:steam_bucket"
+			}
+			id: "39A72062B73FF728"
+			tasks: [{
+				id: "22DCEE9A71F66044"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["35ED588C7A060C55"]
+			icon: {
+				id: "mekanism:sulfur_dioxide_bucket"
+			}
+			id: "2A6EEACBA8E9E608"
+			tasks: [{
+				id: "1BBC349E1D8BAA2D"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A6C6708954B7F64"]
+			icon: {
+				id: "mekanism:oxygen_bucket"
+			}
+			id: "7492B7819DEFAADD"
+			tasks: [{
+				id: "40D40E1E5A100120"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7A6C6708954B7F64"]
+			icon: {
+				id: "crimeadditions:sulfur"
+			}
+			id: "35ED588C7A060C55"
+			tasks: [{
+				id: "674C454E36417766"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "0E0764FDF653AC25"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Emerald Acres Mine\", x:-287, y:88, z:-331, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "1A6DAC062BCA9035"
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 0.5d
+			tasks: [{
+				id: "1F087D5C90BCDDE7"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+	]
+}

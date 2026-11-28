@@ -1,0 +1,29 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ashley.crimeadditions.compat.dupes",
+  "plugin": "com.ashley.crimeadditions.compat.dupes.DuplicationMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "WorkbenchTransferMixin",
+    "AssemblerRemainderMixin",
+    "CardboardBoxMixin",
+    "QuiverStackLimitMixin",
+    "StackedQuiverMixin",
+    "ChippedSelectionMixin",
+    "ChippedDestructionMixin",
+    "ChargingStationMixin",
+    "DrawerUpgradeCountMixin",
+    "CoverRemovalMixin",
+    "PulleyFundingMixin",
+    "RepackagerRecipeMixin",
+    "BlueprintRefundMixin",
+    "SchematicComponentsMixin",
+    "CookingContainerMixin",
+    "PackageQueueMixin",
+    "AccumulatorSymmetryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

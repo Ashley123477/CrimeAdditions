@@ -1,0 +1,249 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "side_quests"
+	group: "5991ECA3A88831CC"
+	icon: {
+		id: "create:clipboard"
+	}
+	id: "30989589001B82EB"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5A86D70F86E03F20"
+			tasks: [{
+				count: 99999999999999L
+				icon: {
+					id: "calemicrime:teenth_of_meth"
+				}
+				id: "2B12EDE83998FBF9"
+				item: { count: 1, id: "calemicrime:teenth_of_meth" }
+				type: "calemicrime:sell"
+			}]
+			x: -5.5d
+			y: -5.0d
+		}
+		{
+			id: "3913851DD1B89670"
+			tasks: [{
+				count: 99999999999999L
+				icon: {
+					id: "calemicrime:teenth_of_biker_meth"
+				}
+				id: "10A3229123E95CEB"
+				item: { count: 1, id: "calemicrime:teenth_of_biker_meth" }
+				type: "calemicrime:sell"
+			}]
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			id: "33C013EDC8BA601A"
+			tasks: [{
+				count: 99999999999999L
+				icon: {
+					id: "calemicrime:teenth_of_kush"
+				}
+				id: "7C64E33A52794006"
+				item: { count: 1, id: "calemicrime:teenth_of_kush" }
+				type: "calemicrime:sell"
+			}]
+			x: -6.5d
+			y: -4.0d
+		}
+		{
+			id: "3BCA304B9D0D8498"
+			tasks: [{
+				count: 99999999999999L
+				icon: {
+					id: "calemicrime:teenth_of_heroin"
+				}
+				id: "503C91D84C3323DE"
+				item: { count: 1, id: "calemicrime:teenth_of_heroin" }
+				type: "calemicrime:sell"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			id: "721F32D200BCECB6"
+			tasks: [{
+				count: 99999999999999L
+				icon: {
+					id: "calemicrime:teenth_of_black_tar_heroin"
+				}
+				id: "7A850276C44707D4"
+				item: { count: 1, id: "calemicrime:teenth_of_black_tar_heroin" }
+				type: "calemicrime:sell"
+			}]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			id: "238FDD3D22C54C56"
+			tasks: [{
+				count: 99999999999999L
+				icon: {
+					id: "calemicrime:teenth_of_cocaine"
+				}
+				id: "2A9A51BE7647A4FE"
+				item: { count: 1, id: "calemicrime:teenth_of_cocaine" }
+				type: "calemicrime:sell"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			id: "2BE7A5B721894F0F"
+			tasks: [{
+				count: 99999999999999L
+				icon: {
+					id: "calemicrime:ketamine"
+				}
+				id: "10DC6D71151E68D2"
+				item: { count: 1, id: "calemicrime:ketamine" }
+				type: "calemicrime:sell"
+			}]
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			id: "53ADF37AF6D63269"
+			tasks: [{
+				count: 99999999999999L
+				icon: {
+					id: "calemicrime:bag"
+				}
+				id: "02E57113BC934F4E"
+				item: { count: 1, id: "calemicrime:bag" }
+				type: "calemicrime:buy"
+			}]
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			id: "060DF06F9D3B2CB1"
+			tasks: [{
+				count: 99999999999999L
+				icon: {
+					id: "calemicrime:psilocybin_mushroom"
+				}
+				id: "70E6561BDAFF9A5B"
+				item: { count: 1, id: "calemicrime:psilocybin_mushroom" }
+				type: "calemicrime:sell"
+			}]
+			x: -4.5d
+			y: -4.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:teenth_of_taniun"
+			}
+			id: "26A755E5C3486224"
+			tasks: [{
+				count: 99999999999999L
+				icon: {
+					id: "calemicrime:teenth_of_taniun"
+				}
+				id: "749281EBDE143D57"
+				item: { count: 1, id: "calemicrime:teenth_of_taniun" }
+				type: "calemicrime:sell"
+			}]
+			x: -6.5d
+			y: -5.0d
+		}
+		{
+			id: "2110FCBD08428929"
+			tasks: [{
+				count: 99999999999999L
+				icon: {
+					id: "calemicrime:lsd"
+				}
+				id: "584A576886115D4A"
+				item: { count: 1, id: "calemicrime:lsd" }
+				type: "calemicrime:sell"
+			}]
+			x: -5.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"4A0D7C844EA23627"
+				"5F022F14A6CF6D36"
+				"2E6F664AEC4D8419"
+				"4CF7A79D97666FE1"
+				"0D64015A6F873C41"
+				"6D6843A9D8063F33"
+				"4A6160B1BB129669"
+				"730B39935B234EDA"
+				"68384A03B5FB2186"
+				"7788576FB67D21A7"
+				"6C97248ED34540CB"
+				"05FBD1C150A2E108"
+				"363BF15330FF44BA"
+			]
+			icon: {
+				id: "simplehats:questbook"
+			}
+			id: "2E12F7130CB93416"
+			rewards: [
+				{
+					id: "10768A7335214ACD"
+					item: {
+						count: 1
+						id: "simplehats:questbook"
+					}
+					type: "item"
+				}
+				{
+					id: "1B17CBDAD16C67C5"
+					item: {
+						components: {
+							"ceconomy:wallet_currency": 250000L
+						}
+						count: 1
+						id: "ceconomy:wallet"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				elapsedTime: 1L
+				gameTime: "auto"
+				id: "06299879B1F9EBB6"
+				type: "questsadditions:time"
+			}]
+			x: -10.0d
+			y: -3.0d
+		}
+		{
+			id: "30553AA26CDCC7D2"
+			tasks: [{
+				id: "592C3705E1DF262F"
+				stat: "minecraft:player_kills"
+				type: "stat"
+				value: 276447231
+			}]
+			x: -6.5d
+			y: -1.0d
+		}
+		{
+			id: "4E0ECA545AD07718"
+			tasks: [{
+				count: 99999999999999L
+				icon: {
+					id: "alcocraftplus:keg"
+				}
+				id: "269C67BE153EA457"
+				item: { count: 1, id: "alcocraftplus:keg" }
+				type: "calemicrime:sell"
+			}]
+			x: -5.5d
+			y: -2.0d
+		}
+	]
+}

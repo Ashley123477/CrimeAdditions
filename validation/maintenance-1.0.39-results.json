@@ -1,0 +1,113 @@
+{
+  "version": "1.0.39",
+  "date": "2026-10-20",
+  "build": "passed (including default configuration-cache-enabled command)",
+  "gameplay": [
+    {
+      "suite": "baseline",
+      "passed": 61,
+      "failed": 0,
+      "skipped": 1,
+      "required": [
+        "certusmining"
+      ],
+      "report": "build\\ci-gametest\\baseline\\test-results\\gametest.xml"
+    },
+    {
+      "suite": "ae2",
+      "passed": 61,
+      "failed": 0,
+      "skipped": 1,
+      "required": [
+        "certusmining"
+      ],
+      "report": "build\\ci-gametest\\ae2\\test-results\\gametest.xml"
+    },
+    {
+      "suite": "quests",
+      "passed": 26,
+      "failed": 0,
+      "skipped": 2,
+      "required": [
+        "portablelegacymigrationandnativereload",
+        "unknownlegacytaskisaconverterfailure",
+        "structurevalidationrespectstoggleandleavesbuildingitemsusable",
+        "structureserverrejectswrongitemsandacceptsdisabledfilters"
+      ],
+      "report": "build\\ci-gametest\\quests\\test-results\\gametest.xml"
+    },
+    {
+      "suite": "party",
+      "passed": 27,
+      "failed": 0,
+      "skipped": 1,
+      "required": [
+        "portablelegacymigrationandnativereload",
+        "partymembersdonotsharetradeprogress"
+      ],
+      "report": "build\\ci-gametest\\party\\test-results\\gametest.xml"
+    },
+    {
+      "suite": "cavemine",
+      "passed": 8,
+      "failed": 0,
+      "skipped": 1,
+      "required": [
+        "liveprotectionthresholdbudgetandrecovery",
+        "miningbatchesavoidsnapshotrewritesandrecoverbeforecompaction",
+        "breakjournalcorruptionandwritefailurekeepprotectionclosed",
+        "breakrecordscheckepochchecksumtruncationandiofailure",
+        "breakjournalrolloverpreserveseveryauthorization",
+        "legacysnapshotupgradesbeforefirstdurablebreak"
+      ],
+      "report": "build\\ci-gametest\\cavemine\\test-results\\gametest.xml"
+    },
+    {
+      "suite": "npc",
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "required": [
+        "eightdirectionsholdthroughnativeticksandunlock",
+        "directionsurvivesnbtreloadandpreservespriorfreeze",
+        "frozennpcstillopensandadvancesdialogue"
+      ],
+      "report": "build\\ci-gametest\\npc\\test-results\\gametest.xml"
+    },
+    {
+      "suite": "vending",
+      "passed": 28,
+      "failed": 0,
+      "skipped": 0,
+      "required": [
+        "allmodelssharebackendandupper",
+        "barrelanddumpsteropenateverypartandretainnativestorage",
+        "uppertradesinprotectedareawithoutgrantingbuildaccess"
+      ],
+      "report": "build\\ci-gametest\\vending\\test-results\\gametest.xml"
+    },
+    {
+      "suite": "dupes",
+      "passed": 30,
+      "failed": 0,
+      "skipped": 0,
+      "required": [
+        "workbenchpartialfullandnormaltransfers",
+        "assemblerpipedfluidandrealbucketsacrossgrid",
+        "repackagerfulloutputcycleconservesincompleteorders",
+        "schematicclipboardcannotmaterializeunpaidcomponents"
+      ],
+      "report": "build\\ci-gametest\\dupes\\test-results\\gametest.xml"
+    }
+  ],
+  "total_passed": 246,
+  "total_skipped": 6,
+  "python_tests": 9,
+  "client_smoke": "Integrated-server startup; native quest sync; quest panel and client mixins; server template transfer; block, fluid and block-entity ghost rendering; actual client structure clicks preserve building items and respect validation filters.",
+  "duplication_restart": "PASS: fresh server process; 15 native item stacks match exact saved counts and components.",
+  "production_datapack_resources": "unchanged",
+  "verification_code_in_release": false,
+  "artifact": "build\\libs\\crimeadditions-1.0.39.jar",
+  "sha256": "3eb009b2a3a5f06442758f7e73bd6449877d8c8e45fa55a68414e2c4c906fab9",
+  "ci": "workflow configuration validated locally; hosted and self-hosted jobs have not been dispatched"
+}

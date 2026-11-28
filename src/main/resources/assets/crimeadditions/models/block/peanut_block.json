@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "crimeadditions:block/peanut_block_top",
+    "down": "crimeadditions:block/peanut_block_bottom",
+    "up": "crimeadditions:block/peanut_block_top",
+    "north": "crimeadditions:block/peanut_block_side_1",
+    "east": "crimeadditions:block/peanut_block_side_2",
+    "south": "crimeadditions:block/peanut_block_side_2",
+    "west": "crimeadditions:block/peanut_block_side_2"
+  }
+}

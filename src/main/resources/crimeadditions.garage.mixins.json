@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ashley.crimeadditions.compat.garage.mixin",
+  "plugin": "com.ashley.crimeadditions.compat.garage.mixin.GarageDoorMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["GarageDoorMixin"],
+  "injectors": {"defaultRequire": 1}
+}

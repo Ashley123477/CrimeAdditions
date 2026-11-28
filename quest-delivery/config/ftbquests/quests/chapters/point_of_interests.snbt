@@ -1,0 +1,996 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	disable_toast: true
+	filename: "point_of_interests"
+	group: "5991ECA3A88831CC"
+	icon: {
+		id: "minecraft:spyglass"
+	}
+	id: "4111B9AC9C6833C9"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "immersiveengineering:pickaxe_steel"
+			}
+			id: "54DCA32702615527"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Steel Slums Mine\", x:-730, y:78, z:310, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "36864DD1DB6C9C40"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6D91B92F67AD1A9B"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "minecraft:water_bucket"
+			}
+			id: "54DCA32702615526"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Steel Slums Water Tower\", x:-786, y:79, z:350, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "36864DD1DB6C9C41"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6D91B92F67AD1A8B"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "calemicrime:bag"
+			}
+			id: "54DCA32702615525"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"BAGBAG (Steel Slums)\", x:-822, y:79, z:476, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "21E85852B80E386F"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6D91B92F67AD1A7B"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "neoncraft:w_red"
+			}
+			id: "54DCA32702615524"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Wally's Drugstore (Steel Slums)\", x:-761, y:79, z:428, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "36864DD1DB6C9C31"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6D91B92F67AD1A4B"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "moa_toys:p_mula"
+			}
+			id: "229D816B3D672555"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Food Mule\", x:-716, y:79, z:470, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "1DB3444958679C95"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0B07A7974DB01A35"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "minecraft:lime_dye"
+			}
+			id: "27914DD9AA7C4946"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Dollar Lime\", x:-702, y:79, z:472, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "0D9C2A219D1F9EE7"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "11DF07ABD1047F10"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "create:track"
+			}
+			id: "31834874E5BFBF2F"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Train Station (Steel Slums)\", x:-625, y:81, z:345, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "4B0345DC87A23F5D"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "2AA90C16B65F2938"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "minecraft:wheat_seeds"
+			}
+			id: "0811C75D08064A44"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Iris' Seed Store\", x:-762, y:79, z:310, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "422F0F1A38EDC72F"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "2E2EEA40A9F66D60"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "minecraft:apple"
+			}
+			id: "4390B3F8C1E122F2"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Willard's General Store\", x:-706, y:103, z:-627, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "1904409203DB3BD6"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "13CE60947C0794FF"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "minecraft:water_bucket"
+			}
+			id: "0CD90F6A655D15C3"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Copper Canyon Water Tower\", x:-629, y:102, z:-633, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "73A0BBA21189BA48"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "517D8FEB185408ED"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "2B7CB84047BA4F2E"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Emerald Acres Mine\", x:-287, y:88, z:-331, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "6B8F4BDE33FE3606"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "34C407A4F44CC23F"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "777813E7127CECEB"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Copper Canyon Mine\", x:-752, y:60, z:-640, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "05DD9AC96C303D78"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "15AA6396F7C6DB62"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "minecraft:sand"
+			}
+			id: "5AB5B5A32840604D"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Sand and Gravel Hoppers\", x:-671, y:102, z:-596, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "403918903C24E5C4"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1455FACF5796DDE9"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "alcocraftplus:sun_pale_ale"
+			}
+			id: "5B00006897B8A4FB"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Bennet Brewery\", x:401, y:80, z:-393, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "6EE0B8466C015D23"
+				type: "command"
+			}]
+			tasks: [{
+				id: "14D134689D759609"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "3BE246C1FCAADDB3"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Flakey's Aircrafts\", x:-346, y:75, z:-878, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "18D56B4823BD366E"
+				type: "command"
+			}]
+			tasks: [{
+				id: "0857A07382BD0BAF"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "simplehats:sunglassesbig"
+			}
+			id: "6C20CF521B70A18D"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Beach House\", x:255, y:67, z:-684, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "2F198D2F61B920C6"
+				type: "command"
+			}]
+			tasks: [{
+				id: "376C5F0FCC801F21"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "calemicrime:cannabis_leaf"
+			}
+			id: "6B6AB9D05CAE52CA"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Kush Crate\", x:-763, y:82, z:191, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "71492778A14411AF"
+				type: "command"
+			}]
+			tasks: [{
+				id: "61040DA3DB74DE22"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "3DCC6EAC3D126B4F"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Farmer Stand\", x:-330, y:93, z:-763, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "35DA030D068E2366"
+				type: "command"
+			}]
+			tasks: [{
+				id: "79F5801AD6DB2CD4"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "5130354741228003"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p 1: [name:\"Copper Canyon PVP Zone - Entrance 1\", x:-749, y:102, z:-756, dim:minecraft:overworld] 2: [name:\"Copper Canyon PVP Zone - Entrance 2\", x:-607, y:102, z:-715, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "586FD9221F62F612"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "10C3844B9A29CA70"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "calemicrime:psilocybin_mushroom"
+			}
+			id: "15230277D13063D4"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Cooper's Camper\", x:-361, y:85, z:-430, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "6C87FF643836900F"
+				type: "command"
+			}]
+			tasks: [{
+				id: "4AE603B14833353B"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "5812217F3837402F"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Pumpjack Site: Yard\", x:-447, y:66, z:837, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "2F74A908178DC0B5"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "34B372CE8BCBB514"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "6AB82E17C5E31DBE"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Forage Yard\", x:-724, y:79, z:336, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "7A69BEBD5B35AD54"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "538C2E5287DBEE46"
+				type: "checkmark"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "0992218D6EEBF495"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Velma's Auto\", x:830, y:72, z:102, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "5158B14DC50886F0"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5903A17D168CAB1A"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "7E7C57B8067209AB"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Iron City Mine\", x:238, y:80, z:452, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "5495FDAAF9C9181F"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "2D06E258C235AAF1"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "minecraft:oak_log"
+			}
+			id: "0CA6DF6014A02384"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Morning Wood Cafe\", x:-13, y:81, z:191, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "2B90E09C04125924"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5D5E04D3254176A0"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "immersiveengineering:hammer"
+			}
+			id: "5D004BF3FA4ABD5C"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Construction Zone\", x:370, y:81, z:553, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "4BAB99EF7B7A78BA"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0FC6EB3B8E2DD197"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "calemicrime:bag"
+			}
+			id: "194D31CA30930BE7"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Copper Canyon BAGBAG\", x:-698, y:103, z:-697, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "07CAA1D696C668AB"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1449A73683C45BB6"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "calemicrime:bag"
+			}
+			id: "2690587CF1326F7E"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Emerald Acres BAGBAG\", x:76, y:83, z:-651, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "3B492812830FCB3A"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "742294A66A93882D"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "calemicrime:bag"
+			}
+			id: "27F5F8A3CAF0528E"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Iron City BAGBAG\", x:68, y:85, z:420, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "582F2B6535BF5F96"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0B92ADFAD7C56FCC"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "moa_art:banyo"
+			}
+			id: "59FBC417976244F7"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Meemaw's Trailer Park\", x:-699, y:79, z:368, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "7DA5754B638997A5"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "3A932EA1C928C2BF"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "simplylight:illuminant_pink_block_on"
+			}
+			id: "6E8733B88E8AECBF"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Donor Lighthouse\", x:-497, y:74, z:342, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "307164271DC23D3A"
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "37879852FD2C6DCD"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "calemicrime:bag"
+			}
+			id: "73ABA6AE5048B561"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"BAGBAG (Rustville)\", x:820, y:72, z:130, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "6FAF32C33041CA47"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "25761EF01CF89463"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "chipped:dark_large_lily_pad"
+			}
+			id: "33940EC04620447D"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Pond, x:-257, y:91, z:-672, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "2ECD4136B5F2D979"
+				type: "command"
+			}]
+			tasks: [{
+				id: "118EB3E55012794A"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "4AB7CC3CBEA2463F"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Crowden Oil Rig\", x:-915, y:113, z:890, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "06750C9D4A616225"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7A6BE1C22D6D31E3"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "minecraft:white_tulip"
+			}
+			id: "7DD6986DE92C45AA"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Flowerfield\", x:871, y:66, z:-34, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "7A63BAE01354075B"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "35E27693DDF0C1B7"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "0001010420D82A68"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"The Pumpkin King\", x:774, y:70, z:-277, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "1C1F1B15D06AFC6B"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1BFD6CB3518FD96F"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "14BE9A82BB00A9AB"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Pumpjack Site: Ravine\", x:-838, y:125, z:-742, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "28AB65D2F7759F6E"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "684AD608DDC42CAC"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "5A728408FD8026B9"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Pumpjack Site: Track\", x:-650, y:119, z:-467, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "5F04C1AC77A356FF"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6B95F2E2B9E594D1"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "49AD2FE76EE55783"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Pumpjack Site: Forest\", x:-76, y:79, z:-442, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "5C7B57AC1DFA31AD"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "43F14CC356531368"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "5C7A1AE7E2453F0E"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Pumpjack Site: Sand\", x:-19, y:64, z:-927, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "0B3F23C4F47653F3"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7C537C600DAF2174"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "51595D1F321B2B2C"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Pumpjack Site: Peak\", x:749, y:95, z:-169, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "5DAECB122FF50090"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "42595151F63BBF74"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "69F8EF1EA06585C4"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Pumpjack Site: Site\", x:421, y:80, z:567, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "63D8A05B72F641B2"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4BE4169662FE1CA9"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "329CEFBC065953F8"
+			rewards: [{
+				auto: "no_toast"
+				command: "msg @p [name:\"Pumpjack Site: Crab\", x:-825, y:117, z:821, dim:minecraft:overworld]"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "03BA7FFD7E9D6DA1"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5706D610FBF2EB2E"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+	]
+}

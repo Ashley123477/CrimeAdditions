@@ -1,0 +1,151 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "hidden_commands"
+	group: "1F3F001236BBD463"
+	icon: {
+		id: "minecraft:command_block"
+	}
+	id: "767ED17D31CC1DB1"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5B144A2749130774"]
+			id: "69C7DDD2036E043A"
+			invisible: true
+			tasks: [{
+				id: "649C05254C1FED69"
+				type: "custom"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["69C7DDD2036E043A"]
+			id: "4FE5F1575BCAEEB7"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/advancement revoke @p only minecraft:adventure/hero_of_the_village"
+					id: "0FBA9225C259938B"
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p reset 69C7DDD2036E043A"
+					id: "2830CC61055F3DCB"
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p reset 4FE5F1575BCAEEB7"
+					id: "6B1DABD582F5B4D0"
+					type: "command"
+				}
+			]
+			tasks: [{
+				elapsedTime: 30L
+				gameTime: "auto"
+				id: "1B064C5E22181B93"
+				type: "questsadditions:time"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			id: "5E9A1E0F76D145C0"
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			id: "3BC71DEB1B6C5398"
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			id: "239ABB90C5FA3664"
+			tasks: [{
+				id: "22C0ED631FAB2263"
+				type: "custom"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"239ABB90C5FA3664"
+				"7F3DE5DF739E45E2"
+			]
+			id: "78363FA2F2F2AD27"
+			tasks: [{
+				elapsedTime: 1L
+				gameTime: "auto"
+				id: "62F895AF01BD79B0"
+				type: "questsadditions:time"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["78363FA2F2F2AD27"]
+			id: "70D3FBE3C113CCE1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p reset 70D3FBE3C113CCE1"
+					id: "331D5C7734FECD40"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p reset 78363FA2F2F2AD27"
+					id: "2467C390C1C93FFE"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p reset 239ABB90C5FA3664"
+					id: "69E57F98C79DFFC1"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p reset 7F3DE5DF739E45E2"
+					id: "1ACDE7211CCFCDFB"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p reset 732892C01DE7E955"
+					id: "295C96AF4FF6FD63"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				elapsedTime: 30L
+				gameTime: "auto"
+				id: "1B9E13F2C1A57B43"
+				type: "questsadditions:time"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			id: "7F3DE5DF739E45E2"
+			tasks: [{
+				id: "7401B12962A0D131"
+				type: "custom"
+			}]
+			x: -1.0d
+			y: 1.5d
+		}
+	]
+}

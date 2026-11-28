@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ashley.crimeadditions.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CaveMineFallingBlockMixin",
+    "CaveMineLevelMixin",
+    "CityChunkMapMixin",
+    "CityChunkStepMixin",
+    "CityWorldGenRegionMixin",
+    "CityProtoChunkMixin",
+    "CityChunkHeightAccessor",
+    "CityC2meFreshChunkMixin",
+    "RentAcceptorSyncMixin",
+    "ServerPlayerMovementMixin",
+    "BuddingCertusMiningMixin",
+    "CertusRecipeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "UniformTooltipScaleMixin",
+    "HangingSignTextMixin",
+    "AmendmentsHangingSignTextMixin"
+  ]
+}

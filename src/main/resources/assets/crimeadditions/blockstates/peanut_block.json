@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "crimeadditions:block/peanut_block"
+    },
+    "facing=south": {
+      "model": "crimeadditions:block/peanut_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "crimeadditions:block/peanut_block",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "crimeadditions:block/peanut_block",
+      "y": 90
+    }
+  }
+}

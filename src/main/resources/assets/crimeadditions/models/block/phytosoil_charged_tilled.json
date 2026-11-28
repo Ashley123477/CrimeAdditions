@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/template_farmland",
+  "textures": {
+    "particle": "crimeadditions:block/phytosoil_charged",
+    "dirt": "crimeadditions:block/phytosoil_charged",
+    "top": "crimeadditions:block/phytosoil_charged_tilled"
+  }
+}

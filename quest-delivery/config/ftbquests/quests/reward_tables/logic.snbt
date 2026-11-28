@@ -1,0 +1,16 @@
+{
+	id: "0B0E652993C5B3B6"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{ id: "026FE5485D6ABDC9", item: { count: 1, id: "ceconomy:cheap_money_bag" } }
+		{
+			count: 4
+			id: "582987CE95DD7543"
+			item: {
+				count: 1
+				id: "ae2:printed_logic_processor"
+			}
+		}
+	]
+}

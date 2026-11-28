@@ -1,0 +1,1348 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "player_tags"
+	group: "1F3F001236BBD463"
+	icon: {
+		id: "minecraft:name_tag"
+	}
+	id: "2CE419C1EC233358"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "calemicrime:cracked_taniun"
+			}
+			id: "1374C558E5B922C9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.taniuntier1"
+					id: "373A4A8C4D727578"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg Congratulations @p on selling 1,000 Tanium and getting the Tier1 Tag!"
+					id: "407F56BFE6196193"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 1000L
+				icon: {
+					id: "calemicrime:teenth_of_taniun"
+				}
+				id: "38408429E9D40A31"
+				item: { count: 1, id: "calemicrime:teenth_of_taniun" }
+				type: "calemicrime:sell"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:cracked_taniun"
+			}
+			id: "6A45A8B85385919B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.taniuntier2"
+					id: "45E57AC4DE366B95"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 10,000 Tanium and getting the Tier2 Tag! Do /tags to see your reward."
+					id: "151F75828C36A894"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 10000L
+				icon: {
+					id: "calemicrime:teenth_of_taniun"
+				}
+				id: "20AE5CA99DF76BB0"
+				item: { count: 1, id: "calemicrime:teenth_of_taniun" }
+				type: "calemicrime:sell"
+			}]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:cracked_taniun"
+			}
+			id: "7E6AFC82DB878A05"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.taniuntier3"
+					id: "57A754C1ACE14142"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 100,000 Tanium and getting the Tier3 Tag! Do /tags to see your reward."
+					id: "47C5891C2EA82C66"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 100000L
+				icon: {
+					id: "calemicrime:teenth_of_taniun"
+				}
+				id: "41F83420FD49033E"
+				item: { count: 1, id: "calemicrime:teenth_of_taniun" }
+				type: "calemicrime:sell"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:kush"
+			}
+			id: "7F4BE81AE81E0B03"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.kushtier1"
+					id: "5DE772E373255976"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 1,000 Kush and getting the Tier1 Tag! Do /tags to see your reward."
+					id: "13C857A35CF1F1F7"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 1000L
+				icon: {
+					id: "calemicrime:teenth_of_kush"
+				}
+				id: "29B69593EA19EA62"
+				item: { count: 1, id: "calemicrime:teenth_of_kush" }
+				type: "calemicrime:sell"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:kush"
+			}
+			id: "26E4035E3DE68927"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.kushtier2"
+					id: "0F16F6E9FAB7699C"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 10,000 Kush and getting the Tier2 Tag! Do /tags to see your reward."
+					id: "61463BF85637BB8D"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 10000L
+				icon: {
+					id: "calemicrime:teenth_of_kush"
+				}
+				id: "243BDD48E46B5515"
+				item: { count: 1, id: "calemicrime:teenth_of_kush" }
+				type: "calemicrime:sell"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:kush"
+			}
+			id: "7D15D464EE6E7F7D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.kushtier3"
+					id: "5B983D7665572E37"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 100,000 Kush and getting the Tier3 Tag! Do /tags to see your reward."
+					id: "3E66A53BDDFCBC3E"
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 100000L
+				icon: {
+					id: "calemicrime:teenth_of_kush"
+				}
+				id: "57CE06F5C8C09B7D"
+				item: { count: 1, id: "calemicrime:teenth_of_kush" }
+				type: "calemicrime:sell"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:lsd"
+			}
+			id: "5F5696EAADE9D634"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.lsdtier1"
+					id: "6FCBB420CF2EBADC"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 1,000 LSD and getting the Tier1 Tag! Do /tags to see your reward."
+					id: "1F33D451589AA02C"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 1000L
+				icon: {
+					id: "calemicrime:lsd"
+				}
+				id: "74CC559ACE21D3FE"
+				item: { count: 1, id: "calemicrime:lsd" }
+				type: "calemicrime:sell"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:lsd"
+			}
+			id: "1C361D28F11828D4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.lsdtier2"
+					id: "2EB3A576E4A1E37F"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 10,000 LSD and getting the Tier2 Tag! Do /tags to see your reward."
+					id: "184645546223E390"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 10000L
+				icon: {
+					id: "calemicrime:lsd"
+				}
+				id: "00D6E2D6BC9E79D8"
+				item: { count: 1, id: "calemicrime:lsd" }
+				type: "calemicrime:sell"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:lsd"
+			}
+			id: "3FA3CB2E02911B13"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.lsdtier3"
+					id: "1DF90377F394BF44"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 100,000 LSD and getting the Tier3 Tag! Do /tags to see your reward."
+					id: "2CB6063F2EB72CC7"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 100000L
+				icon: {
+					id: "calemicrime:lsd"
+				}
+				id: "12E02F85CDE94F3F"
+				item: { count: 1, id: "calemicrime:lsd" }
+				type: "calemicrime:sell"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:psilocybin_mushroom"
+			}
+			id: "695042EFBF6A24AE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.mushroomtier1"
+					id: "1DBC5C63271C4C05"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 1,000 Psilocybin and getting the Tier1 Tag! Do /tags to see your reward."
+					id: "61443A3A180A4B65"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 1000L
+				icon: {
+					id: "calemicrime:psilocybin_mushroom"
+				}
+				id: "63F4B8967E59E27A"
+				item: { count: 1, id: "calemicrime:psilocybin_mushroom" }
+				type: "calemicrime:sell"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:psilocybin_mushroom"
+			}
+			id: "74F6E7A6B54B25C2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.mushroomtier2"
+					id: "07F04EE85EE2310D"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 10,000 Psilocybin and getting the Tier2 Tag! Do /tags to see your reward."
+					id: "1B108A88E61234B9"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 10000L
+				icon: {
+					id: "calemicrime:psilocybin_mushroom"
+				}
+				id: "266F6DD5749B688A"
+				item: { count: 1, id: "calemicrime:psilocybin_mushroom" }
+				type: "calemicrime:sell"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:meth"
+			}
+			id: "23A2F2850D4D5B87"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.methtier1"
+					id: "70897113A82D07D7"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 1,000 Meth and getting the Tier1 Tag! Do /tags to see your reward."
+					id: "1C994F36A75D6F3F"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 1000L
+				icon: {
+					id: "calemicrime:teenth_of_meth"
+				}
+				id: "4C710678A79B0383"
+				item: { count: 1, id: "calemicrime:teenth_of_meth" }
+				type: "calemicrime:sell"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:meth"
+			}
+			id: "4AE87AF3113EEA84"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.methtier2"
+					id: "79DD6370F8708AF2"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 10,000 Meth and getting the Tier2 Tag! Do /tags to see your reward."
+					id: "3B3EC3A45A719BD4"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 10000L
+				icon: {
+					id: "calemicrime:teenth_of_meth"
+				}
+				id: "6B0114C8F0D89B09"
+				item: { count: 1, id: "calemicrime:teenth_of_meth" }
+				type: "calemicrime:sell"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:meth"
+			}
+			id: "6ABA28E752463409"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.methtier3"
+					id: "19A49D91524F4DB7"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 100,000 Meth and getting the Tier3 Tag! Do /tags to see your reward."
+					id: "45D436A57ED90050"
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 100000L
+				icon: {
+					id: "calemicrime:teenth_of_meth"
+				}
+				id: "2820ADAA7A699B0E"
+				item: { count: 1, id: "calemicrime:teenth_of_meth" }
+				type: "calemicrime:sell"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:cocaine"
+			}
+			id: "51CBFCCBF9865513"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.cocainetier1"
+					id: "6106CAB1427915A7"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 1,000 Cocaine and getting the Tier1 Tag! Do /tags to see your reward."
+					id: "37772027A00C0849"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 1000L
+				icon: {
+					id: "calemicrime:teenth_of_cocaine"
+				}
+				id: "5EDC33F19819E742"
+				item: { count: 1, id: "calemicrime:teenth_of_cocaine" }
+				type: "calemicrime:sell"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:cocaine"
+			}
+			id: "334AA99C98D27AB2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.cocainetier2"
+					id: "0C6AB8AA4AC376E8"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 10,000 Cocaine and getting the Tier2 Tag! Do /tags to see your reward."
+					id: "66551D4339A749A8"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 10000L
+				icon: {
+					id: "calemicrime:teenth_of_cocaine"
+				}
+				id: "6B251370A0780B29"
+				item: { count: 1, id: "calemicrime:teenth_of_cocaine" }
+				type: "calemicrime:sell"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:cocaine"
+			}
+			id: "4DC05F61BAC4FCF6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.cocainetier3"
+					id: "7FBAA33791799507"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 100,000 Cocaine and getting the Tier3 Tag! Do /tags to see your reward."
+					id: "37F01E1F46DF8C6B"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 100000L
+				icon: {
+					id: "calemicrime:teenth_of_cocaine"
+				}
+				id: "6CA0643806EEE00C"
+				item: { count: 1, id: "calemicrime:teenth_of_cocaine" }
+				type: "calemicrime:sell"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:heroin"
+			}
+			id: "231C766E9EFADA4C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.herointier1"
+					id: "31349EA3AFF37AA3"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 1,000 Heroin and getting the Tier1 Tag! Do /tags to see your reward."
+					id: "68233BD4676DD206"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 1000L
+				icon: {
+					id: "calemicrime:teenth_of_heroin"
+				}
+				id: "3C98E6D2A491A2D0"
+				item: { count: 1, id: "calemicrime:teenth_of_heroin" }
+				type: "calemicrime:sell"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:heroin"
+			}
+			id: "49430EEADD70D8E4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.herointier2"
+					id: "3D7D0A0B0B04437F"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 10,000 Heroin and getting the Tier2 Tag! Do /tags to see your reward."
+					id: "351AE45E2A281037"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 10000L
+				icon: {
+					id: "calemicrime:teenth_of_heroin"
+				}
+				id: "764F3877DFACD6E1"
+				item: { count: 1, id: "calemicrime:teenth_of_heroin" }
+				type: "calemicrime:sell"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:heroin"
+			}
+			id: "0D785E3FA0258769"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.herointier3"
+					id: "0693CCB759802B5A"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 100,000 Heroin and getting the Tier3 Tag! Do /tags to see your reward."
+					id: "27AFFB12289CBBAD"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 100000L
+				icon: {
+					id: "calemicrime:teenth_of_heroin"
+				}
+				id: "7C488D61EB20756F"
+				item: { count: 1, id: "calemicrime:teenth_of_heroin" }
+				type: "calemicrime:sell"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:black_tar_heroin"
+			}
+			id: "274B3C93FDBD559E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.blacktarherointier1"
+					id: "58D22B90410F3040"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 1,000 Black Tar Heroin and getting the Tier1 Tag! Do /tags to see your reward."
+					id: "5BA3DAC3315E5075"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 1000L
+				icon: {
+					id: "calemicrime:teenth_of_black_tar_heroin"
+				}
+				id: "461BA8CDD45EAC71"
+				item: { count: 1, id: "calemicrime:teenth_of_black_tar_heroin" }
+				type: "calemicrime:sell"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:black_tar_heroin"
+			}
+			id: "4D094A8739D6C2C1"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.blacktarherointier2"
+					id: "0A2DA9F50740C5B1"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 10,000 Black Tar Heroin and getting the Tier2 Tag! Do /tags to see your reward."
+					id: "466DD629C2F276FF"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 10000L
+				icon: {
+					id: "calemicrime:teenth_of_black_tar_heroin"
+				}
+				id: "532ADEC250B33763"
+				item: { count: 1, id: "calemicrime:teenth_of_black_tar_heroin" }
+				type: "calemicrime:sell"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:black_tar_heroin"
+			}
+			id: "0D9FEB79F955117F"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.blacktarherointier3"
+					id: "69B96FF420B7C5B3"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 100,000 Black Tar Heroin and getting the Tier3 Tag! Do /tags to see your reward."
+					id: "44CAD5ED2463743F"
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 100000L
+				icon: {
+					id: "calemicrime:teenth_of_black_tar_heroin"
+				}
+				id: "0953A6A9EFB05683"
+				item: { count: 1, id: "calemicrime:teenth_of_black_tar_heroin" }
+				type: "calemicrime:sell"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:p2p_meth"
+			}
+			id: "43EA7F14BA32968E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.p2pmethtier1"
+					id: "4687D938848290F4"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 1,000 P2PMeth and getting the Tier1 Tag! Do /tags to see your reward."
+					id: "0A2934CDA5E9E552"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 1000L
+				icon: {
+					id: "calemicrime:teenth_of_biker_meth"
+				}
+				id: "2ADF8DA745715B41"
+				item: { count: 1, id: "calemicrime:teenth_of_biker_meth" }
+				type: "calemicrime:sell"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:p2p_meth"
+			}
+			id: "547430A538A2AE3B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.p2pmethtier2"
+					id: "2F0A6AF3D77DF182"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 10,000 P2PMeth and getting the Tier2 Tag! Do /tags to see your reward."
+					id: "0AE1C9AA1A706C6D"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 10000L
+				icon: {
+					id: "calemicrime:teenth_of_biker_meth"
+				}
+				id: "4ADE8A1BC1C5D711"
+				item: { count: 1, id: "calemicrime:teenth_of_biker_meth" }
+				type: "calemicrime:sell"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:p2p_meth"
+			}
+			id: "65C280BBCA99474A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.p2pmethtier3"
+					id: "46FFDCC579191EFF"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 100,000 P2PMeth and getting the Tier3 Tag! Do /tags to see your reward."
+					id: "2E2826C9AD05ACC0"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 100000L
+				icon: {
+					id: "calemicrime:teenth_of_biker_meth"
+				}
+				id: "71F3DED71D704E9D"
+				item: { count: 1, id: "calemicrime:teenth_of_biker_meth" }
+				type: "calemicrime:sell"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:ketamine"
+			}
+			id: "601393FFB6E39BAD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.ketaminetier1"
+					id: "26AA31502D68389C"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 1,000 Ketamine and getting the Tier1 Tag!"
+					id: "07AD89635B9B5482"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 1000L
+				icon: {
+					id: "calemicrime:ketamine"
+				}
+				id: "3B5075DE4EB58498"
+				item: { count: 1, id: "calemicrime:ketamine" }
+				type: "calemicrime:sell"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:ketamine"
+			}
+			id: "5559B5379899053B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.ketaminetier2"
+					id: "0C30EDD909C357D3"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 10,000 Ketamine and getting the Tier2 Tag!"
+					id: "4AEED08B5F060ED7"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 10000L
+				icon: {
+					id: "calemicrime:ketamine"
+				}
+				id: "7748333884AF64F4"
+				item: { count: 1, id: "calemicrime:ketamine" }
+				type: "calemicrime:sell"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:ketamine"
+			}
+			id: "63F9476889086380"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.ketaminetier3"
+					id: "66FA5F1F380BB894"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 100,000 Ketamine and getting the Tier3 Tag!"
+					id: "1B9B98B539FC3D53"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 100000L
+				icon: {
+					id: "calemicrime:ketamine"
+				}
+				id: "39A8C9FE763D6BF4"
+				item: { count: 1, id: "calemicrime:ketamine" }
+				type: "calemicrime:sell"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "simplehats:clockface"
+			}
+			id: "528A2DE094B388A6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @a [\"\",{\"text\":\"[CK-OC] \",\"color\":\"#1ABC9C\"},{\"selector\":\"@p\",\"color\":\"green\"},{\"text\":\" has played for 24 hours! Congrats!\",\"color\":\"green\"}]"
+					id: "40DBD6615290F3EB"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					count: 3
+					id: "1B7AA6C4C8FF6B86"
+					item: {
+						count: 1
+						id: "ceconomy:cheap_money_bag"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.play24h"
+					id: "6192B2E6555AD920"
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "1CF2C7D8CACED835"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1728000
+			}]
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "simplehats:clockface"
+			}
+			id: "5D2124E7D87BB9B0"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @a [\"\",{\"text\":\"[CK-OC] \",\"color\":\"#1ABC9C\"},{\"selector\":\"@p\",\"color\":\"green\"},{\"text\":\" has played for 1 week! Congrats!\",\"color\":\"green\"}]"
+					id: "5962F1F487FE52CF"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					count: 3
+					id: "4D8924D6953C280F"
+					item: {
+						count: 1
+						id: "ceconomy:rich_money_bag"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.play1week"
+					id: "78AF2D3473D5752D"
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "3C47904C40C615A5"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 12096000
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "simplehats:clockface"
+			}
+			id: "1BFFC22AEB298BDD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "playsound minecraft:entity.player.levelup master @p"
+					id: "5929574DE744DCC3"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @a [\"\",{\"text\":\"[CK-OC] \",\"color\":\"#1ABC9C\"},{\"selector\":\"@p\",\"color\":\"green\"},{\"text\":\" has played for a total of 28 days! Congrats!\",\"color\":\"green\"}]"
+					id: "7FB3825F6F2F308D"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					count: 10
+					id: "7ADFA5FDB83952E5"
+					item: {
+						count: 1
+						id: "ceconomy:rich_money_bag"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.play1month"
+					id: "32FBBDD55119E443"
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "6DFA8DF7378445C3"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 48384000
+			}]
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			id: "7E4C253108D86860"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.mushroomtier3"
+					id: "436EB7345D667862"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 100,000 Psilocybin and getting the Tier3 Tag! Do /tags to see your reward."
+					id: "43E501D93F8C59C3"
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 100000L
+				icon: {
+					id: "calemicrime:psilocybin_mushroom"
+				}
+				id: "0B194ABDDCFDB8EB"
+				item: { count: 1, id: "calemicrime:psilocybin_mushroom" }
+				type: "calemicrime:sell"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "immersiveengineering:shader_bag_common"
+			}
+			id: "713C350C60673E24"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "msg @p Thanks for playing! Enjoy your daily reward!"
+					id: "6D6D614A190A2905"
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					id: "378BFF8B0EDFFF17"
+					item: {
+						count: 1
+						id: "ceconomy:cheap_money_bag"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				elapsedTime: 86400L
+				gameTime: "auto"
+				id: "5FBFD7390E52F5BF"
+				type: "questsadditions:time"
+			}]
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "calemicrime:bag"
+			}
+			id: "56F08F2415C90657"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.BagBagBagBag"
+					id: "6A62810DCADED4E8"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on buying 1,000,000 BagBags and getting the BagBag Tag! Do /tags to see your reward."
+					id: "6A8AFB79193BBD00"
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 1000000L
+				icon: {
+					id: "calemicrime:bag"
+				}
+				id: "53AE2117BC4D189A"
+				item: { count: 1, id: "calemicrime:bag" }
+				type: "calemicrime:buy"
+			}]
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			id: "1E07A7F2B3047BEC"
+			rewards: [{
+				auto: "invisible"
+				command: "lp user @p permission set group.s2-player"
+				id: "3F4BD0C27DC053AF"
+				team_reward: false
+				type: "command"
+			}]
+			tasks: [{
+				elapsedTime: 1800L
+				gameTime: "system"
+				id: "0B8BCA78398D3E03"
+				type: "questsadditions:time"
+			}]
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			id: "7169244876D3B7D6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.beertier1"
+					id: "444928ECF31D19B2"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 1,000 Beer Kegs and getting the Tier1 Tag! Do /tags to see your reward."
+					id: "0034009694AA4F35"
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 1000L
+				icon: {
+					id: "alcocraftplus:keg"
+				}
+				id: "15261B6F038EFC3F"
+				item: { count: 1, id: "alcocraftplus:keg" }
+				type: "calemicrime:sell"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			id: "03033EB688B6FCD9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.beertier2"
+					id: "513393EF126BD17E"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 10,000 Beer Kegs and getting the Tier2 Tag! Do /tags to see your reward."
+					id: "6C28694C0B7B2AD5"
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 10000L
+				icon: {
+					id: "alcocraftplus:keg"
+				}
+				id: "025C0844C38FEB2F"
+				item: { count: 1, id: "alcocraftplus:keg" }
+				type: "calemicrime:sell"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			id: "6E1C83631717B7BB"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "lp user @p permission set deluxetags.tag.beertier3"
+					id: "11B990EA33764C18"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "msg @p Congratulations @p on selling 100,000 Beer Kegs and getting the Tier3 Tag! Do /tags to see your reward."
+					id: "1131E491E3E77B6C"
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 100000L
+				icon: {
+					id: "alcocraftplus:keg"
+				}
+				id: "5886D75316B2A267"
+				item: { count: 1, id: "alcocraftplus:keg" }
+				type: "calemicrime:sell"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "fantasyfurniture_decorations:gravestone"
+			}
+			id: "2E9DE846ED0F1351"
+			invisible: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "lp user @p permission set deluxetags.tag.f"
+					id: "647F415D4FF0A373"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "msg @p Congratulations? You have died 250 times... Big F! Enjoy the tag"
+					id: "4C2C047BE9ADD215"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "0FD7EB2E621E2CA0"
+				secret: true
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 250
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "04CFD6D05FA69A10"
+			invisible: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "lp user @p permission set deluxetags.tag.umadbro"
+					id: "1F289E782E6ED1B5"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "msg @p Congratulations on killing 100 people. You got the UMadBro Tag!"
+					id: "35ABFA18482BBB37"
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "70278359DA69CF4E"
+				stat: "minecraft:player_kills"
+				type: "stat"
+				value: 100
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+	]
+}

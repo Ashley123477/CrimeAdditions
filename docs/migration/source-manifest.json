@@ -1,0 +1,1106 @@
+{
+  "root": "C:\\Users\\Ashley\\Desktop\\Modding\\C&KOrganizedCrime Workspace\\Server Files 1.18.2\\kubejs",
+  "archive": {
+    "path": "C:\\Users\\Ashley\\Desktop\\Modding\\C&KOrganizedCrime Workspace\\Server Files 1.18.2\\kubejs.zip",
+    "sha256": "02878e9647ece8d9304e33572c6eb6078858bd61c7db8b1c2663de3b78f7135b",
+    "different_files": [],
+    "archive_only_files": []
+  },
+  "files": [
+    {
+      "path": "assets/kubejs/textures/block/example_block.png",
+      "sha256": "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc",
+      "bytes": 247
+    },
+    {
+      "path": "assets/kubejs/textures/item/example_item.png",
+      "sha256": "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b",
+      "bytes": 372
+    },
+    {
+      "path": "config/client.properties",
+      "sha256": "51cff35abcb5d81604a8407ee1ade5c99fdfe17b86e703c61f450e376bdcfa6b",
+      "bytes": 350
+    },
+    {
+      "path": "config/common.properties",
+      "sha256": "2cab42d11eb45e0cf8b46a8bbc08d3272e818c76168fd3cb89a0706d687fe6a1",
+      "bytes": 215
+    },
+    {
+      "path": "data/additionalguns/guns/9a91.json",
+      "sha256": "154f49df93bf4a4d8a6410792c7451a92e3e716153701ae5ba4cc415066599ce",
+      "bytes": 1077
+    },
+    {
+      "path": "data/additionalguns/guns/ace_of_spades.json",
+      "sha256": "78142e916622597cf1e4c9bef5191dd377c9fdbc266d4a2ba5d8cf7ea1c4f1fe",
+      "bytes": 850
+    },
+    {
+      "path": "data/additionalguns/guns/ak104.json",
+      "sha256": "65544a6cd1be33fd63d1f303aa77e0dbc10422b92bbd8e84d1aa603a071c1860",
+      "bytes": 1218
+    },
+    {
+      "path": "data/additionalguns/guns/ak105.json",
+      "sha256": "f13d40a44cdc1873162fcbb496c246bac63f2d8d45706fb9100dbaafaf6e5939",
+      "bytes": 1318
+    },
+    {
+      "path": "data/additionalguns/guns/ak12.json",
+      "sha256": "8ab1cd2cae974eb3aefbce0ff611c505514c509f1282f6640fc3092ce39eb7a1",
+      "bytes": 1218
+    },
+    {
+      "path": "data/additionalguns/guns/ak15.json",
+      "sha256": "34e6a8b4b0e906e3f4af0e0ce0cf7f05588cdb6f1298dd4a11ac89cef57fe3e5",
+      "bytes": 1215
+    },
+    {
+      "path": "data/additionalguns/guns/ak74.json",
+      "sha256": "521865efdad05990a29aecaaff92bb9c6a2fcb4dc4d3b61983d8b5d86d7d125b",
+      "bytes": 876
+    },
+    {
+      "path": "data/additionalguns/guns/ak74m.json",
+      "sha256": "1bbf4607f4a53c8ed1e2f4de55240b3201c7d92c34df2b2ac89186bc0a27d33e",
+      "bytes": 1217
+    },
+    {
+      "path": "data/additionalguns/guns/akm.json",
+      "sha256": "a05075b9c82d4b55d85ff23f744f440d158806ffb476126150fd7cc711338315",
+      "bytes": 876
+    },
+    {
+      "path": "data/additionalguns/guns/akm_custom.json",
+      "sha256": "c076965ab1d97923ba9127c7e634b62f338e610b4a4f819609afb3944cf02969",
+      "bytes": 1214
+    },
+    {
+      "path": "data/additionalguns/guns/aks74u.json",
+      "sha256": "efbccd2807270137e6655c909d3e61de31c962141cd5af851b0155ea3ebe3afe",
+      "bytes": 1223
+    },
+    {
+      "path": "data/additionalguns/guns/aug.json",
+      "sha256": "fce717228e9605f7b2778997e3ed0a144471c9e78f84b3be96917beaf873a00a",
+      "bytes": 1111
+    },
+    {
+      "path": "data/additionalguns/guns/awm.json",
+      "sha256": "eb633f673ee72ebf7ae2714b0f0986fa94ef8c3575252007d0ba5edfcef40516",
+      "bytes": 1149
+    },
+    {
+      "path": "data/additionalguns/guns/banshee.json",
+      "sha256": "0ccaeb257d5dd1143616fd75cffc42df9051ea8011a469018ef19b3de97fec2a",
+      "bytes": 1117
+    },
+    {
+      "path": "data/additionalguns/guns/custom_mac.json",
+      "sha256": "a58f5bc7ae6c9b0df45609dc4ad24b523eda6156032340f6e9681634fc903ca6",
+      "bytes": 947
+    },
+    {
+      "path": "data/additionalguns/guns/desert_eagle.json",
+      "sha256": "b199d07e237f8ce22d8122b1d9fe8e6c934dff5a79a42431fb7a1ee1de4f57f9",
+      "bytes": 1042
+    },
+    {
+      "path": "data/additionalguns/guns/fn2000.json",
+      "sha256": "c6c403683c4117f362509e673a5b77bc21a49cee65051d7e473c3757497e8316",
+      "bytes": 1108
+    },
+    {
+      "path": "data/additionalguns/guns/g11.json",
+      "sha256": "51a7957934f27d0fb258a20f5e91f6dedb6f0b95229d073e39d36d9269679313",
+      "bytes": 1195
+    },
+    {
+      "path": "data/additionalguns/guns/glock18.json",
+      "sha256": "3d0dca5c98d738a8486e1e1e466ffb134d03f7a2c32f918935362c6aa98abe9d",
+      "bytes": 1055
+    },
+    {
+      "path": "data/additionalguns/guns/m1014.json",
+      "sha256": "0315af9a3074c4b75710b78e5c61e444b4e3a71fd47c3c92aae99f7a604e5e78",
+      "bytes": 1216
+    },
+    {
+      "path": "data/additionalguns/guns/m16a2.json",
+      "sha256": "a9d65a53c932e5a4a882fefa96216e1bc7416515dfa578160d95ccf2bbabade3",
+      "bytes": 1010
+    },
+    {
+      "path": "data/additionalguns/guns/m1911.json",
+      "sha256": "afc5c73cf1ad3ca8438685ee020a06b3598392d8039a2b3f8a204cb2cd7c1fd8",
+      "bytes": 1247
+    },
+    {
+      "path": "data/additionalguns/guns/m4a1s.json",
+      "sha256": "26c15aacd94c5084a915f2a5a71aff1b2b0f682a2c738b50ded46e6bdc19ad3a",
+      "bytes": 1012
+    },
+    {
+      "path": "data/additionalguns/guns/m4a4.json",
+      "sha256": "074384e5030c75f776a9647b66af08b9243925614756cb464f6cbd749129234f",
+      "bytes": 1170
+    },
+    {
+      "path": "data/additionalguns/guns/mac10.json",
+      "sha256": "e100d168f96db13993e6c999351b4b950c7ebde9f39c66c46d0356a5776a8638",
+      "bytes": 968
+    },
+    {
+      "path": "data/additionalguns/guns/magnum.json",
+      "sha256": "358b66e83f087c31f96d3f53accd471084389a59e742a9dcdc45e8807faaa24c",
+      "bytes": 791
+    },
+    {
+      "path": "data/additionalguns/guns/mammoth.json",
+      "sha256": "96bb4337299c40520b15fad52e333f19c501441acd7373cb611edbc133e5b48d",
+      "bytes": 1279
+    },
+    {
+      "path": "data/additionalguns/guns/mat_49.json",
+      "sha256": "7614767a913c44eec701fe087b7aaa8885037969e42edbf6724f302b3234c04d",
+      "bytes": 1102
+    },
+    {
+      "path": "data/additionalguns/guns/mp7.json",
+      "sha256": "4183688835f0fa2f3b0fc584de68bbe246b8cc590436afada6cd280774530f09",
+      "bytes": 1030
+    },
+    {
+      "path": "data/additionalguns/guns/mp7a2.json",
+      "sha256": "81f6f4de859111962893c6e758d7e106b1160f0c0486c778feb205a8de52951b",
+      "bytes": 1085
+    },
+    {
+      "path": "data/additionalguns/guns/ots_03.json",
+      "sha256": "4451618219e61f22cdbda0ffaad65a30d8bacfa28f9456847afd54d511b11f6e",
+      "bytes": 1094
+    },
+    {
+      "path": "data/additionalguns/guns/over_under.json",
+      "sha256": "b95e72935104a847f2e5a79247d9256a6dc95d8dc26b89933ebe5148ab555093",
+      "bytes": 773
+    },
+    {
+      "path": "data/additionalguns/guns/p250.json",
+      "sha256": "ea417824766729f95c26dd3c4ffdb4706f0669c073956d8aeaa149a6d7b2e406",
+      "bytes": 1039
+    },
+    {
+      "path": "data/additionalguns/guns/pp_19.json",
+      "sha256": "6da5a9daaef6fe8bbbcc6d4a065dd173fa56a74f6c512ebbc3836ef8c810aad8",
+      "bytes": 1187
+    },
+    {
+      "path": "data/additionalguns/guns/python.json",
+      "sha256": "370eb4ad1f32d80ddbdd5670e9c703627d86bc31402f33d05df6b3f067fad02d",
+      "bytes": 729
+    },
+    {
+      "path": "data/additionalguns/guns/ravens_claw.json",
+      "sha256": "afe0ec9900561011ddd5b5946601d53f62056c5cc6a5c31b515003a636066939",
+      "bytes": 1304
+    },
+    {
+      "path": "data/additionalguns/guns/scar.json",
+      "sha256": "faa64a48e2360c7082f71d39ec711ddb96a450c65ef42facea71aca1ed88a01d",
+      "bytes": 1163
+    },
+    {
+      "path": "data/additionalguns/guns/schwarzlose.json",
+      "sha256": "f59a11520e155481bea8db3cc585d0b929e83b9071f342ffa1dfe26acb5b7eb1",
+      "bytes": 1084
+    },
+    {
+      "path": "data/additionalguns/guns/ssg08.json",
+      "sha256": "bab953fa5d7199afed176d5e6d6cd6ab32bd31b32c3886e830ee96bbeb5ad1da",
+      "bytes": 1089
+    },
+    {
+      "path": "data/additionalguns/guns/unica.json",
+      "sha256": "1260e807c2033e73f5de4cc3024076ee32b1a3e24c4fdb341d9d4388c5c05185",
+      "bytes": 731
+    },
+    {
+      "path": "data/additionalguns/guns/usas12.json",
+      "sha256": "e4b1ff139662315dad415fddb69b7c275574e0b199d029f2b564bc7391678ff7",
+      "bytes": 1216
+    },
+    {
+      "path": "data/additionalguns/guns/usp.json",
+      "sha256": "dcc053f0df554e30b9b3a54bc94765f8035f86d515bcdb2d995322ade313ce6c",
+      "bytes": 1019
+    },
+    {
+      "path": "data/additionalguns/guns/val.json",
+      "sha256": "ef3d3e23cf4a7bd033e1233517eb5b0b0b5879c50ef6bb120243d28d101e4a43",
+      "bytes": 998
+    },
+    {
+      "path": "data/additionalguns/guns/vector.json",
+      "sha256": "926af1e314aac6797f5bfe0b5703050f701b017ff1f3e2920ee37ea6b5f80e44",
+      "bytes": 1162
+    },
+    {
+      "path": "data/additionalguns/guns/vintorez.json",
+      "sha256": "89b5d4eda6f327951046095e50a27a844bb9583b68efbbc71df4997c097ced06",
+      "bytes": 1082
+    },
+    {
+      "path": "data/alcocraft/loot_tables/blocks/spruce_keg.json",
+      "sha256": "2e52f5d666c1cb1b1e129744de3d85df1835d35672aac0b2f73d053d38f1aa67",
+      "bytes": 664
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/bullet_hole.json",
+      "sha256": "609dbbb2db505bfa14fc603c7b8f386bbe9d4050e42a82d95e9f8641d2374df9",
+      "bytes": 339
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/cannabis.json",
+      "sha256": "6936d523ebaee1a6c19508bfd059b117a36264515b75b711f8d7cf905e911202",
+      "bytes": 232
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/coca.json",
+      "sha256": "6936d523ebaee1a6c19508bfd059b117a36264515b75b711f8d7cf905e911202",
+      "bytes": 232
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/drying_rack.json",
+      "sha256": "5c3738758cff9e17b32e89a80417cf3054debd0fa302fd8748e8d9d171222fe7",
+      "bytes": 273
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/psilocybin_mushroom.json",
+      "sha256": "7666798e5cdd87d835e240dc9757f39b441d667fb36301d0c54c88c18ab7db21",
+      "bytes": 347
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/road_line_1.json",
+      "sha256": "d35fe940f2efd0349383b446ee7dbb240d1b3fba8ff55a64c0844bc0a99e7e42",
+      "bytes": 339
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/road_line_1_slope.json",
+      "sha256": "343e0fa45a8228888b07755300578e9eeefa3a12c2aa630f33558c2731aaf760",
+      "bytes": 345
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/road_line_1_slope_mirror.json",
+      "sha256": "b906881fea49afc0bf4f6b4ae86c46e17bab5bbe57bfb032edac502a012f04fa",
+      "bytes": 352
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/road_line_2.json",
+      "sha256": "5a16951443068afc33ece0744623430aef9f9ea0f075b3ce7af9f1384aa2d030",
+      "bytes": 339
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/road_line_2_slope.json",
+      "sha256": "da05203f05c6d7f60b99474a1968c65c7a867cc27b592e79a40ef127a09cc0c5",
+      "bytes": 345
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/road_line_2_slope_mirror.json",
+      "sha256": "a75121563cdcd1142cb944778dc3e6bcb95f516c13b4800d68dc96e2dcf2f3fa",
+      "bytes": 352
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/road_line_3.json",
+      "sha256": "3a08753db876c9a37fea7366d61440bbb9730b5e8bd256b9f64a1fbf79d0cd74",
+      "bytes": 339
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/road_line_4.json",
+      "sha256": "5667b4ed9e1891d768e8556e08585edef52bc15cb397cc98d5880fcd54304e84",
+      "bytes": 339
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/road_line_5.json",
+      "sha256": "0dfbad03ee28e6e846c3172b7b167f71ae7169d669c6bd1602a8bb9de6204bb4",
+      "bytes": 339
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/road_line_6.json",
+      "sha256": "3b90d87705034ce478b59241270ffbfd35857bd42d5a3abd0edc6e7f0aea8951",
+      "bytes": 339
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/road_line_7.json",
+      "sha256": "744c5bb4580537dea96b5a34b18ed1146c9295e171846f03f0aa1338cb3b6092",
+      "bytes": 339
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/road_line_8.json",
+      "sha256": "fb41cd651f952a71b72dea7a3a31a483d288b917edf07ebec518c8cac3eaa6a9",
+      "bytes": 339
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/sheet_of_meth.json",
+      "sha256": "a46ae9ffd4c75b93c0269d2792bf127e47e646af07e2788ac43590e3ea835665",
+      "bytes": 332
+    },
+    {
+      "path": "data/calemicrime/loot_tables/blocks/sheet_of_p2p_meth.json",
+      "sha256": "6513649120c201fb5364696c7a12e384e9a9f03c01cc5eff794e8c057c7c725a",
+      "bytes": 336
+    },
+    {
+      "path": "data/calemieconomy/loot_tables/blocks/raritanium_ore.json",
+      "sha256": "0db17ce54c07af78338a5705edff56e26bbcb1671abcfe1676af80b40b3768ae",
+      "bytes": 1345
+    },
+    {
+      "path": "data/calemieconomy/loot_tables/blocks/raritanium_ore_deepslate.json",
+      "sha256": "cab23ac8d52c2d2730dc4314f486aebced4eac51b98e953dad472cafddb9066f",
+      "bytes": 1355
+    },
+    {
+      "path": "data/cgm/guns/assault_rifle.json",
+      "sha256": "7f419240d22d6208e33f509c57cf35b0ef1b34032bb96e1a12ea6e038d217b01",
+      "bytes": 1136
+    },
+    {
+      "path": "data/cgm/guns/bazooka.json",
+      "sha256": "eed8c99b7d4e14d299bdd3e55115202f3e2d11f58880d8dece9979949f6fbb75",
+      "bytes": 619
+    },
+    {
+      "path": "data/cgm/guns/grenade_launcher.json",
+      "sha256": "54aa27c2d38fdd3221fba2ac400840f3cce27213223c2cdb29225d48b8718a93",
+      "bytes": 823
+    },
+    {
+      "path": "data/cgm/guns/heavy_rifle.json",
+      "sha256": "e35e821d2df5b885042fea2ddc890ee5524ed430ce9d967cb619ab31f81877a0",
+      "bytes": 1148
+    },
+    {
+      "path": "data/cgm/guns/machine_pistol.json",
+      "sha256": "20aff2ce22f8106dfaa658d42cfd3bd621d3a71040a7007499770c4cbf3c44c4",
+      "bytes": 1125
+    },
+    {
+      "path": "data/cgm/guns/mini_gun.json",
+      "sha256": "b6dd6d44b8b2897f05645194403d9ebf0e77758c8e5330b00c87fa7629fcd3b6",
+      "bytes": 563
+    },
+    {
+      "path": "data/cgm/guns/pistol.json",
+      "sha256": "793a99624a63d1bf2a3a4dfd5486fed10d8ec7e2d6bc529b6da50848c9b3e59c",
+      "bytes": 1065
+    },
+    {
+      "path": "data/cgm/guns/rifle.json",
+      "sha256": "97bf44a392e26fe6ae6359c4450288914e65b5a199650ca80dad96048f58717f",
+      "bytes": 1199
+    },
+    {
+      "path": "data/cgm/guns/shotgun.json",
+      "sha256": "3632488ab2d61043d53d6d96ae2c31dc276c0e5a6a4c442ab615cd86d917be90",
+      "bytes": 1096
+    },
+    {
+      "path": "data/darkauction/items.json",
+      "sha256": "d0ce91a5299df9f1e0b5f788d7ed6a6bef5d19e4ef39eb91019d44424bdf2b4a",
+      "bytes": 205
+    },
+    {
+      "path": "data/hostilenetworks/data_models/blaze.json",
+      "sha256": "e7385197f9bf795af00502fa09d34e7bcff4fe45f9cdda896493083eab05e71c",
+      "bytes": 532
+    },
+    {
+      "path": "data/hostilenetworks/data_models/chicken.json",
+      "sha256": "0857ae434c6372b1e65cbe28680af7f2033884960184d62380debe9e254d904b",
+      "bytes": 689
+    },
+    {
+      "path": "data/hostilenetworks/data_models/cod.json",
+      "sha256": "4b17beb866b0bf2ac0eaa158893e461027df4c99b7e86309823fb19aee61fab2",
+      "bytes": 630
+    },
+    {
+      "path": "data/hostilenetworks/data_models/cow.json",
+      "sha256": "d56a985bffdce22f2c7981477345a71d841b97e4a5d25156a79bf7db9f9fe5a8",
+      "bytes": 692
+    },
+    {
+      "path": "data/hostilenetworks/data_models/creeper.json",
+      "sha256": "24d9f9bd9e75b256d4fe64027dbb73b87018a07fc7203a513fa29014543f43a5",
+      "bytes": 601
+    },
+    {
+      "path": "data/hostilenetworks/data_models/drowned.json",
+      "sha256": "90491e867bf77256c177090e23f048e945cd1b7dcdf08da4843ed62ccb1ef5f3",
+      "bytes": 618
+    },
+    {
+      "path": "data/hostilenetworks/data_models/elder_guardian.json",
+      "sha256": "5037d1753b162d71a2becbbc58780592a9336f860d45ea59f7011fda2f609cb9",
+      "bytes": 922
+    },
+    {
+      "path": "data/hostilenetworks/data_models/ender_dragon.json",
+      "sha256": "f7916c59a5323799120251ab8608c3c3dd87eaeaf5c7003b44d5a2eca36b08cc",
+      "bytes": 559
+    },
+    {
+      "path": "data/hostilenetworks/data_models/enderman.json",
+      "sha256": "c55fd9b14a13bceedbd0df5954facb33d7c31c1784f31efebbacfe569115c899",
+      "bytes": 544
+    },
+    {
+      "path": "data/hostilenetworks/data_models/ghast.json",
+      "sha256": "c019960d04dad07b442ab67a22a54fe443f5dea771f17621e754781366abf396",
+      "bytes": 593
+    },
+    {
+      "path": "data/hostilenetworks/data_models/glow_squid.json",
+      "sha256": "7f6e0856f3542d41dfeb645467708d9df9110f71231b1cc44faa7d74584950f9",
+      "bytes": 634
+    },
+    {
+      "path": "data/hostilenetworks/data_models/guardian.json",
+      "sha256": "553e47c0896b9d929ed6ba98bdfd4a575ba09cfe8f0eb1389143ce004aeff497",
+      "bytes": 605
+    },
+    {
+      "path": "data/hostilenetworks/data_models/hoglin.json",
+      "sha256": "33e974fca27016c99d3d08b115dd10b9db5e171c9e1b2cdf9760c0cfcb0c9ae9",
+      "bytes": 683
+    },
+    {
+      "path": "data/hostilenetworks/data_models/iron_golem.json",
+      "sha256": "513729db7f8e1b75876b046482a4bebc9d79b0bb54ee0a1ea6517771e7f9b1b1",
+      "bytes": 635
+    },
+    {
+      "path": "data/hostilenetworks/data_models/magma_cube.json",
+      "sha256": "90ed576b716bd7bc73449b7dc493ee1b5d55a61d75c31c95bdde46d34f1137fa",
+      "bytes": 549
+    },
+    {
+      "path": "data/hostilenetworks/data_models/mooshroom.json",
+      "sha256": "418e3472f3c021b3a8c2c700a23652c27a797daec491a611a92a382cb540f0f8",
+      "bytes": 833
+    },
+    {
+      "path": "data/hostilenetworks/data_models/phantom.json",
+      "sha256": "822ec9373a9c004f34695486f90805fd54a37db5c59336cb1176ed6c82fe8f47",
+      "bytes": 548
+    },
+    {
+      "path": "data/hostilenetworks/data_models/pig.json",
+      "sha256": "e0869139a1a0357e59bc1d8c3cead36de39eafde23916c215f7b53edad6caa7b",
+      "bytes": 657
+    },
+    {
+      "path": "data/hostilenetworks/data_models/polar_bear.json",
+      "sha256": "8facd980afef4492ee0fcd5615ea1c8aa0851bbbdb88d0203c5ec1d3a85606e1",
+      "bytes": 691
+    },
+    {
+      "path": "data/hostilenetworks/data_models/rabbit.json",
+      "sha256": "40e3643b92bf1e0164f9d27b15e5b29c1e947c418e99901e71a6548b831f6dca",
+      "bytes": 721
+    },
+    {
+      "path": "data/hostilenetworks/data_models/sheep.json",
+      "sha256": "0c3df2a4d84aa68e3bf4d037233ce3f0a93c390da43c234156995317cb989238",
+      "bytes": 719
+    },
+    {
+      "path": "data/hostilenetworks/data_models/shulker.json",
+      "sha256": "59fca1dd36859b53f9cec239a07aedfe27af0390cdb15dd9aee329f69f6392bd",
+      "bytes": 594
+    },
+    {
+      "path": "data/hostilenetworks/data_models/skeleton.json",
+      "sha256": "e0b5085194329269baaddcc67693443cfd46bbdb48159bde7784c59202166f7a",
+      "bytes": 693
+    },
+    {
+      "path": "data/hostilenetworks/data_models/slime.json",
+      "sha256": "3a68fde1d1ee49de37b5f58c0353b587c09e48c684d8bca1b55ed223cb106d17",
+      "bytes": 646
+    },
+    {
+      "path": "data/hostilenetworks/data_models/snow_golem.json",
+      "sha256": "431bf2a34681fd9f3a6b9958df349feee43a7fd940e5296d6e1d422922ef065e",
+      "bytes": 700
+    },
+    {
+      "path": "data/hostilenetworks/data_models/spider.json",
+      "sha256": "d651d3a17d42a2ee2e707215972e1410efee33cd8ec6e170f487d68195bf9f3d",
+      "bytes": 830
+    },
+    {
+      "path": "data/hostilenetworks/data_models/squid.json",
+      "sha256": "3db2b7fc4af306269810eec15f5d244e592bc1f92bb4b7c8e2bbd895e1198793",
+      "bytes": 614
+    },
+    {
+      "path": "data/hostilenetworks/data_models/thermal/basalz.json",
+      "sha256": "d907e2135f361788dba6d6b2e59673c46c4b7daafe29455d017fb206d633dc9a",
+      "bytes": 734
+    },
+    {
+      "path": "data/hostilenetworks/data_models/thermal/blitz.json",
+      "sha256": "0c70c9743ea948e9e9ce6768895aee8f4563d302f7f547f1da1ad2e53b6d16b4",
+      "bytes": 730
+    },
+    {
+      "path": "data/hostilenetworks/data_models/thermal/blizz.json",
+      "sha256": "505eac58651f1ff7f4911469008515eb0a9aa84e02f4173a9dfdb49bf5385b50",
+      "bytes": 730
+    },
+    {
+      "path": "data/hostilenetworks/data_models/vindicator.json",
+      "sha256": "a3d8bb091a1de15ba261091550027bf0f0b0c117b853ed6aec45c23830a98df4",
+      "bytes": 548
+    },
+    {
+      "path": "data/hostilenetworks/data_models/witch.json",
+      "sha256": "4af92bb3333cd9734ad3cac48191688fe3f36b91c5715c5f162088773b26c4cd",
+      "bytes": 822
+    },
+    {
+      "path": "data/hostilenetworks/data_models/wither.json",
+      "sha256": "630333d3a6fdea14c38012f44763e8f744014e724f3b9a8bbd5b2bf17c531ef0",
+      "bytes": 537
+    },
+    {
+      "path": "data/hostilenetworks/data_models/wither_skeleton.json",
+      "sha256": "95173fe6f4499f4433288cbde50ee1d38b19e40b372495c004093cc7738ac12a",
+      "bytes": 681
+    },
+    {
+      "path": "data/hostilenetworks/data_models/zombie.json",
+      "sha256": "8cae9707f77da0c92eb0b0ed612917d512498af0ce89e3a0d90fc98d3d34f94c",
+      "bytes": 751
+    },
+    {
+      "path": "data/hostilenetworks/data_models/zombified_piglin.json",
+      "sha256": "11f274d4b394bce007e3831b094cbddc8aeb09a23002a39b1533c4b70696e716",
+      "bytes": 666
+    },
+    {
+      "path": "data/immersiveengineering/structures/multiblocks/crusher.nbt",
+      "sha256": "0125eacf72e03827187b3009f9399f8bfe9cfacf55d8187074abd24a350988ef",
+      "bytes": 619
+    },
+    {
+      "path": "data/immersivepetroleum/structures/multiblocks/derrick.nbt",
+      "sha256": "0d64639a408f73c520ffbe1f69bba5dd096e95eb4f60bd2f5a2537c40d5d71e4",
+      "bytes": 1842
+    },
+    {
+      "path": "data/immersivepetroleum/structures/multiblocks/pumpjack.nbt",
+      "sha256": "0752766eaef1cad2572f6b94f0d8798be182208208e00c1be801f09c62866eb6",
+      "bytes": 664
+    },
+    {
+      "path": "data/mekanism/loot_tables/blocks/deepslate_fluorite_ore.json",
+      "sha256": "e30777961e5fe3b15e3e8f4dcaf6d8d567dda6f0a1fcb2cbe22529ed6b602715",
+      "bytes": 343
+    },
+    {
+      "path": "data/mekanism/loot_tables/blocks/fluorite_ore.json",
+      "sha256": "6aaf326ed43e27dc0987f32bc254727952b93a2ccc526a1d7f047d8e9bb1cbf5",
+      "bytes": 333
+    },
+    {
+      "path": "data/minecraft/loot_tables/blocks/fern.json",
+      "sha256": "f967b6a7143b5364378e944101a39374f74b66160783bfd687e2ce456fc1b162",
+      "bytes": 1405
+    },
+    {
+      "path": "data/minecraft/tags/fluids/water.json",
+      "sha256": "ecc3dac027f67f8e260d62a62e1d7fdb553eebe5160d2f97f6ce7d1bb843040c",
+      "bytes": 99
+    },
+    {
+      "path": "data/thermal/loot_modifiers/seeds_from_grass.json",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "bytes": 2
+    },
+    {
+      "path": "data/thermal/loot_tables/blocks/sulfur_ore.json",
+      "sha256": "9a922651fe49812b70338255770aae92fbb6c19dbcc502e4ee06e56d06130bc9",
+      "bytes": 1335
+    },
+    {
+      "path": "exported/kubejs-server-export.json",
+      "sha256": "b37cff01c2deec02064a8c62793f298638e790fcdc9c00834047b961f5a99892",
+      "bytes": 7299760
+    },
+    {
+      "path": "exported/tags/activity.txt",
+      "sha256": "990a364004a00d58662dd6223ad527dd28b3a8dd0f5057a25ac6740aa0478efb",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/attribute.txt",
+      "sha256": "5f23541b36d50df6a79b1763938b1ab2ad47817ed6bcdb3ce22e3636990b7d29",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/block_entity_type.txt",
+      "sha256": "bf320888be25978e1700bc21d2ae2b376186081797bd046b50d358c233a9f99b",
+      "bytes": 7068
+    },
+    {
+      "path": "exported/tags/block_predicate_type.txt",
+      "sha256": "6dea1e289e257c206ed1c1468dafae7a3c12afde478b241d59b2202af9102425",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/blocks.txt",
+      "sha256": "2dde59ba9418c140e1d9aaaac5f10c5dd5076875c260567202440cb831c1a50e",
+      "bytes": 548556
+    },
+    {
+      "path": "exported/tags/chunk_status.txt",
+      "sha256": "4080cdf4a2324a14f338623b57e108f19ca844d8978e8ff9adb7e256655aa0a2",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/custom_stat.txt",
+      "sha256": "4080cdf4a2324a14f338623b57e108f19ca844d8978e8ff9adb7e256655aa0a2",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/data_serializers.txt",
+      "sha256": "8e3bf04b46dadd99cd245c741b0ea57158680d875455e0b1a7857c548d5fab37",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/dimension_type.txt",
+      "sha256": "025a7316279c86eaa278448843ffd11d4ef9cf3aa174e518413a5f1b32d94470",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/enchantment.txt",
+      "sha256": "4897a03928342f18f74f7c1cc42c6cb2788aa9adb63b04aefae612bb1a5d3ffa",
+      "bytes": 1539
+    },
+    {
+      "path": "exported/tags/entity_types.txt",
+      "sha256": "6904dac79b8e50432e2ed546731bd6b80a67b0df1b5ff70d643b48f3ed82ac16",
+      "bytes": 12152
+    },
+    {
+      "path": "exported/tags/float_provider_type.txt",
+      "sha256": "3bc33b8ab9fc5f66c082abb09c3ab9a7278bb3432ee5c12006f4092fb1d80989",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/fluids.txt",
+      "sha256": "3ac82a88742de4e535f05e8f24996f1cec30767ba1531a7fa5c3d2b68bebcac3",
+      "bytes": 15777
+    },
+    {
+      "path": "exported/tags/forge/loot_modifier_serializers.txt",
+      "sha256": "235d6438ced2bb125bc269b5d0aea9f1519faf0f98a0973fe0ee824d66d711cb",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/forge/world_types.txt",
+      "sha256": "8e3bf04b46dadd99cd245c741b0ea57158680d875455e0b1a7857c548d5fab37",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/game_events.txt",
+      "sha256": "4a793f192c09f0c4050564093b10869343be13a18a292eb54e9c32387634a70f",
+      "bytes": 1407
+    },
+    {
+      "path": "exported/tags/height_provider_type.txt",
+      "sha256": "6dea1e289e257c206ed1c1468dafae7a3c12afde478b241d59b2202af9102425",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/int_provider_type.txt",
+      "sha256": "6dea1e289e257c206ed1c1468dafae7a3c12afde478b241d59b2202af9102425",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/items.txt",
+      "sha256": "4da35dd16c6aa21857bd93ae485aa4f541c6785b1d7e6a40f04620444b21210d",
+      "bytes": 484119
+    },
+    {
+      "path": "exported/tags/loot_condition_type.txt",
+      "sha256": "990a364004a00d58662dd6223ad527dd28b3a8dd0f5057a25ac6740aa0478efb",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/loot_function_type.txt",
+      "sha256": "990a364004a00d58662dd6223ad527dd28b3a8dd0f5057a25ac6740aa0478efb",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/loot_nbt_provider_type.txt",
+      "sha256": "75cb3adb4f3e307d80cd0c8e37ca28b9201b9d8477bccdfe1dfe747abad405f5",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/loot_number_provider_type.txt",
+      "sha256": "75cb3adb4f3e307d80cd0c8e37ca28b9201b9d8477bccdfe1dfe747abad405f5",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/loot_pool_entry_type.txt",
+      "sha256": "990a364004a00d58662dd6223ad527dd28b3a8dd0f5057a25ac6740aa0478efb",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/loot_score_provider_type.txt",
+      "sha256": "3bc33b8ab9fc5f66c082abb09c3ab9a7278bb3432ee5c12006f4092fb1d80989",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/mekanism/gas.txt",
+      "sha256": "ba240a44b7f34fb73293e7e5a424bfa972f5c31ccb09e9fc9bd9a99828213c2c",
+      "bytes": 420
+    },
+    {
+      "path": "exported/tags/mekanism/infuse_type.txt",
+      "sha256": "7e332063a7c0f08e8537678d4c0f434aada00c19206fc624d2a9e8ad58d8479b",
+      "bytes": 423
+    },
+    {
+      "path": "exported/tags/mekanism/pigment.txt",
+      "sha256": "d0b173b4a1c146849ab5184ebf8f8e2230132854299f50fc8d5e49e9152d3eb3",
+      "bytes": 103
+    },
+    {
+      "path": "exported/tags/mekanism/slurry.txt",
+      "sha256": "ef1c815074669989df88cdf49b25a60549127e33e1148499e2c401262e4bed45",
+      "bytes": 475
+    },
+    {
+      "path": "exported/tags/memory_module_type.txt",
+      "sha256": "2688f25c7551db596c52b9e75cb08c908b9209ebba13af55c938b3bcd3f5a6f4",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/menu.txt",
+      "sha256": "5e90b6c9b273c31149d18c4585151d3d3f84f4b09fe2701a03eeb470ab011c45",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/mob_effect.txt",
+      "sha256": "b05234387bbbec7f0ce0a3b9cd2b3917aa8847c3a2ceca36f8bab4fa754798ba",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/motive.txt",
+      "sha256": "4080cdf4a2324a14f338623b57e108f19ca844d8978e8ff9adb7e256655aa0a2",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/particle_type.txt",
+      "sha256": "6bfbd197ae58bef216c03498141cc1894d1a8c2521e8ab9c0e3c6d07fd6735f8",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/point_of_interest_type.txt",
+      "sha256": "0158d53c4e6b132c4535d3636f1bd21fa271edc98199ab68ec7ed38f02f15c3f",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/pos_rule_test.txt",
+      "sha256": "5e90b6c9b273c31149d18c4585151d3d3f84f4b09fe2701a03eeb470ab011c45",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/position_source_type.txt",
+      "sha256": "e68df08892044d16de0a3229d348c782596163131e03a399b61af65dd1f881a1",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/potion.txt",
+      "sha256": "f0d5e1ce642765f6912fcd158800e5a94a435160ba051ff9606763331bb49490",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/recipe_serializer.txt",
+      "sha256": "5f23541b36d50df6a79b1763938b1ab2ad47817ed6bcdb3ce22e3636990b7d29",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/recipe_type.txt",
+      "sha256": "5e90b6c9b273c31149d18c4585151d3d3f84f4b09fe2701a03eeb470ab011c45",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/rule_test.txt",
+      "sha256": "5e90b6c9b273c31149d18c4585151d3d3f84f4b09fe2701a03eeb470ab011c45",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/schedule.txt",
+      "sha256": "990a364004a00d58662dd6223ad527dd28b3a8dd0f5057a25ac6740aa0478efb",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/sensor_type.txt",
+      "sha256": "2688f25c7551db596c52b9e75cb08c908b9209ebba13af55c938b3bcd3f5a6f4",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/sound_event.txt",
+      "sha256": "46ebad6319a7d275ca6c8baf1438fc733a731fc1867ec1f5cb04bcdf91e79385",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/stat_type.txt",
+      "sha256": "0158d53c4e6b132c4535d3636f1bd21fa271edc98199ab68ec7ed38f02f15c3f",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/villager_profession.txt",
+      "sha256": "0158d53c4e6b132c4535d3636f1bd21fa271edc98199ab68ec7ed38f02f15c3f",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/villager_type.txt",
+      "sha256": "0158d53c4e6b132c4535d3636f1bd21fa271edc98199ab68ec7ed38f02f15c3f",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/biome.txt",
+      "sha256": "a16b3238e433919772add39d8f32fda1027e797923f9b07979888982a1dc0366",
+      "bytes": 18014
+    },
+    {
+      "path": "exported/tags/worldgen/biome_source.txt",
+      "sha256": "8fa028302ff205c02d4c8140eb9a811e934d948a6a32d82099bf18a9b1421a06",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/block_state_provider_type.txt",
+      "sha256": "7dd61f2c3131fb18590aefd99c8acc0a7b549b05e4d894561e74a61441b8e09f",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/carver.txt",
+      "sha256": "053a3e0142ebd46bfc91fff5c3c218c3de7e350927affba5b30054376b7b09fb",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/chunk_generator.txt",
+      "sha256": "a113ba3b3c0512e68bdf42d4077df3465214eee28a88deebab6020efd8a73a8f",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/configured_carver.txt",
+      "sha256": "5bd9f51c791fc0d0013c12e09f96766a10b0b55d06c53be7a05b056cb7658d83",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/configured_feature.txt",
+      "sha256": "3c1b1b5c9a3b52eba98c29da68ad60569eacf5c4ed8be55251c56a05de612c74",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/configured_structure_feature.txt",
+      "sha256": "bac405089a9d601d3a162b36ae3cacd80131cc74dd6d4e6c2233c2c110e11944",
+      "bytes": 2600
+    },
+    {
+      "path": "exported/tags/worldgen/density_function.txt",
+      "sha256": "025a7316279c86eaa278448843ffd11d4ef9cf3aa174e518413a5f1b32d94470",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/density_function_type.txt",
+      "sha256": "da55d87fe8d27f7ccd6d0df325abade10461d3111eecc80828b5fda883663700",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/feature.txt",
+      "sha256": "053a3e0142ebd46bfc91fff5c3c218c3de7e350927affba5b30054376b7b09fb",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/feature_size_type.txt",
+      "sha256": "8fa028302ff205c02d4c8140eb9a811e934d948a6a32d82099bf18a9b1421a06",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/foliage_placer_type.txt",
+      "sha256": "7dd61f2c3131fb18590aefd99c8acc0a7b549b05e4d894561e74a61441b8e09f",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/material_condition.txt",
+      "sha256": "da55d87fe8d27f7ccd6d0df325abade10461d3111eecc80828b5fda883663700",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/material_rule.txt",
+      "sha256": "da55d87fe8d27f7ccd6d0df325abade10461d3111eecc80828b5fda883663700",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/noise.txt",
+      "sha256": "46ebad6319a7d275ca6c8baf1438fc733a731fc1867ec1f5cb04bcdf91e79385",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/noise_settings.txt",
+      "sha256": "46ebad6319a7d275ca6c8baf1438fc733a731fc1867ec1f5cb04bcdf91e79385",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/placed_feature.txt",
+      "sha256": "5bd9f51c791fc0d0013c12e09f96766a10b0b55d06c53be7a05b056cb7658d83",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/placement_modifier_type.txt",
+      "sha256": "7dd61f2c3131fb18590aefd99c8acc0a7b549b05e4d894561e74a61441b8e09f",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/processor_list.txt",
+      "sha256": "5bd9f51c791fc0d0013c12e09f96766a10b0b55d06c53be7a05b056cb7658d83",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/structure_feature.txt",
+      "sha256": "74a1df33369abc09598c79410456046b84a5c710ee7131d7c6c09226256b2fbf",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/structure_piece.txt",
+      "sha256": "74a1df33369abc09598c79410456046b84a5c710ee7131d7c6c09226256b2fbf",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/structure_placement.txt",
+      "sha256": "74a1df33369abc09598c79410456046b84a5c710ee7131d7c6c09226256b2fbf",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/structure_pool_element.txt",
+      "sha256": "235d6438ced2bb125bc269b5d0aea9f1519faf0f98a0973fe0ee824d66d711cb",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/structure_processor.txt",
+      "sha256": "235d6438ced2bb125bc269b5d0aea9f1519faf0f98a0973fe0ee824d66d711cb",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/structure_set.txt",
+      "sha256": "3c1b1b5c9a3b52eba98c29da68ad60569eacf5c4ed8be55251c56a05de612c74",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/template_pool.txt",
+      "sha256": "5bd9f51c791fc0d0013c12e09f96766a10b0b55d06c53be7a05b056cb7658d83",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/tree_decorator_type.txt",
+      "sha256": "8fa028302ff205c02d4c8140eb9a811e934d948a6a32d82099bf18a9b1421a06",
+      "bytes": 102
+    },
+    {
+      "path": "exported/tags/worldgen/trunk_placer_type.txt",
+      "sha256": "8fa028302ff205c02d4c8140eb9a811e934d948a6a32d82099bf18a9b1421a06",
+      "bytes": 102
+    },
+    {
+      "path": "README.txt",
+      "sha256": "02d6feb3afe1d9c96e137f8baaa71de982f1af0a2b37fbcba73f34ee59ebbd4d",
+      "bytes": 1199
+    },
+    {
+      "path": "server_scripts/BiddingSystem.js",
+      "sha256": "32e0a56342d99092099026ffbc27eadc53421704cbe7f58ad3b7940fcfe3531e",
+      "bytes": 5522
+    },
+    {
+      "path": "server_scripts/CaveSystemBreaking.js",
+      "sha256": "1df1c0f6ecb518fceecfa2c4a16515f4d83a6e127179d349ae2d85635e7592cb",
+      "bytes": 4240
+    },
+    {
+      "path": "server_scripts/DarkAuction.js",
+      "sha256": "36e8b1a3ecfb752853bf3e844ade3fa594534b8b1ac903bde7ba711b1c53df69",
+      "bytes": 7102
+    },
+    {
+      "path": "server_scripts/fixmine.js",
+      "sha256": "3cd2ca8a071704b46ad7ae0985574eba6f75b26385bcd6c379aca7d6fafa19b5",
+      "bytes": 3318
+    },
+    {
+      "path": "server_scripts/FluidTags.js",
+      "sha256": "1c8a1fc26fa721a40bfc663fefdaccc43a2f697d1d665f3abc1872cf665c07c5",
+      "bytes": 413
+    },
+    {
+      "path": "server_scripts/fluorite_xp_deny.js",
+      "sha256": "b9b44a7f1b8ec8092815fb331398ddeb27719cd86d48daff3744aeee4de2f3ec",
+      "bytes": 383
+    },
+    {
+      "path": "server_scripts/ItemTags.js",
+      "sha256": "e29504e0e100d5c9b235208abaf22145993cae42ea035b6888e001d8f85f6831",
+      "bytes": 186
+    },
+    {
+      "path": "server_scripts/LootTables.js",
+      "sha256": "ec4e324e787de58d7ecbc652d4705ce2c2a7dc259ff073c5e9a6fb3096fd22e4",
+      "bytes": 797
+    },
+    {
+      "path": "server_scripts/RecipeAddition.js",
+      "sha256": "ba9ea600475ee389fbda67d72c0fd7cca0af132dff57f94330f4ef72d68214b7",
+      "bytes": 44426
+    },
+    {
+      "path": "server_scripts/RemoveRecipes.js",
+      "sha256": "0eb9112f934f220dae99e153cef2f95ee1b5953696b10545e942eb11de90cd08",
+      "bytes": 45041
+    },
+    {
+      "path": "server_scripts/RightClickEvents.js",
+      "sha256": "ee5246558e195df22bd88fc2f34650432e93dc089b3238ef9a05812aacdeed8c",
+      "bytes": 4450
+    },
+    {
+      "path": "server_scripts/script.js",
+      "sha256": "cd5375c75b6453eea519b595dd510982bb3fca6b6c3c3145a4b7d1a856df4683",
+      "bytes": 629
+    },
+    {
+      "path": "server_scripts/sellWand.js",
+      "sha256": "468149a6ee1bd474e2237a60a6caab0bfd0e08dd01fd0e6fe0bb259bd2667b90",
+      "bytes": 3866
+    },
+    {
+      "path": "startup_scripts/BonemealDeny.js",
+      "sha256": "27ba7da877f0009850c2e048b29adace6438cf0a5dc13b69c96923b3074d052e",
+      "bytes": 469
+    },
+    {
+      "path": "startup_scripts/script.js",
+      "sha256": "849597780f489579d0c3af2b80d9d1209b152be22e2c270c9085623bbf0a5aea",
+      "bytes": 400
+    }
+  ]
+}

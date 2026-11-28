@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:dusts/apatite"
+    },
+    {
+      "tag": "c:dusts/apatite"
+    },
+    {
+      "tag": "c:sands"
+    },
+    {
+      "item": "minecraft:charcoal"
+    }
+  ],
+  "result": {
+    "id": "crimeadditions:phytogro",
+    "count": 8
+  }
+}

@@ -1,0 +1,1172 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "luxury_living"
+	group: "3548E6591A580400"
+	icon: {
+		id: "ceconomy:rich_money_bag"
+	}
+	id: "4CF7A79D97666FE1"
+	images: [ ]
+	order_index: 3
+	quest_links: [
+		{
+			id: "0BAF7A35EC74AEFC"
+			linked_quest: "3BE592F1D889C2F6"
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			id: "7DC7737309588410"
+			linked_quest: "6BF5DCE02F72A10A"
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			id: "4ADB2EF1E82C1E35"
+			linked_quest: "197ED81B8FC0547C"
+			x: -6.0d
+			y: 2.5d
+		}
+		{
+			id: "0ED64FD07F926D40"
+			linked_quest: "5AB5B5A32840604D"
+			size: 0.6d
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			id: "067196B88F25D795"
+			linked_quest: "54DCA32702615526"
+			size: 0.6d
+			x: -8.0d
+			y: 4.5d
+		}
+		{
+			id: "7396D4C481047FF3"
+			linked_quest: "0CD90F6A655D15C3"
+			size: 0.6d
+			x: -7.0d
+			y: 4.5d
+		}
+		{
+			id: "7B7E1835CFE496B1"
+			linked_quest: "54DCA32702615525"
+			size: 0.6d
+			x: -9.5d
+			y: 4.5d
+		}
+		{
+			id: "564316AEF085DC33"
+			linked_quest: "57BEEE191C626AF3"
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			id: "27124D44963D90A5"
+			linked_quest: "7D81EE44BB809109"
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			id: "6FE4DE818827A649"
+			linked_quest: "5CC548D05ECA7AD1"
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			id: "03BEFA0CD5E1FB66"
+			linked_quest: "00746C047612C352"
+			x: 13.5d
+			y: 2.5d
+		}
+		{
+			id: "7034505381C0C5F6"
+			linked_quest: "6800C3681756EB48"
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			id: "41C3D15D68A42DFC"
+			linked_quest: "675FEF39D7502644"
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			id: "0AC1854A37C8D799"
+			linked_quest: "1AA7DF4621894469"
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			id: "776D74D9964531F5"
+			linked_quest: "532061609AF4C382"
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			id: "77DF3B17263BDE85"
+			linked_quest: "54DCA32702615524"
+			size: 0.6d
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			id: "696FE6E6978BDC43"
+			linked_quest: "4390B3F8C1E122F2"
+			size: 0.6d
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			id: "77630A1B2C5C3C70"
+			linked_quest: "0811C75D08064A44"
+			size: 0.6d
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			id: "14122E5D5E20008D"
+			linked_quest: "54DCA32702615525"
+			size: 0.6d
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			id: "421204E4BDCF7EFD"
+			linked_quest: "0CA6DF6014A02384"
+			size: 0.6d
+			x: -2.0d
+			y: 16.5d
+		}
+		{
+			id: "36AEED201F0B65D1"
+			linked_quest: "5D004BF3FA4ABD5C"
+			size: 0.6d
+			x: 1.0d
+			y: 19.5d
+		}
+		{
+			id: "250CB0521F9ADF69"
+			linked_quest: "229D816B3D672555"
+			size: 0.6d
+			x: -6.5d
+			y: 4.5d
+		}
+		{
+			id: "3A7258BF439E5777"
+			linked_quest: "27F5F8A3CAF0528E"
+			size: 0.6d
+			x: -8.5d
+			y: 4.5d
+		}
+		{
+			id: "2B1A70CBE3919342"
+			linked_quest: "27F5F8A3CAF0528E"
+			size: 0.6d
+			x: 2.0d
+			y: 4.5d
+		}
+	]
+	quests: [
+		{
+			id: "7E183304E94831E6"
+			rewards: [{
+				id: "1D68A712111FEA11"
+				item: {
+					count: 1
+					id: "ceconomy:cheap_money_bag"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:iron_ingot"
+				}
+				id: "71C6CCB06D9854B8"
+				ignore_dimension: false
+				position: [I;
+					11
+					0
+					153
+				]
+				size: [I;
+					436
+					1000
+					529
+				]
+				type: "location"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E183304E94831E6"]
+			icon: {
+				id: "ceconomy:netherite_coin"
+			}
+			id: "71AD53A89C28D8C7"
+			optional: true
+			tasks: [{
+				count: 2304L
+				id: "56C1EF144B18E1F5"
+				item: { count: 1, id: "ceconomy:netherite_coin" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7E183304E94831E6"
+				"3BE592F1D889C2F6"
+				"6BF5DCE02F72A10A"
+				"197ED81B8FC0547C"
+			]
+			icon: {
+				id: "calemicrime:p2p_meth"
+			}
+			id: "0CCFB64B8FDD5122"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "2543A4F7722FD473"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["42667F3B79602999"]
+			id: "19AE10B539E8D139"
+			tasks: [{
+				id: "23CDBEF8F9C48257"
+				item: { count: 1, id: "minecraft:glow_ink_sac" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3924929269A5B660"]
+			id: "2A41895FA3212592"
+			tasks: [{
+				id: "6BACF244DB5A1037"
+				item: { count: 1, id: "minecraft:blue_dye" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0CCFB64B8FDD5122"]
+			id: "5BED94B8A1459685"
+			tasks: [{
+				id: "589198A144EF1040"
+				item: { count: 1, id: "minecraft:water_bucket" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0CCFB64B8FDD5122"]
+			icon: {
+				id: "calemicrime:methylamine_bucket"
+			}
+			id: "361DD253FA519182"
+			tasks: [{
+				id: "716423303F90D5BC"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5BED94B8A1459685"
+				"19AE10B539E8D139"
+				"2A41895FA3212592"
+			]
+			icon: {
+				id: "calemicrime:crystal_blue_dye_bucket"
+			}
+			id: "2B02AA2EF05F0228"
+			tasks: [{
+				id: "1C25B99F828E8BB4"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0CCFB64B8FDD5122"]
+			id: "7AFD63ED41A4C32E"
+			tasks: [{
+				count: 6L
+				id: "05FDB0953E2CDF4E"
+				item: { count: 1, id: "minecraft:sand" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"2B02AA2EF05F0228"
+				"361DD253FA519182"
+				"7AA31B4D59BB36AC"
+			]
+			id: "6F6D66563EFD2F18"
+			min_width: 250
+			tasks: [{
+				id: "245562F4C3F963F5"
+				item: { count: 1, id: "calemicrime:unprocessed_p2p_meth" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0CCFB64B8FDD5122"]
+			id: "6E8712DAF8979942"
+			tasks: [{
+				id: "65033292493F3A17"
+				item: { count: 1, id: "calemicrime:bag" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7CEDF83AEFB07411"]
+			icon: {
+				id: "ceconomy:trading_post"
+			}
+			id: "2791B39D95CF56A4"
+			rewards: [{
+				id: "3C071B943F794B23"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Pool: "cosmetic"
+						}
+					}
+					count: 1
+					id: "calemicrime:loot_box"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "0BA0F6E1432E4023"
+				item: { count: 1, id: "calemicrime:teenth_of_biker_meth" }
+				type: "calemicrime:sell"
+			}]
+			x: -1.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["0CCFB64B8FDD5122"]
+			id: "3924929269A5B660"
+			tasks: [{
+				id: "6B5E3C29B6736960"
+				item: { count: 1, id: "minecraft:lapis_lazuli" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"7E183304E94831E6"
+				"57BEEE191C626AF3"
+				"7D81EE44BB809109"
+				"5CC548D05ECA7AD1"
+				"6800C3681756EB48"
+				"675FEF39D7502644"
+				"00746C047612C352"
+				"1AA7DF4621894469"
+				"532061609AF4C382"
+			]
+			icon: {
+				id: "calemicrime:cocaine"
+			}
+			id: "0869C0C780D4895E"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "172D26BDCFD1F200"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7AFD63ED41A4C32E"]
+			id: "61BC364405B1EDA5"
+			tasks: [{
+				count: 6L
+				id: "58DF8F0B52C7D221"
+				item: { count: 1, id: "minecraft:glass" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["61BC364405B1EDA5"]
+			id: "7AA31B4D59BB36AC"
+			tasks: [{
+				id: "793508F8075FD4C9"
+				item: { count: 1, id: "minecraft:glass_pane" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6F6D66563EFD2F18"]
+			id: "1AAB3B8FBE64B4DD"
+			tasks: [{
+				id: "1723788AD0BD94FD"
+				item: { count: 1, id: "calemicrime:sheet_of_p2p_meth" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["1AAB3B8FBE64B4DD"]
+			id: "257C21FB43D0364A"
+			tasks: [{
+				id: "4F9614E04D2EF660"
+				item: { count: 1, id: "calemicrime:p2p_meth" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"257C21FB43D0364A"
+				"6E8712DAF8979942"
+			]
+			id: "7CEDF83AEFB07411"
+			tasks: [{
+				id: "68A1AC150A71122F"
+				item: { count: 1, id: "calemicrime:teenth_of_biker_meth" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["18EB180B5226670A"]
+			icon: {
+				id: "immersivepetroleum:crudeoil_bucket"
+			}
+			id: "0440354C5FC21EC7"
+			tasks: [{
+				id: "13307AE885261F8D"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1B6293836E9EA077"]
+			icon: {
+				id: "immersiveengineering:ethanol_bucket"
+			}
+			id: "4C3A30386A69ED1C"
+			tasks: [{
+				id: "350F9F6695A515B1"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0869C0C780D4895E"]
+			id: "1B6293836E9EA077"
+			tasks: [{
+				count: 20L
+				id: "0C18E520309FF635"
+				item: { count: 1, id: "minecraft:sugar_cane" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0869C0C780D4895E"]
+			id: "31A10C886F138EED"
+			tasks: [{
+				id: "52261F0676BD77C6"
+				item: { count: 1, id: "minecraft:coal" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["31A10C886F138EED"]
+			icon: {
+				id: "immersiveengineering:creosote_bucket"
+			}
+			id: "753201399C8D08DA"
+			tasks: [{
+				id: "7F69C4E6A1522DA2"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0440354C5FC21EC7"]
+			id: "087EDEB538FB8287"
+			tasks: [{
+				id: "4D4AA3121641C4F8"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4C3A30386A69ED1C"]
+			icon: {
+				id: "immersiveengineering:acetaldehyde_bucket"
+			}
+			id: "51CC5E9CAA53B8E3"
+			tasks: [{
+				id: "0D5A501C667AD1C8"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"087EDEB538FB8287"
+				"4C3A30386A69ED1C"
+			]
+			id: "29098402076A9D11"
+			tasks: [{
+				id: "51D61F2D2C6A8FD2"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"51CC5E9CAA53B8E3"
+				"753201399C8D08DA"
+			]
+			icon: {
+				id: "immersiveengineering:phenolic_resin_bucket"
+			}
+			id: "1D083AFB6B6AB455"
+			tasks: [{
+				id: "049EDD15D61A207D"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["29098402076A9D11"]
+			icon: {
+				id: "immersivepetroleum:naphtha_bucket"
+			}
+			id: "31B209828CD5CB40"
+			tasks: [{
+				id: "184CBE248455C06C"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["31B209828CD5CB40"]
+			icon: {
+				id: "immersivepetroleum:kerosene_bucket"
+			}
+			id: "57968C73B15C363D"
+			tasks: [{
+				id: "4F62240C8028658C"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"57968C73B15C363D"
+				"1D083AFB6B6AB455"
+			]
+			id: "0229D6E8E550B637"
+			tasks: [{
+				id: "3B085F14F66D9376"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0229D6E8E550B637"]
+			icon: {
+				id: "immersivepetroleum:gasoline_bucket"
+			}
+			id: "417B3C9B7D1B49C0"
+			tasks: [{
+				id: "40E4DE55096014D4"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["0869C0C780D4895E"]
+			id: "27BF1A024EF79AFC"
+			tasks: [{
+				id: "342DF48298EDE92D"
+				item: { count: 1, id: "calemicrime:coca_seeds" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["27BF1A024EF79AFC"]
+			id: "239784AC1F92B041"
+			tasks: [{
+				count: 3L
+				id: "77E6DD479552D648"
+				item: { count: 1, id: "calemicrime:coca_leaf" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"239784AC1F92B041"
+				"417B3C9B7D1B49C0"
+			]
+			id: "79549506D261E9F2"
+			tasks: [{
+				id: "1C4757E2914464A6"
+				item: { count: 1, id: "calemicrime:cocaine" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["0869C0C780D4895E"]
+			id: "18EB180B5226670A"
+			tasks: [{
+				count: 6L
+				id: "12D4DC1080D99C96"
+				item: { count: 1, id: "crimeadditions:oil_sand" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0FD7EB0A926FC107"]
+			icon: {
+				id: "ceconomy:trading_post"
+			}
+			id: "69A79C173F7F3207"
+			rewards: [{
+				id: "6F06BC78DEA54F53"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Pool: "cosmetic"
+						}
+					}
+					count: 1
+					id: "calemicrime:loot_box"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "6DC8A89B413B9855"
+				item: { count: 1, id: "calemicrime:teenth_of_cocaine" }
+				type: "calemicrime:sell"
+			}]
+			x: 1.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["0869C0C780D4895E"]
+			id: "2FD19E4EF44BC4DD"
+			tasks: [{
+				id: "2EA820B2D57B88F3"
+				item: { count: 1, id: "calemicrime:bag" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"79549506D261E9F2"
+				"2FD19E4EF44BC4DD"
+			]
+			id: "0FD7EB0A926FC107"
+			tasks: [{
+				id: "15A2B1E7639AAA17"
+				item: { count: 1, id: "calemicrime:teenth_of_cocaine" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 17.5d
+		}
+		{
+			icon: {
+				id: "ceconomy:copper_coin"
+			}
+			id: "7DAEE0EB806C35DA"
+			invisible: true
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "7084774C133A7E28"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Pool: "cosmetic"
+						}
+					}
+					count: 1
+					id: "calemicrime:loot_box"
+				}
+				team_reward: false
+				type: "item"
+			}]
+			tasks: [{
+				icon: {
+					id: "ceconomy:copper_coin"
+				}
+				id: "627FEAAC54756A32"
+				type: "custom"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E183304E94831E6"]
+			icon: {
+				id: "supplementaries:globe_sepia"
+			}
+			id: "71383120929663F3"
+			size: 1.25d
+			tasks: [{
+				id: "103D67D7D7765420"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["71383120929663F3"]
+			id: "6AC780156487097D"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:iron_pickaxe"
+				}
+				id: "12AF86268D7CC2EB"
+				ignore_dimension: false
+				position: [I;
+					237
+					80
+					451
+				]
+				size: [I;
+					4
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["71383120929663F3"]
+			id: "2265459D41D0D263"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "hostilenetworks:sim_chamber"
+				}
+				id: "50070231BA607401"
+				ignore_dimension: false
+				position: [I;
+					283
+					80
+					510
+				]
+				size: [I;
+					4
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["71383120929663F3"]
+			id: "5D483D293E4F9DCF"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "neoncraft:k_light_blue"
+				}
+				id: "79FEC81E457CE358"
+				ignore_dimension: false
+				position: [I;
+					51
+					80
+					400
+				]
+				size: [I;
+					47
+					5
+					11
+				]
+				type: "location"
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["71383120929663F3"]
+			id: "4C7C768023C3966F"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "railways:track_blackstone"
+				}
+				id: "3C372A13BAEA08A5"
+				ignore_dimension: false
+				position: [I;
+					-14
+					81
+					391
+				]
+				size: [I;
+					21
+					5
+					29
+				]
+				type: "location"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["71383120929663F3"]
+			id: "3E559A43BB769561"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "chipped:rectangle_green_wool"
+				}
+				id: "7CAC991AF865BBDD"
+				ignore_dimension: false
+				position: [I;
+					86
+					80
+					214
+				]
+				size: [I;
+					14
+					5
+					36
+				]
+				type: "location"
+			}]
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["71383120929663F3"]
+			id: "6B192FB351EF7979"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "moa_art:camara_cine"
+				}
+				id: "4D4CEA0CB719EDBF"
+				ignore_dimension: false
+				position: [I;
+					80
+					80
+					322
+				]
+				size: [I;
+					8
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: -1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["71383120929663F3"]
+			id: "13BC27B64F415339"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:feather"
+				}
+				id: "64A527DB892E3EEA"
+				ignore_dimension: false
+				position: [I;
+					59
+					80
+					538
+				]
+				size: [I;
+					8
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["71383120929663F3"]
+			id: "173DC889BF24CE7B"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "moa_toys:p_burro"
+				}
+				id: "0983DAEF7447E94B"
+				ignore_dimension: false
+				position: [I;
+					-176
+					80
+					631
+				]
+				size: [I;
+					60
+					3
+					50
+				]
+				type: "location"
+			}]
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["71383120929663F3"]
+			id: "3AA96A3C8FA9BAEA"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "moa_art:e_el_david"
+				}
+				id: "5D05240697C6410A"
+				ignore_dimension: false
+				position: [I;
+					27
+					81
+					478
+				]
+				size: [I;
+					85
+					3
+					40
+				]
+				type: "location"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["71383120929663F3"]
+			id: "51F9372E0930FAFF"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "neoncraft:w_red"
+				}
+				id: "44034AA664B611AD"
+				ignore_dimension: false
+				position: [I;
+					229
+					80
+					511
+				]
+				size: [I;
+					5
+					3
+					5
+				]
+				type: "location"
+			}]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"4C7C768023C3966F"
+				"3E559A43BB769561"
+				"5D483D293E4F9DCF"
+				"13BC27B64F415339"
+				"3AA96A3C8FA9BAEA"
+				"51F9372E0930FAFF"
+				"6AC780156487097D"
+				"2265459D41D0D263"
+				"173DC889BF24CE7B"
+				"6B192FB351EF7979"
+			]
+			icon: {
+				id: "supplementaries:globe"
+			}
+			id: "04A9BA5BE227784E"
+			rewards: [{
+				id: "20E6B254D3E37528"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Pool: "cosmetic"
+						}
+					}
+					count: 1
+					id: "calemicrime:loot_box"
+				}
+				type: "item"
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "2F2AFDBDA46EFB5D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -8.125d
+		}
+		{
+			icon: {
+				id: "simplehats:floatinghearts"
+			}
+			id: "3EF11F4DD4EB2859"
+			invisible: true
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				command: "lp user @p permission set deluxetags.tag.kraylemi"
+				icon: {
+					id: "minecraft:name_tag"
+				}
+				id: "556A8D340304F34A"
+				team_reward: false
+				type: "command"
+			}]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "cfm:stripped_crimson_chair"
+				}
+				id: "33C5CEB5B8004BB5"
+				ignore_dimension: false
+				position: [I;
+					41
+					80
+					564
+				]
+				size: [I;
+					3
+					1
+					1
+				]
+				type: "location"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5096A8F7A4DBE5D7"]
+			id: "42667F3B79602999"
+			tasks: [{
+				id: "38A75DA197ABA83F"
+				item: { count: 1, id: "minecraft:ink_sac" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0CCFB64B8FDD5122"]
+			id: "5096A8F7A4DBE5D7"
+			tasks: [{
+				id: "580D14CE676D92B0"
+				item: { count: 1, id: "culturaldelights:squid" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			id: "27026CEDF845E6F6"
+			invisible: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "0C698C1A14874C1E"
+					item: {
+						count: 1
+						id: "ceconomy:wallet"
+					}
+					team_reward: false
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p reset 27026CEDF845E6F6"
+					id: "79E4A170499C1601"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "315AFF4712249A6F"
+					type: "custom"
+				}
+				{
+					elapsedTime: 14440L
+					gameTime: "auto"
+					id: "233EE31CDFC7EE18"
+					secret: true
+					type: "questsadditions:time"
+				}
+			]
+			x: -7.5d
+			y: 0.0d
+		}
+	]
+}

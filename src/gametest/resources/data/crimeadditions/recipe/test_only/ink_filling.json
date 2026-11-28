@@ -1,0 +1,9 @@
+{
+  "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "create"}],
+  "type": "create:filling",
+  "ingredients": [
+    {"item": "minecraft:paper"},
+    {"type": "neoforge:single", "amount": 250, "fluid": "crimeadditions:money_ink"}
+  ],
+  "results": [{"id": "crimeadditions:wet_bill"}]
+}

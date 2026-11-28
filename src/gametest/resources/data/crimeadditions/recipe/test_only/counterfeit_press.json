@@ -1,0 +1,8 @@
+{
+  "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "immersiveengineering"}],
+  "type": "immersiveengineering:metal_press",
+  "energy": 2400,
+  "input": {"item": "crimeadditions:dry_unpressed_bill"},
+  "mold": "crimeadditions:counterfeit_money_press",
+  "result": {"id": "crimeadditions:pressed_bill", "count": 1}
+}

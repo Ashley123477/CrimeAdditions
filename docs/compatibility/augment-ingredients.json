@@ -1,0 +1,36 @@
+{
+  "create": {
+    "jar": "C:\\Users\\Ashley\\curseforge\\minecraft\\Instances\\Calemi & Krays Organized Crime 1.21.1\\mods\\create-1.21.1-6.0.10.jar",
+    "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+    "ingredients": {
+      "create:fluid_pipe": "assets/create/models/item/fluid_pipe.json",
+      "create:mechanical_saw": "assets/create/models/item/mechanical_saw.json",
+      "create:precision_mechanism": "assets/create/models/item/precision_mechanism.json",
+      "create:sturdy_sheet": "assets/create/models/item/sturdy_sheet.json"
+    }
+  },
+  "mekanism": {
+    "jar": "C:\\Users\\Ashley\\curseforge\\minecraft\\Instances\\Calemi & Krays Organized Crime 1.21.1\\mods\\Mekanism-1.21.1-10.7.19.85.jar",
+    "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+    "ingredients": {
+      "mekanism:alloy_atomic": "assets/mekanism/models/item/alloy_atomic.json",
+      "mekanism:energy_tablet": "assets/mekanism/models/item/energy_tablet.json",
+      "mekanism:ultimate_control_circuit": "assets/mekanism/models/item/ultimate_control_circuit.json"
+    }
+  },
+  "immersiveengineering": {
+    "jar": "C:\\Users\\Ashley\\curseforge\\minecraft\\Instances\\Calemi & Krays Organized Crime 1.21.1\\mods\\ImmersiveEngineering-1.21.1-12.4.2-194.jar",
+    "sha256": "45942985a4a4aebf265b8e22a0c54a96208637471f36f2532ff5d4911322debc",
+    "ingredients": {
+      "immersiveengineering:component_electronic_adv": "assets/immersiveengineering/models/item/component_electronic_adv.json"
+    }
+  },
+  "ae2": {
+    "jar": "C:\\Users\\Ashley\\curseforge\\minecraft\\Instances\\Calemi & Krays Organized Crime 1.21.1\\mods\\appliedenergistics2-19.2.18.jar",
+    "sha256": "df15a07f86ca1ca93aa66373f9d5d84dd3d4586631fceb38f4fbc85dad591e39",
+    "ingredients": {
+      "ae2:annihilation_core": "assets/ae2/models/item/annihilation_core.json",
+      "ae2:engineering_processor": "assets/ae2/models/item/engineering_processor.json"
+    }
+  }
+}

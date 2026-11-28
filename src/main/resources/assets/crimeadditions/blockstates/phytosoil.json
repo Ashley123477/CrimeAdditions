@@ -1,0 +1,89 @@
+{
+  "variants": {
+    "charged=0": [
+      {
+        "model": "crimeadditions:block/phytosoil"
+      },
+      {
+        "model": "crimeadditions:block/phytosoil",
+        "y": 90
+      },
+      {
+        "model": "crimeadditions:block/phytosoil",
+        "y": 180
+      },
+      {
+        "model": "crimeadditions:block/phytosoil",
+        "y": 270
+      }
+    ],
+    "charged=1": [
+      {
+        "model": "crimeadditions:block/phytosoil_charged"
+      },
+      {
+        "model": "crimeadditions:block/phytosoil_charged",
+        "y": 90
+      },
+      {
+        "model": "crimeadditions:block/phytosoil_charged",
+        "y": 180
+      },
+      {
+        "model": "crimeadditions:block/phytosoil_charged",
+        "y": 270
+      }
+    ],
+    "charged=2": [
+      {
+        "model": "crimeadditions:block/phytosoil_charged"
+      },
+      {
+        "model": "crimeadditions:block/phytosoil_charged",
+        "y": 90
+      },
+      {
+        "model": "crimeadditions:block/phytosoil_charged",
+        "y": 180
+      },
+      {
+        "model": "crimeadditions:block/phytosoil_charged",
+        "y": 270
+      }
+    ],
+    "charged=3": [
+      {
+        "model": "crimeadditions:block/phytosoil_charged"
+      },
+      {
+        "model": "crimeadditions:block/phytosoil_charged",
+        "y": 90
+      },
+      {
+        "model": "crimeadditions:block/phytosoil_charged",
+        "y": 180
+      },
+      {
+        "model": "crimeadditions:block/phytosoil_charged",
+        "y": 270
+      }
+    ],
+    "charged=4": [
+      {
+        "model": "crimeadditions:block/phytosoil_charged"
+      },
+      {
+        "model": "crimeadditions:block/phytosoil_charged",
+        "y": 90
+      },
+      {
+        "model": "crimeadditions:block/phytosoil_charged",
+        "y": 180
+      },
+      {
+        "model": "crimeadditions:block/phytosoil_charged",
+        "y": 270
+      }
+    ]
+  }
+}

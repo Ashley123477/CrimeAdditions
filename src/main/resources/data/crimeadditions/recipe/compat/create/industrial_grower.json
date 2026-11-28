@@ -1,0 +1,66 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "pattern": [
+    "HCGCH",
+    "CPEPC",
+    "VFMFV",
+    "SPBPS",
+    "HCGCH"
+  ],
+  "key": {
+    "H": {
+      "item": "immersiveengineering:heavy_engineering"
+    },
+    "C": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "G": {
+      "item": "ae2:quartz_vibrant_glass"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "E": {
+      "item": "immersiveengineering:ethanol_bucket"
+    },
+    "V": {
+      "item": "create:sturdy_sheet"
+    },
+    "F": {
+      "item": "crimeadditions:phytogro"
+    },
+    "M": {
+      "item": "mekanism:ultimate_energy_cube"
+    },
+    "S": {
+      "item": "mekanism:steel_casing"
+    },
+    "B": {
+      "item": "ae2:engineering_processor"
+    }
+  },
+  "result": {
+    "id": "crimeadditions:industrial_grower",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "crimeadditions:industrial_growing",
+  "plant": {
+    "item": "minecraft:red_mushroom"
+  },
+  "consume_plant": false,
+  "water": 750,
+  "phytogro": 1,
+  "energy": 48000,
+  "duration": 480,
+  "outputs": [
+    {
+      "item": {
+        "id": "minecraft:red_mushroom"
+      },
+      "min": 2,
+      "max": 3,
+      "chance": 1.0
+    }
+  ],
+  "substrate": {
+    "item": "minecraft:mycelium"
+  }
+}

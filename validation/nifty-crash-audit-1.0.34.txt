@@ -1,0 +1,195 @@
+CrimeAdditions vending and trash-can crash audit - 1.0.34
+18 October 2026, Europe/London
+
+Release
+  build/libs/crimeadditions-1.0.34.jar
+  Size: 1,445,427 bytes
+  SHA-256: 910394b7414e5058ef9a6f08eb05df0698a78ccbd1974631b758998ae49712e4
+  A matching .jar.sha256 file is included alongside the JAR.
+
+Outcome
+  Five defects were reproduced in the unmodified 1.0.33 implementation and
+  corrected in CrimeAdditions. The final full suite passes 25 tests for each of
+  three deterministic seeds, with AE2 present and absent. Minimal-dependency
+  and absent-Nifty startup checks also pass. Real client stress checks pass
+  across 24 target blocks before and after a complete process restart. Earlier
+  generated 1.0.32 vending and 1.0.33 trash saves pass upgrade checks.
+
+Confirmed defects and fixes
+
+1. Invalid vending inventory allocation
+   A serialized Inventory.Size of -1 throws NegativeArraySizeException in the
+   inherited generic inventory loader. Other sizes change the cabinet's slot
+   count; extreme positive values risk an excessive allocation.
+   Fix: normalize the vending cabinet inventory to 27 slots before invoking the
+   inherited loader. Preserve valid stock in those slots and do not mutate the
+   incoming tag. Tested sizes: -1, 0, 1, 26, 27, 28, 1,024 and Integer.MAX_VALUE.
+   The negative control catches the thrown exception in GameTest; it does not
+   intentionally crash a live server or allocate a huge control inventory.
+
+2. Invalid secondary prices marked initialized
+   A four-element saved price array containing zero or negative values was
+   rejected, but its initialized flag remained true. This bypassed recovery to
+   configured defaults and left the built-in fallback values in use.
+   Fix: require both correct length and all-positive values before accepting
+   the initialized flag. Valid saved prices are preserved. Tests change the
+   disposable server's defaults to 41/42/43/44 to prove real config recovery.
+
+3. Bin data reload forgets open viewers
+   Reloading NBT into the existing bin entity cleared its viewer IDs even
+   though menus remained open. A subsequent inventory operation could start
+   cleanup while someone was still using the GUI.
+   Fix: preserve viewer accounting on same-instance data reload. Fresh entities
+   already start without viewers. Reconcile the loaded state against viewers.
+   Reproduced through the same loadWithComponents entry point used by block-data
+   edits, and repeated with a real networked client GUI open.
+
+4. Bin data reload retains absent slots
+   Nifty's loader updates ItemN tags present in a snapshot without clearing
+   missing slots. Applying a replacement snapshot to an existing bin could
+   therefore leave removed items behind.
+   Fix: clear the native inventory before loading the replacement snapshot,
+   scoped only to the nine bin IDs. Storage crates keep original behavior.
+   Tested absent last-slot data, real GUI synchronization and randomized reloads.
+
+5. Corrupt far-future cleanup deadline
+   A saved deadline of Long.MAX_VALUE effectively disables cleanup.
+   Fix: cap a non-empty bin's future deadline to one normal five-minute window.
+   Replace a conflicting scheduled callback so Minecraft's queue deduplication
+   cannot hide the repair. Test both normal loading and live loading while a
+   viewer remains open, followed by a last-close and actual scheduled expiry.
+
+Changes are limited to the vending loader, the trash entity mixin, versioning,
+test fixtures/run options and documentation. No CEconomy source, binary or
+dependency changes. Native block/entity IDs, models, prices in valid saves,
+ownership, stock, fixed admin policy and inert non-Creative placements remain.
+No unrelated block was added to the vending entity type.
+
+Negative control
+  Saved baseline: build/crash-audit/crimeadditions-1.0.33-control.jar
+  SHA-256: bb3a41bd9d27a7651e328aefeb5f8ba9cdc4d3e66ca03cba9c37948e38b67280
+  The initial adversarial run against unmodified 1.0.33 produced 15 passes and
+  five failures, exactly the five reproducers above. Its log/XML are retained.
+
+Final server matrix
+  Seed       AE2      Full suite
+  548821     present  25 passed, 0 failed, 0 errors, 0 skipped
+  9917281    absent   25 passed, 0 failed, 0 errors, 0 skipped
+  20261018   present  25 passed, 0 failed, 0 errors, 0 skipped
+
+  Nifty with Create/Confectionery/Curios/AE2 absent: 3 passed.
+  Nifty entirely absent: 1 startup/registration check passed.
+  Total final server test executions: 79, including repeated seeds/configurations.
+
+Stress volume in the three full server runs
+  27,000 seeded trash lifecycle operations checked against an independent model:
+    insert, partial/whole extraction, clear, multiple viewers, spectator viewer,
+    close, time advance, stale callback, instance replacement and live NBT load.
+    Every operation checks all 27 slots and the exact expected deadline.
+  6,000 successful randomized vending purchases across four variants and two
+    customers, checking exact wallet debits, item/amount delivery and unchanged
+    primary settings after every transaction.
+  18,105 invalid/overflow/stale purchase-handler calls, with unchanged balances.
+  258 truncated codec-buffer rejection checks plus extreme-value round trips.
+    These are decoder-unit checks, not malformed bytes sent to a live server.
+  Actual copied-NBT BlockItem placements: Creative/Survival, crouching/standing,
+    all four variants. Copied active data cannot reactivate Survival placements;
+    valid copied prices remain and ownership follows the placing player.
+  Nested shulker/custom-name products, hopper insertion, stack-limit differences,
+    whole-slot and partial removal, absurd trade amounts, integer multiplication
+    overflow, invalid price edits and detached/replaced-machine packet rejection.
+  Breaking and exploding every bin with two viewers: contents drop exactly once,
+    old menus become invalid, and stale Shift-clicks cannot extract dropped stock.
+  Existing emerald rejection, wallet/bank atomicity, dispense notification,
+    upper-half security/drop handling and all 15 shared-class isolation checks.
+
+Loaded-map stress
+  Each full run creates 2,048 bins and verifies they have no per-entity ticker.
+  Empty-bin loading queues no cleanup and does not dirty their chunks.
+  Filling 512 bins with 10,240 insert operations queues exactly 512 callbacks.
+  The deadline clears all contents, leaving no recurring scheduled work.
+  Cleanup timings are recorded in each final-seed log. They measure one isolated
+  batch of 512 callbacks, not overall modpack TPS, FPS or a live-map benchmark.
+  Test tickets are used only to make the disposable fixture's chunks fully
+  block-ticking and entity-loaded. Production cleanup never forces chunks.
+
+Real client and integrated-server stress
+  AE2 19.2.18 and JEI 19.57.0.450 loaded with Nifty 1.35.6.
+  First run: 24/24 target blocks pass.
+  Full process restart/reload: 24/24 pass again.
+  Targets: four vending variants, nine bin variants, and eleven non-vending
+    blocks using Nifty's shared vending class, including the west-facing ATM.
+  Actual AE2 highlight events are dispatched through its installed listener.
+  Native interaction packets open the real vending/chest screens.
+  Each vending variant checks:
+    50 successful mixed-product purchase payloads and exact total debit;
+    50 refused full-inventory purchases with no charge and visible GUI errors;
+    100 post-close purchase replays with no charge;
+    256 invalid purchase payloads and 256 invalid price payloads;
+    80 resize/reinitialization cycles with stable slot coordinates;
+    invalid 19-digit price-editor input without an unhandled exception;
+    block replacement while the GUI is open, followed by safe closure and outline.
+  Across both real-client passes: 5,696 vending payloads, including 400 successful
+    purchases, 400 full-inventory refusals and 800 post-close replays.
+  Each bin checks native Shift-click deposits, live NBT reload while open,
+    missing-slot removal reflected in the GUI, last-close cleanup, empty reopen
+    and replacement while its GUI is open. Other shared-class blocks open no
+    vending/bin menu.
+
+Upgrade checks
+  Generated 1.0.33 trash world: nine saved inventories and their exact deadlines
+    survive loading in 1.0.34, followed by nine repeated GUI/cleanup checks.
+  Generated 1.0.32 vending world: saved custom prices remain 47/11/13/17/19;
+    all four variants and eleven unrelated blocks pass client outline/use checks.
+
+Method and limits
+  Timer tests advance only disposable worlds' game-time clocks and execute
+  Minecraft's scheduled block-tick queue at boundaries. Production cleanup is
+  still 6,000 ticks. Chunk-load tests wait for fully ticking chunks; an initial
+  fixture that only retrieved chunks did not meet that condition and was fixed.
+  The first client harness assumed all products stacked to 64. Confectionery
+  bars are non-stackable; capacity refusals were correct behavior. The final
+  harness separately verifies fitting purchases and full-inventory refusals.
+  Those test-fixture corrections are not counted as product defects.
+  Runtime testing uses dedicated GameTestServer plus one real client/integrated
+  server; concurrent viewers are additionally exercised with server test players.
+  This is not a test of every mod in the live pack or two independent remote
+  clients. No claim is made that all possible bugs are eliminated.
+
+Environment and packaging
+  Java 21.0.12; Minecraft 1.21.1; NeoForge 21.1.262; CEconomy 1.0.14;
+  NiftyBlocks 1.35.6; Create 6.0.10; Confectionery 1.1.3; Curios 9.5.1;
+  AE2 19.2.18; GuideME 21.1.19; JEI 19.57.0.450 in client stress runs.
+  Offline build, GameTest compilation and all release packaging checks pass.
+  All 24 packaged vending/trash integration classes match compiled runtime-tested
+  bytecode. Version 1.0.34 and both mixin configurations are registered; no
+  GameTest/development classes or Nifty binaries are bundled.
+  CEconomy JAR remains SHA-256:
+    67befa8ee0365c9d161db5e9e6b2512adc9059b3a906a4c2e5635e519f701f2d
+
+Reproduce (commands use the staged, read-only dependency copies)
+  gradlew.bat --offline --no-daemon runGameTestServer -PvendingChecks
+    -PpackModsDir=build/vending-1.0.32-mods -PcrashChecks -PwithAe2
+    -PwithoutMekanism -PwithoutJei -PstressSeed=548821
+  Repeat with seed 20261018; omit -PwithAe2 and use 9917281 for the no-AE2 run.
+  Add -PminimalChecks and use build/crash-audit/minimal-mods or empty-mods as
+    packModsDir for the optional-dependency checks (omit -PwithAe2).
+  gradlew.bat --offline --no-daemon runClient -PvendingChecks
+    -PpackModsDir=build/vending-1.0.32-mods -PwithAe2 -PwithoutMekanism
+    -PcrashClient=true
+  Repeat with -PcrashReload=true to reopen only that run's generated world.
+  gradlew.bat --offline --no-daemon build compileGametestJava
+
+Evidence
+  validation/nifty-crash-audit-1.0.34/ contains the failed control log/XML,
+    three final-seed logs/XML, minimal/absent-Nifty logs/XML, two client stress
+    logs, two saved-world upgrade logs and the release-build log.
+  A machine-readable results.json in that directory records verified counts,
+    performance samples and the artifact hash.
+  Source tests: IntegrationAbuseTests, IntegrationLoadTests,
+    IntegrationMinimalTests and IntegrationCrashClient in src/gametest.
+
+No deployment, live-server changes, synced-reference edits, original-world
+access/modification or original-playerdata edits were performed. All created
+worlds, temporary tickets, test players and dependency copies are inside this
+CrimeAdditions checkout. The earlier upgrade worlds were generated test worlds.

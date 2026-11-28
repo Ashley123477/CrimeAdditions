@@ -1,0 +1,78 @@
+# eclipse
+bin/
+!**/src/**/bin/
+*.launch
+.settings
+.metadata
+.classpath
+.project
+.factorypath
+.apt_generated
+.eclipse/
+eclipse
+
+# idea
+out/
+!**/src/**/out/
+*.ipr
+*.iws
+*.iml
+.idea/
+.run/
+
+# vscode / os
+.vscode/
+.DS_Store
+Thumbs.db
+
+# gradle
+build/
+!**/src/**/build/
+.gradle/
+.gradle-user/
+.offline-ci/
+
+# minecraft run folders
+run/
+run-*/
+!**/src/**/run/
+logs/
+**/src/generated/**/.cache/
+repo/
+!**/src/**/repo/
+
+# jars (the Gradle wrapper and the deliberately vendored build deps are kept)
+jars/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+!libs/vendor/*.jar
+libs/vendor/calemicrime-*.jar
+
+# logs
+*.log
+
+# python
+__pycache__/
+*.pyc
+
+# secrets and local settings
+.env
+.env*
+*.local.json
+local.properties
+gradle-local.properties
+secrets.properties
+
+# Never commit executables
+*.exe
+
+# local source art, references and texture-import tooling (not part of the mod source)
+art/
+docs/TEXTURE-SOURCES.md
+tools/import_textures.cjs
+tools/import_banknote_art.cjs
+tools/import_grower_textures.cjs
+
+# local working reports
+/REPORT-*.txt
+/client-smoke-passed.txt

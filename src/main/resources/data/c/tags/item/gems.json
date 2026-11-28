@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#c:gems/sulfur",
+    "#c:gems/niter",
+    "#c:gems/apatite"
+  ]
+}

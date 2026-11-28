@@ -1,0 +1,112 @@
+{
+  "version": "1.0.41",
+  "verified_on": "2026-10-21",
+  "suites": {
+    "baseline": {
+      "passed": 64,
+      "failed": 0,
+      "skipped": 1,
+      "report": "build\\ci-gametest\\baseline\\test-results\\gametest.xml",
+      "skip_reasons": [
+        "Required integration mod is absent: immersiveengineering"
+      ]
+    },
+    "ae2": {
+      "passed": 64,
+      "failed": 0,
+      "skipped": 1,
+      "report": "build\\ci-gametest\\ae2\\test-results\\gametest.xml",
+      "skip_reasons": [
+        "Required integration mod is absent: immersiveengineering"
+      ]
+    },
+    "quests": {
+      "passed": 26,
+      "failed": 0,
+      "skipped": 2,
+      "report": "build\\ci-gametest\\quests\\test-results\\gametest.xml",
+      "skip_reasons": [
+        "Original-pack migration not selected; requires -PquestMigrationChecks and explicit read-only fixture paths",
+        "Required integration mod is absent: calemicrime"
+      ]
+    },
+    "party": {
+      "passed": 27,
+      "failed": 0,
+      "skipped": 1,
+      "report": "build\\ci-gametest\\party\\test-results\\gametest.xml",
+      "skip_reasons": [
+        "Original-pack migration not selected; requires -PquestMigrationChecks and explicit read-only fixture paths"
+      ]
+    },
+    "cavemine": {
+      "passed": 8,
+      "failed": 0,
+      "skipped": 1,
+      "report": "build\\ci-gametest\\cavemine\\test-results\\gametest.xml",
+      "skip_reasons": [
+        "Required integration mod is absent: create"
+      ]
+    },
+    "npc": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "report": "build\\ci-gametest\\npc\\test-results\\gametest.xml",
+      "skip_reasons": []
+    },
+    "vending": {
+      "passed": 31,
+      "failed": 0,
+      "skipped": 0,
+      "report": "build\\release-1.0.41-tests\\vending-pinned.xml",
+      "skip_reasons": []
+    },
+    "dupes": {
+      "passed": 30,
+      "failed": 0,
+      "skipped": 0,
+      "report": "build\\ci-gametest\\dupes\\test-results\\gametest.xml",
+      "skip_reasons": []
+    },
+    "trash-c2me-scalablelux": {
+      "passed": 31,
+      "failed": 0,
+      "skipped": 0,
+      "report": "build\\release-1.0.41-tests\\trash-c2me-scalablelux.xml",
+      "skip_reasons": []
+    }
+  },
+  "gameplay_passed": 286,
+  "optional_skips": 6,
+  "tooling": {
+    "passed": 19,
+    "failed": 0,
+    "command": "python -m unittest discover -s tools -p 'test_*.py'"
+  },
+  "total_passed": 305,
+  "restart": "PASS: fresh server process; 15 native item stacks match exact saved counts and components.",
+  "client_smoke": "Integrated-server startup; native quest sync; quest panel and client mixins; server template transfer; block, fluid and block-entity ghost rendering; actual client structure clicks preserve building items and respect validation filters.",
+  "compatibility_artifacts": {
+    "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.123.jar": "ba33f46c615192494ad1c1ede8a85a1a884736eb4ac5b8bb24b357deb0692809",
+    "ScalableLux-neoforge-0.3.0-alpha.0.8-all.jar": "f2bbe8646a6b813e9af10a9a381550e71412c7df2ea9dbcdfd77bc66c669a92a"
+  },
+  "build": {
+    "status": "passed",
+    "log": "build/release-1.0.41-tests/build-publish.log",
+    "configuration_cache": true
+  },
+  "artifact": {
+    "path": "build\\libs\\crimeadditions-1.0.41.jar",
+    "published": "C:\\Users\\Ashley\\Desktop\\Modding\\C&KOrganizedCrime Workspace\\LATEST BUILT JARS\\crimeadditions-1.0.41.jar",
+    "sha256": "5cb78f59f0f6170e4ba47746f50cf8f934c51038049f573a9d915d6e9e988c24",
+    "bytes": 1478955,
+    "tested_classes_match": [
+      "com/ashley/crimeadditions/compat/trash/TrashPartBlock.class",
+      "com/ashley/crimeadditions/compat/trash/TrashParts.class",
+      "com/ashley/crimeadditions/compat/trash/TrashParts$Scan.class",
+      "com/ashley/crimeadditions/compat/trash/TrashParts$Repair.class"
+    ],
+    "verification_classes_leaked": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ores/sulfur",
+    "#c:ores/niter",
+    "#c:ores/apatite",
+    "crimeadditions:certus_quartz_ore",
+    "crimeadditions:deepslate_certus_quartz_ore"
+  ]
+}

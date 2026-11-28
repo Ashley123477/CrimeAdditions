@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DPS",
+    "AXB",
+    "SPD"
+  ],
+  "key": {
+    "S": {
+      "item": "create:sturdy_sheet"
+    },
+    "P": {
+      "item": "crimeadditions:apatite"
+    },
+    "A": {
+      "item": "ae2:engineering_processor"
+    },
+    "B": {
+      "item": "immersiveengineering:component_electronic_adv"
+    },
+    "X": {
+      "item": "crimeadditions:phytogro"
+    },
+    "D": {
+      "item": "crimeadditions:apatite_dust"
+    }
+  },
+  "result": {
+    "id": "crimeadditions:nutrient_recycler_augment",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    }
+  ]
+}

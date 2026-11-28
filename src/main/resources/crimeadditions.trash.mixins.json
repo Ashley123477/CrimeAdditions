@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ashley.crimeadditions.compat.mixin.trash",
+  "plugin": "com.ashley.crimeadditions.compat.mixin.trash.TrashMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["TrashBlockMixin", "TrashEntityMixin", "TrashBarrelMixin", "TrashTypeMixin", "TrashGeometryMixin"],
+  "injectors": {"defaultRequire": 1}
+}

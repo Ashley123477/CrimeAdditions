@@ -1,0 +1,489 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "prison_escape"
+	group: "0267CEA03B3D769B"
+	hide_quest_details_until_startable: true
+	icon: {
+		id: "mcwdoors:jail_door"
+	}
+	id: "4A0D7C844EA23627"
+	images: [{
+		click_action: "open_uri:https://organizedcrime.notion.site/Disclaimer-f1a87bfc38354ea98a4fc3e4fa27f890?pvs=4"
+		height: 4.0d
+		id: "65FFD7D2539637A7"
+		image: "calemicrime:textures/gui/logo.png"
+		rotation: 0.0d
+		width: 11.0d
+		x: 0.0d
+		y: -3.0d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			dependencies: ["51D8E1F43602F4BC"]
+			icon: {
+				id: "ceconomy:wallet"
+			}
+			id: "65D3337AC46BC157"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "148D6BED501373E1"
+				item: {
+					count: 1
+					id: "ceconomy:wallet"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "supplementaries:speaker_block"
+				}
+				id: "054C5687938009A9"
+				type: "custom"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["010D7BFE41368A28"]
+			icon: {
+				id: "calemicrime:cannabis_leaf"
+			}
+			id: "51D8E1F43602F4BC"
+			rewards: [{
+				id: "229F3D630769DF19"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2EE41CF16D263D8E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["51D8E1F43602F4BC"]
+			icon: {
+				id: "createdeco:orange_placard"
+			}
+			id: "25BEC8663042A0B0"
+			rewards: [
+				{
+					id: "288D089B3756DC5F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 5
+					id: "6B9052A8C3826E79"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "08EFA7BB2013CD4D"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["51D8E1F43602F4BC"]
+			id: "42FEC2AEB682187A"
+			rewards: [{
+				id: "68CEF27B0680386C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			tasks: [{
+				count: 8L
+				id: "1BEA5780E45D04ED"
+				item: { count: 1, id: "create:limestone" }
+				type: "calemicrime:sell"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["42FEC2AEB682187A"]
+			id: "5AE72DBAB1485B18"
+			rewards: [{
+				id: "2498AC83B56D84EE"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7C3EBE8307C8FB62"
+				item: { count: 1, id: "supplementaries:key" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["42FEC2AEB682187A"]
+			id: "43133F8B0F84D60D"
+			rewards: [
+				{
+					count: 16
+					id: "1C049E0D1EC95013"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5B08CAF8401AF30A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 5L
+				id: "169968076CD7B50F"
+				item: { count: 1, id: "minecraft:beetroot_soup" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5AE72DBAB1485B18"]
+			id: "64CDF776DF54EEC9"
+			rewards: [{
+				id: "73DEF78E7BD71054"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "mcwdoors:jail_door"
+				}
+				id: "673C98AA60DD0AC1"
+				ignore_dimension: false
+				position: [I;
+					-307
+					78
+					898
+				]
+				size: [I;
+					3
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["73D811FED174B9AC"]
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			id: "1A050D5F55DA6472"
+			rewards: [
+				{
+					count: 3
+					id: "66188EA7EDCAD0A3"
+					item: {
+						count: 1
+						id: "ceconomy:silver_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1EA50658038DF766"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "229F1866E885872C"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "minecraft:beetroot_soup"
+			}
+			id: "4E30AE83DF61D1D8"
+			tasks: [{
+				icon: {
+					id: "supplementaries:speaker_block"
+				}
+				id: "3178AFA8973D065F"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4E30AE83DF61D1D8"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "chipped:reinforced_oak_crate"
+			}
+			id: "73D811FED174B9AC"
+			rewards: [{
+				auto: "enabled"
+				command: "/scoreboard players set @p SusSoup 1"
+				id: "6EABE470B66F281E"
+				type: "command"
+			}]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "7D4565A344B069AA"
+				ignore_dimension: false
+				position: [I;
+					-278
+					78
+					942
+				]
+				size: [I;
+					1
+					1
+					1
+				]
+				type: "location"
+			}]
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "nifty:stop_sign"
+			}
+			id: "010D7BFE41368A28"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "msg @p &4We appreciate you accepting the Disclaimer, Welcome to the server."
+					id: "4276BC3D8FDB306D"
+					team_reward: false
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p complete 239ABB90C5FA3664"
+					id: "14690C854000B74F"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p complete 233EE31CDFC7EE18"
+					id: "05F636A0E137EF63"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0348F505B84C6D4D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64CDF776DF54EEC9"]
+			id: "3357258A95C6A600"
+			rewards: [
+				{
+					id: "179019D1FD2EDD1E"
+					item: {
+						count: 1
+						id: "create_confectionery:full_chocolate_bar"
+					}
+					type: "item"
+				}
+				{
+					id: "0FC1A11CB45108E5"
+					type: "xp"
+					xp: 10
+				}
+				{
+					auto: "enabled"
+					command: "/minecraft:tp @p -764 81 404"
+					id: "0DABEA2BF5E9C6BC"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/effect give @p minecraft:blindness 5 5 true"
+					id: "272D800776225E74"
+					type: "command"
+				}
+			]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "50E082826F342BF7"
+				ignore_dimension: false
+				position: [I;
+					-339
+					80
+					905
+				]
+				size: [I;
+					4
+					2
+					2
+				]
+				type: "location"
+			}]
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["0050F449798A3D34"]
+			icon: {
+				id: "moa_science:biombo_m_azul_c"
+			}
+			id: "5B144A2749130774"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "28E072B20A45E5BF"
+				ignore_dimension: false
+				position: [I;
+					-323
+					79
+					936
+				]
+				size: [I;
+					3
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0050F449798A3D34"]
+			icon: {
+				id: "mekanism:security_desk"
+			}
+			id: "203A5A0A540C4D25"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "1DF789CB94266DFC"
+				ignore_dimension: false
+				position: [I;
+					-327
+					78
+					936
+				]
+				size: [I;
+					3
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["51D8E1F43602F4BC"]
+			id: "0050F449798A3D34"
+			tasks: [{
+				id: "62997E14E7B9BA08"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5B144A2749130774"]
+			icon: {
+				id: "simplehats:clockface"
+			}
+			id: "35B6C29656B9939A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p reset 5B144A2749130774"
+					id: "02AC75E2B51A9FB1"
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p reset 35B6C29656B9939A"
+					id: "438B8B32BDDB0F01"
+					type: "command"
+				}
+			]
+			tasks: [{
+				elapsedTime: 604800L
+				gameTime: "auto"
+				id: "5978618628E8E011"
+				type: "questsadditions:time"
+			}]
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["203A5A0A540C4D25"]
+			icon: {
+				id: "simplehats:clockface"
+			}
+			id: "732892C01DE7E955"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p complete 239ABB90C5FA3664"
+					id: "661AAC39012B63E5"
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/ftbquests change_progress @p reset 203A5A0A540C4D25"
+					id: "7AC253EB217C1A05"
+					type: "command"
+				}
+			]
+			tasks: [{
+				elapsedTime: 604800L
+				gameTime: "auto"
+				id: "1B55BCF3275C507C"
+				type: "questsadditions:time"
+			}]
+			x: 5.0d
+			y: 5.5d
+		}
+		{
+			icon: {
+				id: "createdeco:orange_placard"
+			}
+			id: "14D3C3781143BCE6"
+			tasks: [{
+				id: "1659A8793B3864B0"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 4.5d
+		}
+	]
+}

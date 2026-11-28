@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "crimeadditions:block/amaranth_block_side",
+    "end": "crimeadditions:block/amaranth_block_end"
+  }
+}

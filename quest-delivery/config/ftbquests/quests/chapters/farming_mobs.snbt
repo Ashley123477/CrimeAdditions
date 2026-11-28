@@ -1,0 +1,159 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "farming_mobs"
+	group: "144D0F84A54362D9"
+	icon: {
+		components: {
+			"hostilenetworks:data_model": "hostilenetworks:zombie"
+		}
+		id: "hostilenetworks:data_model"
+	}
+	id: "68384A03B5FB2186"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:zombie"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "1D6B3EF8B141CE2F"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "4100CE277510013E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7025C94B331C06AD"]
+			id: "0F869BBEFEB29194"
+			tasks: [{
+				id: "10F62D335B5EA718"
+				item: { count: 1, id: "hostilenetworks:sim_chamber" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7025C94B331C06AD"]
+			id: "56816EFBC79D6C72"
+			tasks: [{
+				id: "0C21983284504070"
+				item: { count: 1, id: "hostilenetworks:loot_fabricator" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1D6B3EF8B141CE2F"]
+			icon: {
+				id: "hostilenetworks:sim_chamber"
+			}
+			id: "7025C94B331C06AD"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "12FF5065CC760042"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.875d
+		}
+		{
+			dependencies: [
+				"56816EFBC79D6C72"
+				"0F869BBEFEB29194"
+			]
+			icon: {
+				id: "hostilenetworks:sim_chamber"
+			}
+			id: "28CAB49E03F47718"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "526C4B2FCE1FD026"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["28CAB49E03F47718"]
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:glow_squid"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "57662E3E23A86AFD"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "3840EE18165635DA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["57662E3E23A86AFD"]
+			id: "20BEA87BF7D62E9B"
+			tasks: [{
+				id: "7414B7323A8158E5"
+				item: { components: { "hostilenetworks:data_model": "hostilenetworks:glow_squid" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["20BEA87BF7D62E9B"]
+			id: "26C7B4DFC93F8F9B"
+			tasks: [{
+				id: "434A461BBEFCAE8D"
+				item: { components: { "hostilenetworks:data_model": "hostilenetworks:glow_squid" }, count: 1, id: "hostilenetworks:prediction" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["26C7B4DFC93F8F9B"]
+			id: "71E5AC0A595FE6C6"
+			tasks: [{
+				id: "0F9886FB175B3E7A"
+				item: { count: 1, id: "minecraft:glow_ink_sac" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["71E5AC0A595FE6C6"]
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:glow_squid"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "3A06BC377FED0177"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "393649FCC07B5A59"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -12.5d
+		}
+	]
+}

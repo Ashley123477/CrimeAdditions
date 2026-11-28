@@ -1,0 +1,6 @@
+{
+  "vending_dispense": {
+    "subtitle": "subtitles.crimeadditions.vending_dispense",
+    "sounds": [{"name": "crimeadditions:vending_dispense", "attenuation_distance": 24}]
+  }
+}

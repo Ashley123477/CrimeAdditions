@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "crimeadditions:block/beetroot_block_top",
+    "bottom": "crimeadditions:block/beetroot_block_bottom",
+    "side": "crimeadditions:block/beetroot_block_side"
+  }
+}

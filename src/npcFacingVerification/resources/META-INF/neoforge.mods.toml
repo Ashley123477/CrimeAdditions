@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="npc_facing_verification"
+version="1.0"
+displayName="NPC facing test harness"
+[[mixins]]
+config="npc-facing-tests.mixins.json"

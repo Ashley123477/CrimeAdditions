@@ -1,0 +1,933 @@
+{
+	retired_quests: [
+		{
+			size: 1.5d
+			x: 0.0d
+			y: -9.0d
+			id: "275D0F27F6B78884"
+			title: "Added Security"
+			tasks: [{
+				type: "item"
+				item: "ae2:security_station"
+				id: "195BCDFA067D4917"
+			}]
+			dependencies: ["18DE6F3E7AB5A39D"]
+		}
+		{
+			subtitle: "Guide"
+			icon: "create:clipboard"
+			x: -1.5d
+			y: -4.0d
+			description: [
+				"A list of all resources needed to craft a Pulverizer."
+				""
+				"This quest does not have to be completed."
+			]
+			optional: 1b
+			id: "0B0C795E69E064DD"
+			title: "Pulverizer: Checklist"
+			tasks: [
+				{
+					count: 2L
+					item: "minecraft:flint"
+					id: "5D4A897E1084E304"
+					type: "item"
+				}
+				{
+					count: 4L
+					item: "minecraft:cobblestone"
+					id: "1A8078816D5E64AE"
+					type: "item"
+				}
+				{
+					count: 6L
+					item: "minecraft:iron_ingot"
+					id: "09B6DF35F24663AA"
+					type: "item"
+				}
+				{
+					count: 3L
+					item: {
+						id: "itemfilters:tag"
+						Count: 1b
+						tag: {
+							value: "minecraft:planks"
+						}
+					}
+					id: "5BB3B27142270D06"
+					type: "item"
+					title: "3x Wood Planks"
+				}
+				{
+					count: 4L
+					item: "minecraft:sand"
+					id: "2CCE21F767EBD191"
+					type: "item"
+				}
+				{
+					count: 4L
+					item: "thermal:tin_ingot"
+					id: "04FE20B0FC342D91"
+					type: "item"
+				}
+				{
+					count: 8L
+					item: "minecraft:copper_ingot"
+					id: "59F3C9BE4B3D23EE"
+					type: "item"
+				}
+				{
+					count: 2L
+					item: "minecraft:redstone"
+					id: "73792FC6490275FE"
+					type: "item"
+				}
+				{
+					type: "item"
+					item: "minecraft:gold_ingot"
+					id: "479BAD1E14D78A6F"
+				}
+			]
+			dependencies: ["2F69A7BF944E05BB"]
+		}
+		{
+			icon: "minecraft:crafting_table"
+			x: 0.0d
+			y: -4.0d
+			description: [
+				"Craft a Pulverizer."
+				""
+				"Supply it with energy to function."
+			]
+			id: "175C1A3EB524AB5B"
+			title: "Pulverizer: Crafting"
+			tasks: [{
+				type: "item"
+				item: "thermal:machine_pulverizer"
+				id: "2005E89FC879F0DF"
+			}]
+			dependencies: ["2F69A7BF944E05BB"]
+		}
+		{
+			subtitle: "Guide"
+			icon: "create:clipboard"
+			x: -1.5d
+			y: -8.5d
+			description: [
+				"A list of all resources needed to craft a Blast Chiller."
+				""
+				"This quest does not have to be completed."
+			]
+			optional: 1b
+			id: "2C4BE32331BECF1B"
+			title: "Blast Chiller: Checklist"
+			tasks: [
+				{
+					count: 5L
+					item: "minecraft:sand"
+					id: "6A32DA896522AF13"
+					type: "item"
+				}
+				{
+					count: 18L
+					item: "minecraft:ice"
+					id: "23C90A1EAD8152C1"
+					type: "item"
+				}
+				{
+					count: 5L
+					item: "minecraft:iron_ingot"
+					id: "5650DFB54FA1B456"
+					type: "item"
+				}
+				{
+					count: 4L
+					item: "thermal:tin_ingot"
+					id: "33800207A62AC2F6"
+					type: "item"
+				}
+				{
+					count: 2L
+					item: "minecraft:redstone"
+					id: "3690081CFA2570C7"
+					type: "item"
+				}
+				{
+					type: "item"
+					item: "minecraft:gold_ingot"
+					id: "391153A471285057"
+				}
+				{
+					count: 3L
+					item: {
+						id: "itemfilters:tag"
+						Count: 1b
+						tag: {
+							value: "forge:dusts/nickel"
+						}
+					}
+					id: "0502F8E53E30CB7C"
+					type: "item"
+					title: "3x Nickel Dust"
+				}
+				{
+					count: 6L
+					item: {
+						id: "itemfilters:tag"
+						Count: 1b
+						tag: {
+							value: "forge:dusts/iron"
+						}
+					}
+					id: "4A406C2ADD5771C6"
+					type: "item"
+					title: "6x Iron Dust"
+				}
+			]
+			dependencies: ["63DA470832480F5A"]
+		}
+		{
+			icon: "minecraft:crafting_table"
+			x: 0.0d
+			y: -8.5d
+			description: [
+				"Craft a Blast Chiller."
+				""
+				"Supply it with energy to function."
+			]
+			id: "336D51434F07EAF7"
+			title: "Blast Chiller: Crafting"
+			tasks: [{
+				type: "item"
+				item: "thermal:machine_chiller"
+				id: "4EEACE8C80D2190B"
+			}]
+			dependencies: ["63DA470832480F5A"]
+		}
+		{
+			subtitle: "Guide"
+			icon: "create:clipboard"
+			x: 1.5d
+			y: -8.5d
+			description: [
+				"A list of all resources needed for the Pyrolyzer."
+				""
+				"This quest does not have to be completed."
+			]
+			optional: 1b
+			id: "18B38618CABBB530"
+			title: "Pyrolyzer: Checklist"
+			tasks: [
+				{
+					count: 4L
+					item: "minecraft:sand"
+					id: "7DCD6A961295C1E4"
+					type: "item"
+				}
+				{
+					count: 5L
+					item: "minecraft:iron_ingot"
+					id: "6612EB3DE865B4B9"
+					type: "item"
+				}
+				{
+					count: 4L
+					item: "thermal:tin_ingot"
+					id: "3A9D82B0AC3B19F9"
+					type: "item"
+				}
+				{
+					count: 2L
+					item: "minecraft:redstone"
+					id: "367B98D07EE70717"
+					type: "item"
+				}
+				{
+					type: "item"
+					item: "minecraft:gold_ingot"
+					id: "6035CD57124F91E1"
+				}
+				{
+					count: 8L
+					item: "minecraft:netherrack"
+					id: "20C26F62774285E4"
+					type: "item"
+				}
+				{
+					count: 4L
+					item: {
+						id: "itemfilters:tag"
+						Count: 1b
+						tag: {
+							value: "forge:dusts/copper"
+						}
+					}
+					id: "4D664F69D3766BBD"
+					type: "item"
+					title: "4x Copper Dust"
+				}
+				{
+					count: 4L
+					item: {
+						id: "itemfilters:tag"
+						Count: 1b
+						tag: {
+							value: "forge:dusts/nickel"
+						}
+					}
+					id: "00CD04D91F650DBE"
+					type: "item"
+					title: "4x Nickel Dust"
+				}
+			]
+			dependencies: ["53D8979053E48F9B"]
+		}
+		{
+			icon: "minecraft:crafting_table"
+			x: 3.0d
+			y: -8.5d
+			description: [
+				"Craft a Pyrolyzer."
+				""
+				"Supply it with energy to function."
+			]
+			id: "0C1334988E1EDD69"
+			title: "Pyrolyzer: Crafting"
+			tasks: [{
+				type: "item"
+				item: "thermal:machine_pyrolyzer"
+				id: "1B8A1F28144270B3"
+			}]
+			dependencies: ["53D8979053E48F9B"]
+		}
+		{
+			subtitle: "Guide"
+			icon: "create:clipboard"
+			x: 4.5d
+			y: -8.5d
+			description: [
+				"A list of all resources needed for the Centrifugal Separator."
+				""
+				"This quest does not have to be completed."
+			]
+			optional: 1b
+			id: "18A172AEE0866CEE"
+			title: "Centrifugal Separator: Checklist"
+			tasks: [
+				{
+					count: 4L
+					item: "minecraft:sand"
+					id: "0CE456BAB47D9E60"
+					type: "item"
+				}
+				{
+					count: 9L
+					item: "minecraft:iron_ingot"
+					id: "53BAAB90EED9A62C"
+					type: "item"
+				}
+				{
+					count: 6L
+					item: "thermal:tin_ingot"
+					id: "29FCC6DC0C5B783E"
+					type: "item"
+				}
+				{
+					count: 3L
+					item: "minecraft:redstone"
+					id: "19B33748F3E46632"
+					type: "item"
+				}
+				{
+					type: "item"
+					item: "minecraft:gold_ingot"
+					id: "0E520FA82FB54962"
+				}
+				{
+					count: 4L
+					item: {
+						id: "itemfilters:tag"
+						Count: 1b
+						tag: {
+							value: "forge:dusts/copper"
+						}
+					}
+					id: "62E61ECA988D8C1B"
+					type: "item"
+					title: "4x Copper Dust"
+				}
+				{
+					count: 4L
+					item: {
+						id: "itemfilters:tag"
+						Count: 1b
+						tag: {
+							value: "forge:dusts/nickel"
+						}
+					}
+					id: "61307C7F36419229"
+					type: "item"
+					title: "4x Nickel Dust"
+				}
+			]
+			dependencies: ["0D1BA5758B13CA3D"]
+		}
+		{
+			icon: "minecraft:crafting_table"
+			x: 6.0d
+			y: -8.5d
+			description: [
+				"Craft a Centrifugal Separator."
+				""
+				"Supply it with energy to function."
+			]
+			id: "212D1F5B686986A3"
+			title: "Centrifugal Separator: Crafting"
+			tasks: [{
+				type: "item"
+				item: "thermal:machine_centrifuge"
+				id: "45D061804511ED4D"
+			}]
+			dependencies: ["0D1BA5758B13CA3D"]
+		}
+		{
+			shape: "hexagon"
+			subtitle: "Doing it the right way."
+			x: 0.0d
+			y: 4.5d
+			description: [
+				"In Hank's Store, there is a free Prison Pickaxe for sale."
+				""
+				"Right click the Trading Post to obtain one."
+				""
+				"Note: You can only trade from Trading Posts if you have a Wallet on your person. (even if the item is free)"
+			]
+			id: "17BF0E5127A407A2"
+			title: "Free is always good"
+			tasks: [{
+				match_nbt: 0b
+				item: {
+					id: "tconstruct:pickaxe"
+					Count: 1b
+					tag: {
+						tic_persistent: { }
+						tic_stats: {
+							"tconstruct:attack_speed": 1.2f
+							"tconstruct:mining_speed": 2.0f
+							"tconstruct:attack_damage": 1.0f
+							"tconstruct:harvest_tier": "minecraft:wood"
+							"tconstruct:durability": 60.0f
+						}
+						tic_broken: 0b
+						tic_modifiers: [
+							{
+								name: "tconstruct:pierce"
+								level: 1s
+							}
+							{
+								name: "tconstruct:cultivated"
+								level: 3s
+							}
+						]
+						tic_materials: [
+							"tconstruct:wood"
+							"tconstruct:wood"
+							"tconstruct:wood"
+						]
+						Damage: 0
+						tic_volatile_data: {
+							abilities: 1
+							upgrades: 3
+						}
+					}
+				}
+				id: "38547D380ACA23B3"
+				type: "item"
+				title: "Obtain Prison Pickaxe"
+				consume_items: 0b
+			}]
+			rewards: [{
+				type: "xp"
+				xp: 10
+				id: "4A9CECE2EF324D21"
+			}]
+			dependencies: ["51D8E1F43602F4BC"]
+		}
+		{
+			x: 2.0d
+			y: 0.0d
+			description: ["A full Hazmat Suit will protect you from the radiation of the Cooling Towers. They will slowly break when exposed to radiation so be careful!"]
+			id: "207489C8139FCFA1"
+			title: "Preparation!"
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "thermal:hazmat_helmet"
+						Count: 1b
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "14991A4841506F28"
+				}
+				{
+					type: "item"
+					item: {
+						id: "thermal:hazmat_chestplate"
+						Count: 1b
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "2578B5700C434ECA"
+				}
+				{
+					type: "item"
+					item: {
+						id: "thermal:hazmat_leggings"
+						Count: 1b
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "58BE940A2A302014"
+				}
+				{
+					type: "item"
+					item: {
+						id: "thermal:hazmat_boots"
+						Count: 1b
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "4CAA5A6C02857B8C"
+				}
+			]
+			dependencies: ["3BE592F1D889C2F6"]
+		}
+		{
+			x: -5.5d
+			y: 0.0d
+			description: [
+				"Advantages"
+				"- Cheapest of the 4."
+				""
+				"Disadvantages"
+				"- Seats only 1 player."
+			]
+			id: "670B363B842471A5"
+			title: "Wood Body"
+			tasks: [{
+				type: "item"
+				item: {
+					id: "itemfilters:or"
+					Count: 1b
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "car:spruce_body"
+							}
+							{
+								Count: 1b
+								id: "car:jungle_body"
+							}
+							{
+								Count: 1b
+								id: "car:crimson_body"
+							}
+							{
+								Count: 1b
+								id: "car:oak_body"
+							}
+							{
+								Count: 1b
+								id: "car:birch_body"
+							}
+							{
+								Count: 1b
+								id: "car:acacia_body"
+							}
+							{
+								Count: 1b
+								id: "car:dark_oak_body"
+							}
+							{
+								Count: 1b
+								id: "car:warped_body"
+							}
+						]
+					}
+				}
+				id: "382B99A494952F04"
+			}]
+			dependencies: ["6DDB0CEA1F94A5C4"]
+		}
+		{
+			x: -5.5d
+			y: 1.5d
+			description: [
+				"Advantages"
+				"- Seats 4 players."
+				""
+				"Disadvantages"
+				"- Slightly worse stats than Wood Body."
+			]
+			id: "7685380CBEDD46CF"
+			title: "Big Wood Body"
+			tasks: [{
+				type: "item"
+				item: {
+					id: "itemfilters:or"
+					Count: 1b
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "car:big_dark_oak_body"
+							}
+							{
+								Count: 1b
+								id: "car:big_birch_body"
+							}
+							{
+								Count: 1b
+								id: "car:big_acacia_body"
+							}
+							{
+								Count: 1b
+								id: "car:big_oak_body"
+							}
+							{
+								Count: 1b
+								id: "car:big_jungle_body"
+							}
+						]
+					}
+				}
+				id: "28E6049A4DE7C994"
+			}]
+			dependencies: ["6DDB0CEA1F94A5C4"]
+		}
+		{
+			x: -5.5d
+			y: 3.0d
+			description: [
+				"Advantages"
+				"- Can climb up 2 block high."
+				""
+				"Disadvantages"
+				"- Worst stats of the 4."
+				"- Expensive."
+				"- Seats only 1 player."
+			]
+			id: "2715C1F16F1FDBD1"
+			title: "SUV Body"
+			tasks: [{
+				type: "item"
+				item: {
+					id: "itemfilters:or"
+					Count: 1b
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "car:lime_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:magenta_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:orange_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:light_gray_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:green_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:cyan_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:white_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:yellow_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:black_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:blue_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:brown_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:light_blue_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:pink_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:gray_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:purple_suv_body"
+							}
+							{
+								Count: 1b
+								id: "car:red_suv_body"
+							}
+						]
+					}
+				}
+				id: "50A2E0B05B83E3CC"
+			}]
+			dependencies: ["6DDB0CEA1F94A5C4"]
+		}
+		{
+			x: -5.5d
+			y: 4.5d
+			description: [
+				"Advantages"
+				"- Best stats of the 4."
+				""
+				"Disadvantages:"
+				"- Expensive."
+				"- Seats only 1 player."
+			]
+			id: "14189D555CAFFE0C"
+			title: "Sportscar Body"
+			tasks: [{
+				type: "item"
+				item: {
+					id: "itemfilters:or"
+					Count: 1b
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "car:brown_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:green_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:light_blue_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:light_gray_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:black_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:purple_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:red_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:white_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:blue_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:lime_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:yellow_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:pink_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:orange_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:magenta_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:gray_sport_body"
+							}
+							{
+								Count: 1b
+								id: "car:cyan_sport_body"
+							}
+						]
+					}
+				}
+				id: "374E2820BC3542A6"
+			}]
+			dependencies: ["6DDB0CEA1F94A5C4"]
+		}
+		{
+			x: -8.5d
+			y: 0.0d
+			id: "2CC1DF42FAB10E96"
+			tasks: [{
+				count: 4L
+				item: "car:wheel"
+				id: "467E2C901A495130"
+				type: "item"
+			}]
+			dependencies: ["1E2C6C40DA75D80D"]
+		}
+		{
+			x: -8.5d
+			y: 1.5d
+			description: ["Only purchase these for SUV body types."]
+			id: "4C85013B937C8E89"
+			tasks: [{
+				count: 4L
+				item: "car:big_wheel"
+				id: "60C48D63100C9097"
+				type: "item"
+				consume_items: 0b
+			}]
+			dependencies: ["1E2C6C40DA75D80D"]
+		}
+		{
+			x: -11.5d
+			y: 0.0d
+			id: "52530FFA8194F77A"
+			tasks: [{
+				type: "item"
+				item: "car:engine_3_cylinder"
+				id: "708C0CBBEB961B9C"
+			}]
+			dependencies: ["01991BE55F050960"]
+		}
+		{
+			x: -11.5d
+			y: 3.0d
+			id: "046C1257C6D8B8E6"
+			tasks: [{
+				type: "item"
+				item: "car:engine_6_cylinder"
+				id: "043CF583C05CB3BF"
+			}]
+			dependencies: ["01991BE55F050960"]
+		}
+		{
+			x: -11.5d
+			y: 1.5d
+			description: ["Yes, you can put a Truck Engine in any body type."]
+			id: "3FE234230F818B8E"
+			tasks: [{
+				type: "item"
+				item: "car:engine_truck"
+				id: "307341689171CEEB"
+			}]
+			dependencies: ["01991BE55F050960"]
+		}
+		{
+			x: -14.5d
+			y: 0.0d
+			id: "3E6F3D9A0CDB3560"
+			tasks: [{
+				type: "item"
+				item: "car:small_tank"
+				id: "45D69424BEF155CE"
+			}]
+			dependencies: ["5F176DF2F31C6579"]
+		}
+		{
+			x: -14.5d
+			y: 1.5d
+			id: "33BF2F7C114E681C"
+			tasks: [{
+				type: "item"
+				item: "car:medium_tank"
+				id: "08AA0B10A8F7443F"
+			}]
+			dependencies: ["5F176DF2F31C6579"]
+		}
+		{
+			x: -14.5d
+			y: 3.0d
+			id: "6E994EC13A37730A"
+			tasks: [{
+				type: "item"
+				item: "car:large_tank"
+				id: "4CFC18F333813D49"
+			}]
+			dependencies: ["5F176DF2F31C6579"]
+		}
+		{
+			icon: "car:car_workshop"
+			x: -16.0d
+			min_required_tasks: 1
+			y: 0.0d
+			description: [
+				"Go to a Private Garage and use the Car Workshop on the floor."
+				""
+				"Place your parts in the GUI. Make sure each of your wheels are in their own slot."
+				""
+				"Press the \"Spawn Car\" button to construct your car."
+			]
+			min_required_dependencies: 1
+			progression_mode: "linear"
+			id: "7F0F3419BEBB3792"
+			title: "Step 5 - Constructing a Car"
+			tasks: [
+				{
+					block_type: 0
+					checkItem: 0b
+					isItemInteraction: 0b
+					block: "car:car_workshop"
+					id: "58A9B355A6D0FAD3"
+					type: "questsadditions:use"
+					value: 1L
+				}
+				{
+					block_type: 0
+					checkItem: 0b
+					isItemInteraction: 0b
+					block: "car:car_workshop_outter"
+					id: "4A8591F9C52E2521"
+					type: "questsadditions:use"
+					value: 1L
+				}
+			]
+			dependencies: [
+				"33BF2F7C114E681C"
+				"6E994EC13A37730A"
+				"3E6F3D9A0CDB3560"
+			]
+		}
+	]
+}

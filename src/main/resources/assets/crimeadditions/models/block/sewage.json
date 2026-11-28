@@ -1,0 +1,7 @@
+{
+  "textures": {
+    "particle": "crimeadditions:block/sewage_still",
+    "still": "crimeadditions:block/sewage_still",
+    "flow": "crimeadditions:block/sewage_flow"
+  }
+}

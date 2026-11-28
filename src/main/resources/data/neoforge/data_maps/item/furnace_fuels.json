@@ -1,0 +1,6 @@
+{
+  "values": {
+    "crimeadditions:oil_sand": { "burn_time": 2400 },
+    "crimeadditions:oil_red_sand": { "burn_time": 2400 }
+  }
+}

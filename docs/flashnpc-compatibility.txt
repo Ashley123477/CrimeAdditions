@@ -1,0 +1,144 @@
+Permanent FlashNPC compatibility in CrimeAdditions
+=================================================
+The normal CrimeAdditions source/build now includes the permanent NPC classes
+and the NPC mixin registration. Install crimeadditions-1.0.13.jar in place of the
+existing CrimeAdditions jar on server and clients; there is no second mod.
+
+The four CustomNPCs/FTB API jars in libs/dev are compile-only, ignored by Git,
+and excluded from published dependencies and the release jar. The build/check
+verifies the permanent compatibility classes, mixin config and metadata registration
+and rejects embedded third-party classes/jars. CustomNPCs and FTB stay optional.
+
+Runtime support does not convert legacy flashnpcs:npc records. BlockMigrator
+1.0.46 converts the recognized city world before chunk loading, with backups
+and a resumable journal. Put the private flashnpc-skins folder in the server
+world directory; CrimeAdditions sends its images automatically on login.
+No client skin folder is required. Both server and clients must use 1.0.13.
+Keep CrimeAdditions and CustomNPCs after removing BlockMigrator.
+
+Compatibility is opt-in via the persisted crimeadditions:flashnpc marker.
+Native data stores identity/appearance/equipment/trader subset and native
+dialogue IDs. The marker stores byte-preserved original fields, complete
+function graph, converted full trades, approved omissions and recovery refs.
+Runtime origin counters/origin are separate from the immutable source record.
+
+Actual implementation differences requiring the bridge:
+* Native trade UI cannot represent three inputs and three outputs. The bridge
+  validates component equality and atomically reserves the full combined cost.
+* Dialogue functions, conditional task/quest branches, history, colors and
+  literal name macros differ from the installed native engine.
+* FTB's current editor predicate rejects a console identity: only quest-complete
+  execution adds the player identity to the silent permission-4 server command
+  source. Server coordinates/dimension remain unchanged; player privileges are
+  never raised. Other source command types use the normal silent console.
+* The source has just an 8-block look-at-player goal. Native movement/combat
+  goals are removed; actual native pose animation is explicitly synchronized.
+  Native travel's 0.5 step-height reset is overridden with the source 0.6.
+* Source hitboxes, damage eligibility, special hurt/fall/death sounds and vanilla
+  equipment death drops require opt-in native mixins. Source NPCs do not respawn.
+* Server-delivered skins (and optional local archives) are hash-validated and registered as owned dynamic
+  textures. An optional client renderer mixin selects them only for marked
+  migrated NPCs; existing native URL caches are never rewritten. The installed
+  native legacy-skin conversion API handles 64x32 skins. Seven fallback NPCs use the original user's
+  Minecraft 1.18.2 Steve pixels, supplied privately outside either mod JAR.
+* Native spawn packets carry only the two source pose flags needed for client
+  hitbox geometry, rather than the complete private recovery graph.
+* The installed native dialogue packet carries only entity/dialog IDs and loads
+  a shared definition on the client. A guarded CrimeAdditions clientbound packet
+  supplies the per-player native dialogue copy with full history, RGB and literal
+  player/NPC substitutions. Native IDs, option packets and server validation stay
+  in use. Both server and clients require this patch.
+* The installed option handler closes the GUI when its option event is canceled.
+  A marked-NPC-only packet mixin routes native option packets through the source
+  session checks before that close path. UUID, native dialogue ID, dimension,
+  distance and option bounds are validated; accepted actions consume the session.
+
+No functionality was placed in CEconomy or CPlots. Removing BlockMigrator does
+not remove or disable this CrimeAdditions compatibility code.
+
+Server skin delivery reads world/flashnpc-skins at server startup.
+Retain manifest.json, fallback.json, source-steve.png and all hash-named PNGs.
+The server logs the verified count/byte size; each joining client receives the
+archive and registers its private textures in memory. It writes no client files.
+URL mappings are connection-specific and released on disconnect/server changes.
+Files are hash checked; packet, asset counts, image sizes and PNG dimensions are
+bounded. Corrupt server archives are reported without breaking NPC conversion.
+Restart the server after changing the archive. Keep CrimeAdditions and this
+world folder after removing BlockMigrator. No private image is bundled in the JAR.
+
+Server skin delivery reads world/flashnpc-skins at server startup.
+Retain manifest.json, fallback.json, source-steve.png and all hash-named PNGs.
+The server logs the verified count/byte size; each joining client receives the
+archive and registers its private textures in memory. It writes no client files.
+URL mappings are connection-specific and released on disconnect/server changes.
+Files are hash checked; packet, asset counts, image sizes and PNG dimensions are
+bounded. Corrupt server archives are reported without breaking NPC conversion.
+Restart the server after changing the archive. Keep CrimeAdditions and this
+world folder after removing BlockMigrator. No private image is bundled in the JAR.
+
+Right-click handling consumes both the precise and generic entity paths on
+client and server for marked NPCs. Duplicate packets cannot replace an active
+dialogue/trade screen. Closing the screen clears the session, allowing the next
+interaction. Native unmarked NPCs and authorised NPC Wand editing stay native.
+
+Server skin delivery reads world/flashnpc-skins at server startup.
+Retain manifest.json, fallback.json, source-steve.png and all hash-named PNGs.
+The server logs the verified count/byte size; each joining client receives the
+archive and registers its private textures in memory. It writes no client files.
+URL mappings are connection-specific and released on disconnect/server changes.
+Files are hash checked; packet, asset counts, image sizes and PNG dimensions are
+bounded. Corrupt server archives are reported without breaking NPC conversion.
+Restart the server after changing the archive. Keep CrimeAdditions and this
+world folder after removing BlockMigrator. No private image is bundled in the JAR.
+
+Right-click handling consumes both the precise and generic entity paths on
+client and server for marked NPCs. Duplicate packets cannot replace an active
+dialogue/trade screen. Closing the screen clears the session, allowing the next
+interaction. Native unmarked NPCs and authorised NPC Wand editing stay native.
+
+Multiplayer regression fix: GUI item and trade-button decoders use the active
+client level registry, avoiding this CustomNPCs build's server-only NBTTags helper.
+Off-hand clicks on converted NPCs are consumed without opening native roles.
+Trade sessions bind to the real menu container and recover after closing.
+NPCs without usable trade rows open no trade menu. Their clicks remain consumed
+so the native empty trader cannot open through generic or off-hand fallback.
+Saved dialogue still runs before any shop fallback. Both Lut dialogue graphs
+and teleport commands are kept.
+
+Server skin delivery reads world/flashnpc-skins at server startup.
+Retain manifest.json, fallback.json, source-steve.png and all hash-named PNGs.
+The server logs the verified count/byte size; each joining client receives the
+archive and registers its private textures in memory. It writes no client files.
+URL mappings are connection-specific and released on disconnect/server changes.
+Files are hash checked; packet, asset counts, image sizes and PNG dimensions are
+bounded. Corrupt server archives are reported without breaking NPC conversion.
+Restart the server after changing the archive. Keep CrimeAdditions and this
+world folder after removing BlockMigrator. No private image is bundled in the JAR.
+
+Right-click handling consumes both the precise and generic entity paths on
+client and server for marked NPCs. Duplicate packets cannot replace an active
+dialogue/trade screen. Closing the screen clears the session, allowing the next
+interaction. Native unmarked NPCs and authorised NPC Wand editing stay native.
+
+Server skin delivery reads world/flashnpc-skins at server startup.
+Retain manifest.json, fallback.json, source-steve.png and all hash-named PNGs.
+The server logs the verified count/byte size; each joining client receives the
+archive and registers its private textures in memory. It writes no client files.
+URL mappings are connection-specific and released on disconnect/server changes.
+Files are hash checked; packet, asset counts, image sizes and PNG dimensions are
+bounded. Corrupt server archives are reported without breaking NPC conversion.
+Restart the server after changing the archive. Keep CrimeAdditions and this
+world folder after removing BlockMigrator. No private image is bundled in the JAR.
+
+Right-click handling consumes both the precise and generic entity paths on
+client and server for marked NPCs. Duplicate packets cannot replace an active
+dialogue/trade screen. Closing the screen clears the session, allowing the next
+interaction. Native unmarked NPCs and authorised NPC Wand editing stay native.
+
+CrimeAdditions 1.0.16 registers permanent legacy catwalk blocks preserving old
+Create Deco heights and cardinal railings. These models reference the installed
+Create Deco textures; no third-party assets are bundled. BlockMigrator 1.0.48
+converts legacy states and repairs known bad city conversions before level load.
+The one-time world/blockmigrator-geometry-v1 journal retains region backups.
+Hank's empty placed skin is restored from the exact named saved Hank template
+on first load, preserving source recovery data and existing native skin edits.

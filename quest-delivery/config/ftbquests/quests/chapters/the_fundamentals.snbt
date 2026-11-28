@@ -1,0 +1,321 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_fundamentals"
+	group: "144D0F84A54362D9"
+	icon: {
+		id: "minecraft:grass_block"
+	}
+	id: "6C97248ED34540CB"
+	images: [ ]
+	order_index: 0
+	quest_links: [
+		{
+			id: "0D735C1EB784C5C6"
+			linked_quest: "6A7D3237C95D8591"
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			id: "1363A5DB965FB891"
+			linked_quest: "2B7CB84047BA4F2E"
+			size: 0.6d
+			x: 4.0d
+			y: -11.0d
+		}
+		{
+			id: "29A432A2A0DF1C74"
+			linked_quest: "2B7CB84047BA4F2E"
+			size: 0.6d
+			x: 2.5d
+			y: -11.0d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "536A4C87D54B7D55"
+			rewards: [{
+				id: "46282B9A67189C1D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "113C47F1BA36AFEB"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"536A4C87D54B7D55"
+				"6A7D3237C95D8591"
+			]
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
+			id: "0C1C2F8B81900BD3"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "16C1F51D75670E36"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0C1C2F8B81900BD3"]
+			id: "3C1246ACBFB27439"
+			tasks: [
+				{
+					id: "6D1772B9821382D6"
+					item: { count: 1, id: "minecraft:cauldron" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "34285D32DDEC71B8"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+				{
+					id: "6AE7630ABF7344C0"
+					item: { count: 1, id: "minecraft:dripstone_block" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3C1246ACBFB27439"]
+			id: "597D2FCD8EFCCAAA"
+			tasks: [{
+				id: "0B2DF212C6335167"
+				item: { count: 1, id: "minecraft:pointed_dripstone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["597D2FCD8EFCCAAA"]
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
+			id: "66FBCEF1EDC46410"
+			tasks: [{
+				id: "27713550566E319D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["66FBCEF1EDC46410"]
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
+			id: "202AF7D7D7B8F2FA"
+			rewards: [{
+				id: "381880F6BBF28140"
+				item: {
+					count: 1
+					id: "ceconomy:cheap_money_bag"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "7B27B2A68877A8A9"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["202AF7D7D7B8F2FA"]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "0B9BDBF22B74E2D4"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "7295C5BC35CD1C57"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["0B9BDBF22B74E2D4"]
+			id: "3EF5BD740B429867"
+			tasks: [{
+				count: 2L
+				id: "5A23145FA2A9DA96"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["0B9BDBF22B74E2D4"]
+			id: "0410670B424DF82E"
+			tasks: [{
+				count: 4L
+				id: "58F9D098138036BC"
+				item: { count: 1, id: "minecraft:obsidian" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["0410670B424DF82E"]
+			id: "749EE59EE48A4963"
+			tasks: [{
+				count: 4L
+				id: "4265637C85EC7D0F"
+				item: { count: 1, id: "create:powdered_obsidian" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["0B9BDBF22B74E2D4"]
+			id: "1B2E1F0F218B0386"
+			tasks: [{
+				count: 4L
+				id: "608FC20DC69C09AB"
+				item: { count: 1, id: "minecraft:charcoal" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["0B9BDBF22B74E2D4"]
+			id: "01761EAC28D27EB7"
+			tasks: [{
+				count: 5L
+				id: "5DC1AAB6E506EA42"
+				item: { count: 1, id: "crimeadditions:niter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["0B9BDBF22B74E2D4"]
+			id: "728FAC673F8E5F7E"
+			tasks: [{
+				count: 8L
+				id: "7D1092958435D186"
+				item: { count: 1, id: "crimeadditions:sulfur" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -11.5d
+		}
+		{
+			dependencies: [
+				"69E2A383DD10AA24"
+				"1B2E1F0F218B0386"
+				"01761EAC28D27EB7"
+			]
+			id: "650991E5728AFD54"
+			tasks: [{
+				id: "566EB233C6D473A1"
+				item: { count: 1, id: "minecraft:gunpowder" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -14.5d
+		}
+		{
+			dependencies: ["728FAC673F8E5F7E"]
+			id: "69E2A383DD10AA24"
+			tasks: [{
+				count: 8L
+				id: "65EDF7D21248A2FB"
+				item: { count: 1, id: "mekanism:dust_sulfur" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -13.0d
+		}
+		{
+			dependencies: [
+				"650991E5728AFD54"
+				"749EE59EE48A4963"
+			]
+			id: "5289506A9089B904"
+			tasks: [{
+				count: 4L
+				id: "4D01AF62897B8E7F"
+				item: { count: 1, id: "minecraft:blaze_powder" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["3EF5BD740B429867"]
+			id: "30EF6798A6570A88"
+			tasks: [{
+				id: "2C6969EF5663143F"
+				item: { count: 1, id: "immersiveengineering:stick_iron" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -13.0d
+		}
+		{
+			dependencies: [
+				"30EF6798A6570A88"
+				"5289506A9089B904"
+			]
+			id: "5B586ABE995B01F3"
+			tasks: [{
+				id: "38FAFECA2D7F88E0"
+				item: { count: 1, id: "minecraft:blaze_rod" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["5B586ABE995B01F3"]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "2FE4D1194B7FCF93"
+			rewards: [{
+				id: "2A4DC56BF405C4CC"
+				item: {
+					count: 1
+					id: "ceconomy:cheap_money_bag"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "3629DAE72A4355EA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -19.0d
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "crimeadditions:industrial_growing",
+  "plant": {
+    "item": "minecraft:glow_berries"
+  },
+  "consume_plant": false,
+  "water": 750,
+  "phytogro": 1,
+  "energy": 48000,
+  "duration": 480,
+  "outputs": [
+    {
+      "item": {
+        "id": "minecraft:glow_berries"
+      },
+      "min": 2,
+      "max": 3,
+      "chance": 1.0
+    }
+  ]
+}

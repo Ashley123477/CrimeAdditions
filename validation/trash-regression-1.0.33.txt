@@ -1,0 +1,100 @@
+CrimeAdditions 1.0.33 - scheduled Nifty trash cleanup
+18 October 2026 (Europe/London)
+
+Artifact
+  build/libs/crimeadditions-1.0.33.jar (1,444,873 bytes)
+  SHA-256: bb3a41bd9d27a7651e328aefeb5f8ba9cdc4d3e66ca03cba9c37948e38b67280
+  A matching .jar.sha256 file is provided alongside the JAR.
+
+Behavior
+  All nine Nifty inventory-bearing bin variants use their existing native
+  27-slot chest menus. The menu title states "Trash (clears in 5 min)".
+  Cleanup starts five minutes after the final viewer closes a non-empty bin.
+  Reopening cancels the deadline; closing again starts a full new five minutes.
+  Concurrent viewers prevent cleanup until the last one closes. Contents are
+  deleted together, with no item-entity drops from cleanup.
+
+  Supported IDs (nifty namespace): garbage_can, garbage_can_metal, recycle_can,
+  recycle_can_green, recycle_bin_wheel, recycle_bin_wheel_green, stone_trash_can,
+  slated_metal_trash_can, dumpster.
+
+  Nifty shares the native trash-can entity with its storage crate. The explicit
+  bin allowlist excludes crates and leaves their menus and contents unchanged.
+  Decorative trash bags and garbage barrels retain their original behavior.
+  Original models, shapes, placement, block/entity IDs, comparator support and
+  break drops are retained. No new block/entity type or menu protocol is added.
+
+Scheduling and map cost
+  No per-bin ticking block entity, global scan, periodic poll of empty bins, or
+  forced chunk loading. Inventory/menu events arm Minecraft's scheduled block
+  tick queue only for closed, non-empty bins. That queue deduplicates callbacks
+  by block and position. Reopened/emptied bins can leave one cancelled callback;
+  it exits without clearing and does not keep rescheduling idle work. Loading
+  an empty bin does not mark its chunk dirty just for this feature.
+
+  Closed bins filled through inventory automation start a deadline on the first
+  item. Additional automated deposits do not postpone that existing deadline.
+  Saved inventory includes its game-time deadline. Shutdown/paused game time
+  pauses the countdown. Unloaded bins do not keep chunks active; overdue work
+  resumes after loading. Five minutes is 6,000 server ticks, at normal 20 TPS.
+  Legacy non-empty bins get an initial five-minute deadline upon loading.
+
+  No performance benchmark is claimed; the cost is bounded by pending non-empty
+  bins and inventory/menu events rather than the number of idle bins on the map.
+
+Implementation
+  compat/trash/TrashCans.java: exact bin allowlist and 6,000-tick delay.
+  compat/trash/TrashCleanup.java: scheduled cleanup interface.
+  compat/mixin/trash/TrashEntityMixin.java: viewer accounting, inventory changes,
+    deadline persistence, idle scheduling and menu title.
+  compat/mixin/trash/TrashBlockMixin.java: scheduled block callback on Nifty's
+    two native bin block classes, gated by the exact bin allowlist.
+  compat/mixin/trash/TrashMixinPlugin.java: optional Nifty-only loading gate.
+  crimeadditions.trash.mixins.json and release metadata register the integration.
+  CEconomy source and binaries are unchanged; this feature uses no CEconomy API.
+
+Validation
+  Minecraft 1.21.1; NeoForge 21.1.262; Java 21.0.12; NiftyBlocks 1.35.6;
+  AE2 19.2.18; CEconomy 1.0.14; Create 6.0.10; Confectionery 1.1.3;
+  Curios 9.5.1; GuideME 21.1.19.
+
+  PASS: offline build, GameTest compilation and all release packaging checks.
+  Version metadata is 1.0.33 and the optional trash mixins are registered.
+  All five packaged trash integration classes exactly match runtime-tested
+  bytecode. No GameTest/development classes or Nifty binaries are packaged.
+
+  PASS: 10/10 dedicated GameTest-server regressions, zero failures/errors/skips.
+  Trash tests exercise all nine variants through actual transformed Nifty
+  entities and Minecraft's scheduled block-tick queue. They check 27-slot menus,
+  no per-entity ticker, no initial work for empty bins, multiple viewers,
+  last-close scheduling, no early deletion at tick 5,999, expiry at tick 6,000,
+  reopening, stale callbacks after a quick reclose, exact saved deadlines and
+  contents, cancelled timers, automated insertion, overdue loading and preserved
+  crate storage. The nine existing vending regressions also pass, including
+  the shared-class ATM isolation tests across all 15 affected blocks.
+
+  PASS: actual client + integrated-server GUI checks for all nine bins, then
+  a full process restart and repeat on the saved disposable world. Checks use
+  native right-click interaction/menu packets, verify three chest rows and the
+  cleanup title, Shift-click eight diamonds through a real inventory packet,
+  close through the normal menu path, run scheduled cleanup and reopen empty.
+  All nine saved seven-emerald inventories and exact deadlines are verified on
+  restart before the repeated interaction tests. Storage crates retain items.
+
+  Timing tests advance only the disposable world's game-time clock and execute
+  Minecraft's normal scheduled-tick queue. The production delay is not shortened.
+
+Evidence and reproduction
+  validation/trash-1.0.33-server.log
+  validation/trash-1.0.33-gametest.xml
+  validation/trash-1.0.33-client.log
+  validation/trash-1.0.33-client-reload.log
+  build/trash-1.0.33-build.log
+  build/trash-1.0.33-client/trash-client-passed.txt
+  build/trash-1.0.33-client/trash-reload-passed.txt
+  docs/TRASH-CANS.txt includes behavior and commands.
+
+Scope
+  No deployment or changes to the live server, synced reference, CEconomy
+  project, original worlds or player data. Tests use copied mod dependencies
+  and generated worlds within this CrimeAdditions checkout.

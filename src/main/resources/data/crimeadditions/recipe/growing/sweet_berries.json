@@ -1,0 +1,21 @@
+{
+  "type": "crimeadditions:industrial_growing",
+  "plant": {
+    "item": "minecraft:sweet_berries"
+  },
+  "consume_plant": false,
+  "water": 500,
+  "phytogro": 1,
+  "energy": 32000,
+  "duration": 400,
+  "outputs": [
+    {
+      "item": {
+        "id": "minecraft:sweet_berries"
+      },
+      "min": 2,
+      "max": 4,
+      "chance": 1.0
+    }
+  ]
+}

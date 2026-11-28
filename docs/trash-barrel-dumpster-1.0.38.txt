@@ -1,0 +1,48 @@
+CrimeAdditions 1.0.38 - garbage barrel inventory and dumpster interaction
+
+nifty:barrel_garbage now uses Nifty's existing 27-slot trash inventory and save
+ID, with the same five-minute cleanup and viewer accounting as the other bins.
+Crates and decorative trash bags retain their existing behavior.
+
+The original dumpster shape extends across a 3-by-2 footprint and nearly two
+blocks vertically. The original barrel is also taller than one block. Their
+shapes are split into invisible, inventory-free hitbox parts. All parts open
+the single native base inventory, including lid clicks and either hand.
+The original visible models and block IDs are retained.
+
+New placements require room for the full shape. Chunk-load repair upgrades
+existing barrels and installs missing parts without overwriting obstructions
+or forcing neighboring chunks to load. Repairs are deduplicated and processed
+after the outer server tick, avoiding world reads during chunk construction.
+Both clicked-part and base use/break event checks remain authoritative.
+An allowed part break drops the base contents once and removes all its parts.
+
+Verification on 19 October 2026:
+- Gradle build and packaging checks passed.
+- Vending/bin GameTests: 27 passed, 0 failed, 0 skipped.
+- All barrel/dumpster facings and hitbox cells: valid shared inventory,
+  both hands, packet-local shapes, top-down lid raycasts and saved contents.
+- Obstructed/ceiling placement, preserved legacy obstructions, forwarded use
+  and break vetoes, helper removal and exactly-once inventory drops passed.
+- All ten bins retain scheduled cleanup, persistence and ordinary crate storage.
+- Large-map test: 2,048 bins, 512 non-empty bins, 10,240 repeated insertions,
+  exactly 512 pending callbacks, all contents cleared at the deadline.
+- Real client: all ten bins opened and transferred items, including top-down
+  dumpster and barrel lid clicks. Cleanup, empty reopen and crate storage passed.
+- Saved-world client rerun: all ten inventories/deadlines preserved and the
+  same interaction/cleanup checks passed after reopening the generated world.
+
+The stress fixture now waits for both block-ticking chunks and loaded entity
+data, matching Minecraft's actual scheduled-tick readiness condition, instead
+of relying on a fixed 40-tick startup delay. Its quantity/deadline assertions
+remain unchanged. Earlier disposable worlds are backed up under build/.
+
+Evidence:
+  build/trash-1.0.38-tests.log and .xml
+  build/trash-1.0.38-client.log
+  build/trash-1.0.38-reload-build.log
+
+Release: build/libs/crimeadditions-1.0.38.jar (SHA-256 alongside it).
+Replace the older CrimeAdditions JAR on server and clients and restart.
+Existing barrels and dumpsters do not need replacement; unobstructed missing
+hitboxes appear when their chunks load. No live installation was modified.

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "side": "crimeadditions:block/bamboo_block_side",
+    "end": "crimeadditions:block/bamboo_block_end"
+  }
+}

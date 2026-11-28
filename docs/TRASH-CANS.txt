@@ -1,0 +1,79 @@
+Nifty trash cans - CrimeAdditions 1.0.38
+
+Right-click a bin to open its normal 27-slot chest interface. The title reads
+"Trash (clears in 5 min)". Put unwanted items inside, then close it. All contents
+are permanently deleted five minutes after the last viewer closes the menu.
+Opening it cancels the countdown; closing it again starts a fresh five minutes.
+Nothing is deleted while any player is viewing it. Empty bins do not start a
+countdown. A closed bin filled through automation starts its countdown when the
+first item arrives; further insertions do not continually postpone cleanup.
+
+Supported Nifty IDs:
+  garbage_can
+  garbage_can_metal
+  recycle_can
+  recycle_can_green
+  recycle_bin_wheel
+  recycle_bin_wheel_green
+  stone_trash_can
+  slated_metal_trash_can
+  dumpster
+  barrel_garbage
+
+Storage crates retain normal storage, even though Nifty uses the same entity
+class for them. Decorative trash bags retain their original behavior. The
+garbage barrel now uses Nifty's native trash entity and the same cleanup rules.
+Native block IDs, models and comparator support are retained. Items still present when
+a bin is broken follow Nifty's original drop behavior.
+
+The dumpster's wide body and lid, and the garbage barrel's upper portion, now
+have invisible hitbox parts covering their original shapes. All parts open the
+same 27-slot base inventory. Normal use and break protections are checked at
+both the clicked part and the base. Breaking an allowed part removes the bin
+and drops its remaining contents once. There is no inventory in the helper
+parts. Held-item clicks work in either hand.
+
+New barrel/dumpster placement requires room for the full model. Existing bins
+gain their parts on chunk load without replacing obstructing blocks or loading
+neighboring chunks. Previously decorative barrels gain their native inventory
+without needing replacement. Install 1.0.38 on server and clients and restart.
+
+Cleanup uses Minecraft's scheduled block ticks, not a block-entity ticker or a
+loop over all bins. There is at most one pending scheduled block callback per
+bin. Cancelled timers can leave one harmless callback in Minecraft's queue; it
+does not delete while open/empty, and does not schedule itself repeatedly.
+Empty bins do not dirty chunks merely by loading. No chunks are force-loaded.
+Opening and closing menus, or changing inventory contents, drive scheduling.
+
+Five minutes means 6,000 server game ticks (five minutes at normal 20 TPS).
+Countdowns persist with the inventory and use the server game-time clock, so
+server shutdown or a paused single-player server pauses time. An unloaded bin
+does not keep a chunk active; overdue cleanup resumes when the bin loads and
+the scheduled callback can run. Existing non-empty bins without a recorded
+deadline receive a new five-minute countdown when loaded.
+
+The feature lives entirely in CrimeAdditions and does not depend on CEconomy
+APIs or modify CEconomy. The optional Nifty mixins are disabled without Nifty.
+No extra block-entity type, container protocol or client screen is registered.
+
+Crash-test hardening (1.0.34): loading data into an already-open bin preserves
+its viewers and replaces its entire inventory snapshot, including clearing
+slots absent from the new data. Corrupt deadlines more than five minutes in
+the future are repaired, including a conflicting scheduled callback. Valid
+saved deadlines and ordinary crate storage are preserved.
+
+Verification commands (Java 21, cached dependencies):
+  gradlew.bat --offline --no-daemon build compileGametestJava
+  gradlew.bat --offline --no-daemon runGameTestServer -PvendingChecks
+    -PpackModsDir=build/vending-1.0.32-mods -PciChecks -PwithAe2
+    -PwithoutMekanism -PwithoutJei
+  gradlew.bat --offline --no-daemon runClient -PvendingChecks
+    -PpackModsDir=build/vending-1.0.32-mods -PwithAe2
+    -PwithoutMekanism -PwithoutJei -PtrashSmoke=true
+  Repeat the client command with -PtrashReload=true to reopen only its generated
+  world at build/trash-1.0.38-client/saves/trash-smoke.
+
+The tests accelerate only the disposable world's game-time clock, then exercise
+Minecraft's actual scheduled block-tick queue at the 5,999/6,000-tick boundary.
+The production delay remains 6,000 ticks. Runtime fixtures are excluded from the
+release JAR. Test worlds and dependency copies stay inside the source checkout.

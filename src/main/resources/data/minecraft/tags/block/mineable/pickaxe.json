@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "crimeadditions:sulfur_ore",
+    "crimeadditions:deepslate_sulfur_ore",
+    "crimeadditions:niter_ore",
+    "crimeadditions:deepslate_niter_ore",
+    "crimeadditions:apatite_ore",
+    "crimeadditions:deepslate_apatite_ore",
+    "crimeadditions:industrial_grower",
+    "crimeadditions:certus_quartz_ore",
+    "crimeadditions:deepslate_certus_quartz_ore"
+  ]
+}

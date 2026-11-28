@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "crimeadditions:block/grower_side",
+    "north": "crimeadditions:block/grower_front_active",
+    "south": "crimeadditions:block/grower_bottom",
+    "east": "crimeadditions:block/grower_side",
+    "west": "crimeadditions:block/grower_side",
+    "up": "crimeadditions:block/grower_top",
+    "down": "crimeadditions:block/grower_bottom"
+  }
+}
+

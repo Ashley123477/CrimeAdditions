@@ -1,0 +1,18 @@
+{
+  "jar": "C:\\Users\\Ashley\\Desktop\\Modding\\NeoForge\\1.21.1\\CrimeAdditions\\build\\libs\\crimeadditions-1.0.6.jar",
+  "block": "crimeadditions:deepslate_certus_quartz_ore",
+  "texture_dimensions": [
+    16,
+    16
+  ],
+  "quartz_pixels_copied_exactly": 57,
+  "deepslate_pixels_preserved": 199,
+  "checks": [
+    "packaged registration and resources",
+    "identical loot except Silk Touch block ID",
+    "mining and common block/item tags",
+    "translation",
+    "every texture pixel matches source; no downscaling"
+  ],
+  "runtime_tests": "GameTest launcher fails at BootstrapLauncher startup (NoSuchElementException); mining tests not executed"
+}

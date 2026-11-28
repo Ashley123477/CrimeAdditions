@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "crimeadditions:light_oil_bucket",
+    "crimeadditions:heavy_oil_bucket",
+    "crimeadditions:refined_fuel_bucket",
+    "crimeadditions:molten_obsidian_bucket",
+    "crimeadditions:molten_redstone_bucket",
+    "crimeadditions:sewage_bucket",
+    "crimeadditions:venom_bucket",
+    "crimeadditions:money_ink_bucket",
+    "crimeadditions:latex_bucket",
+    "crimeadditions:hydrochloric_acid_bucket",
+    "crimeadditions:superheated_opium_bucket"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "crimeadditions:industrial_growing",
+  "plant": {
+    "item": "minecraft:cactus"
+  },
+  "consume_plant": false,
+  "water": 500,
+  "phytogro": 1,
+  "energy": 32000,
+  "duration": 400,
+  "outputs": [
+    {
+      "item": {
+        "id": "minecraft:cactus"
+      },
+      "min": 2,
+      "max": 3,
+      "chance": 1.0
+    }
+  ],
+  "substrate": {
+    "item": "minecraft:sand"
+  }
+}

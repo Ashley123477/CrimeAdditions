@@ -1,0 +1,53 @@
+{
+  "version": "1.0.40",
+  "verified_on": "2026-10-21",
+  "scope": "Dedicated multiplayer server maintenance; progression and singleplayer/LAN timer unchanged",
+  "suites": {
+    "baseline": {
+      "passed": 64,
+      "failed": 0,
+      "skipped": 1,
+      "report": "build\\ci-gametest\\baseline\\test-results\\gametest.xml"
+    },
+    "vending": {
+      "passed": 29,
+      "failed": 0,
+      "skipped": 0,
+      "report": "build\\ci-gametest\\vending\\test-results\\gametest.xml"
+    },
+    "dupes": {
+      "passed": 30,
+      "failed": 0,
+      "skipped": 0,
+      "report": "build\\ci-gametest\\dupes\\test-results\\gametest.xml"
+    }
+  },
+  "gameplay_passed": 123,
+  "tooling": {
+    "passed": 19,
+    "failed": 0,
+    "command": "python -m unittest discover -s tools -p 'test_*.py'"
+  },
+  "restart": "PASS: fresh server process; 15 native item stacks match exact saved counts and components.",
+  "build": {
+    "status": "passed",
+    "log": "build/server-maintenance-release.log",
+    "configuration_cache": true
+  },
+  "archive": {
+    "path": "build\\libs\\crimeadditions-1.0.40.jar",
+    "sha256": "cdaa85ecf9645a72f115a50ee66980cb40309ca1cdbb46ba1cfc50f13046ee67",
+    "verification_classes_leaked": [],
+    "production_data_unchanged_from": "build\\libs\\crimeadditions-1.0.38.jar",
+    "production_data_files": 304
+  },
+  "logs": [
+    "build/server-maintenance-baseline.log",
+    "build/server-maintenance-offline.log",
+    "build/server-maintenance-vending-final.log"
+  ],
+  "offline_runs": [
+    "build/offline-ci/20261021-203202-351020/results.json",
+    "build/offline-ci/20261021-203457-434968/results.json"
+  ]
+}

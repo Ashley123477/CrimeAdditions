@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ashley.crimeadditions.compat.cosmetics.mixin",
+  "plugin": "com.ashley.crimeadditions.compat.cosmetics.mixin.CosmeticMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["PlayerCosmeticStateMixin"],
+  "client": ["CosmeticRenderMixin"],
+  "injectors": {"defaultRequire": 1}
+}

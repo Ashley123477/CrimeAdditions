@@ -1,0 +1,41 @@
+CrimeAdditions 1.0.35 - clothing tooltip preview correction
+
+Artifact: build/libs/crimeadditions-1.0.35.jar
+Size: 1448250 bytes
+SHA-256: 749690c6d0a7223982395ec120f2b4a5353b17d275ae94e507715537baacd436
+
+Problem reproduced with Legendary Tooltips 1.5.5 / Iceberg 1.3.2 / Prism 1.0.11,
+Minecraft 1.21.1, NeoForge 21.1.262. Pants extended outside the preview frame;
+boots were undersized and aligned near its bottom.
+
+Changes:
+- Pants no longer submit the fully transparent torso to geometry bounds collectors.
+- Boots use only their visible foot sides and sole. Original side/sole UVs,
+  mirrors, leg pivots and visible surface positions are retained.
+- Explicit identity GUI transforms avoid the renderer's ground-transform fallback.
+  The resource generator preserves these declarations.
+- Optional client-only Iceberg mixin skips vanilla armor size heuristics ONLY
+  for CrimeAdditions orange_jumpsuit_pants and orange_jumpsuit_boots. Actual
+  armor rendering and every other item's scale selection are unchanged.
+- Cached boots model resets on resource rebake with the other clothing models.
+
+Validation:
+- Final release classes rendered actual Legendary Tooltips ItemModelComponent in
+  a generated disposable test world at 0/45/90/135/180/225/270/315 degrees.
+- All eight screenshots passed non-empty rendered-pixel bounds checks for both
+  garments: fully inside the 128x128 frame interior. See pixel-bounds.json.
+- Shirt and vanilla iron chestplate/leggings/boots rendered beside the fixes as
+  controls. Ordinary inventory icons were also rendered; textures unchanged.
+- Client without Legendary Tooltips/Iceberg/Prism started and rendered the worn
+  uniform front/back successfully. No new hard dependency on tooltip mods.
+- Offline Gradle build including release packaging checks passed.
+- Release metadata is 1.0.35, compiled changed classes match JAR contents, no
+  development game-test classes included, changed JSON has no duplicate keys.
+- All vending/trash integration class bytes match the validated 1.0.34 JAR.
+  Existing vending/trash stress tests were not rerun for this client render fix.
+- Item icon PNGs and both armor texture PNGs match 1.0.34 byte for byte.
+
+Evidence: validation/clothing-preview-1.0.35/ (baseline, eight final rotation
+screenshots, worn front/back render, client/build logs and measured pixel bounds).
+All writes remained in this workspace. No deployment or writes to the live
+server, synced reference, or original world.

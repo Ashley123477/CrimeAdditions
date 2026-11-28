@@ -1,0 +1,16 @@
+{
+	id: "33FC848EF81AEE42"
+	loot_size: 2
+	order_index: 1
+	rewards: [
+		{ id: "20E91BEE62982117", item: { count: 1, id: "ceconomy:cheap_money_bag" } }
+		{
+			count: 4
+			id: "55CF7C081F692CAE"
+			item: {
+				count: 1
+				id: "ae2:printed_silicon"
+			}
+		}
+	]
+}

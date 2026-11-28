@@ -1,0 +1,27 @@
+NPC facing lock — CrimeAdditions 1.0.36
+
+Install the same release on server and clients. No live files are installed by
+the build. Existing NPCs remain unlocked unless explicitly edited.
+
+Open the native NPC Wand screen in Creative as a level-4 operator, then click
+Migrated NPC or press Ctrl+M. In Behaviour, enable Freeze facing and choose
+North, North-east, East, South-east, South, South-west, West or North-west.
+Save changes. The lock applies immediately; no restart is needed.
+
+The lock freezes AI movement and head/body rotation, while keeping dialogue,
+quest actions and trading available. It applies even when Preserve migrated AI
+is off. Direction settings persist in the NPC's saved data.
+
+Turning Freeze facing off restores the NoAI state from before the lock was
+enabled. If the earlier /data NoAI workaround was already applied, that frozen
+state is preserved. Remove that separate NoAI flag to resume ordinary AI.
+Return to origin remains an independent setting and can still relocate an NPC.
+
+Changing Look range now updates migrated player tracking immediately on save.
+Zero removes player tracking; Freeze facing provides the explicit direction lock.
+
+Verification:
+  gradlew -PnpcFacingChecks -PwithoutMekanism -PwithoutJei runGameTestServer
+  gradlew -PnpcFacingChecks -PnpcFacingVisual -PwithoutMekanism -PwithoutJei runClient
+The optional npcFacingVerification source set contains the test-only headless
+CustomNPCs adapter and GUI checks. It is excluded from the production JAR.

@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "mekanism:rotary",
+  "chemical_input": {
+    "amount": 1,
+    "chemical": "crimeadditions:hydrochloric_acid"
+  },
+  "chemical_output": {
+    "amount": 1,
+    "id": "crimeadditions:hydrochloric_acid"
+  },
+  "fluid_input": {
+    "amount": 1,
+    "tag": "c:hydrochloric_acid"
+  },
+  "fluid_output": {
+    "amount": 1,
+    "id": "crimeadditions:hydrochloric_acid"
+  }
+}

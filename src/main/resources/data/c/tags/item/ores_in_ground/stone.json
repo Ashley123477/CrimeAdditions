@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "crimeadditions:sulfur_ore",
+    "crimeadditions:niter_ore",
+    "crimeadditions:apatite_ore",
+    "crimeadditions:certus_quartz_ore"
+  ]
+}

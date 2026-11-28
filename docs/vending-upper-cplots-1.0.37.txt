@@ -1,0 +1,34 @@
+CrimeAdditions 1.0.37 - protected-area vending interaction
+
+Cause: CPlots recognizes a trading block entity at the lower position. The
+invisible upper hitbox has no entity and was rejected by generic plot use rules.
+
+The optional VendingPlotsMixin exempts only the use of an active upper hitbox
+with an actual vending machine immediately below it. The block still opens
+through VendingTrading.open. Other listeners' cancellations, stock/settings
+permissions and break protection remain authoritative. No CPlots JAR is bundled.
+
+Verification on 19 October 2026:
+- Control without the mixin: 25 passed, 1 failed. The new regression failed at
+  "Protected upper did not open: vending_machine click=0".
+- Fixed build with pinned CPlots 1.0.12: 26 passed, 0 failed, 0 skipped.
+- Fixed build with CPlots 1.0.26 from the explicit local server input:
+  26 passed, 0 failed, 0 skipped. Gradle build/packaging checks also passed.
+- Real client raycast/network smoke without CPlots: all four vending variants
+  opened from both halves, including held-item and off-hand upper clicks;
+  15 shared-class blocks checked, including non-vending decorations.
+- Protected-area test uses the real CPlots event subscriber and ServerPlayer
+  game-mode interaction. It checks all four variants, held-item preservation,
+  correct valid menu, no edit permission, chest protection, upper break denial,
+  inactive/orphan hitboxes and preservation of an existing cancellation.
+
+Evidence retained under build/:
+  vending-upper-protected-before.log / .xml
+  vending-upper-protected-after.log / .xml
+  vending-upper-cplots-1.0.26.log / .xml
+  vending-upper-before.log (client smoke)
+
+Release: build/libs/crimeadditions-1.0.37.jar (checksum alongside it).
+Replace the older CrimeAdditions JAR on the server and clients and restart.
+No world migration or machine replacement is required. Live files were not
+modified during this work.

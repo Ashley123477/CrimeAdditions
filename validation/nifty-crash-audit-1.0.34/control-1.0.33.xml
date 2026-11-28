@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="5" name="CrimeAdditions GameTests" skipped="0" tests="20">
+    <testcase classname="crimeadditions.gametest" name="allmodelssharebackendandupper" time="0.002"/>
+    <testcase classname="crimeadditions.gametest" name="binsusescheduledfiveminutecleanupandcrateskeepstorage" time="0.006"/>
+    <testcase classname="crimeadditions.gametest" name="dispensenotificationsonlyfollowsuccessfulpurchases" time="0.054"/>
+    <testcase classname="crimeadditions.gametest" name="emeraldsneverbuyordispenseitems" time="0.001"/>
+    <testcase classname="crimeadditions.gametest" name="everyvariantpreservesplacementpolicyandsavedsettings" time="0.002"/>
+    <testcase classname="crimeadditions.gametest" name="multipleproductsuseindependentpricesandsharedstock" time="0.013"/>
+    <testcase classname="crimeadditions.gametest" name="nesteditemshoppersandallremovalpathsaresafe" time="0.012"/>
+    <testcase classname="crimeadditions.gametest" name="packetsrequirecurrentnearbyauthorizedmenu" time="0.008"/>
+    <testcase classname="crimeadditions.gametest" name="payloadcodecsrejecttruncationandpreserveextremevalues" time="0.002"/>
+    <testcase classname="crimeadditions.gametest" name="reloadandupperbreakpreservesecurityandstock" time="0.049"/>
+    <testcase classname="crimeadditions.gametest" name="sharedclassretainsoriginalnonvendingbehavior" time="0.017"/>
+    <testcase classname="crimeadditions.gametest" name="trashcorruptfuturedeadlinecannotdisablecleanupforever" time="0.0">
+        <failure message="java.lang.RuntimeException: java.lang.AssertionError: BUG: corrupt future deadline postpones cleanup indefinitely"/>
+    </testcase>
+    <testcase classname="crimeadditions.gametest" name="trashlivedatareloadcannotforgetopenviewers" time="0.074">
+        <failure message="java.lang.RuntimeException: java.lang.AssertionError: BUG: live NBT reload forgot a viewer and armed deletion while GUI remained open"/>
+    </testcase>
+    <testcase classname="crimeadditions.gametest" name="trashlivedatareloadclearsslotsabsentfromsnapshot" time="0.0">
+        <failure message="java.lang.RuntimeException: java.lang.AssertionError: BUG: removed trash slots survived a data reload and could reappear"/>
+    </testcase>
+    <testcase classname="crimeadditions.gametest" name="trashreplacementtimerscannoterasenewblocksorduplicatedrops" time="0.004"/>
+    <testcase classname="crimeadditions.gametest" name="vendinginvalidrequestsoverflowandstalemenusarerejected" time="0.017"/>
+    <testcase classname="crimeadditions.gametest" name="vendingmalformedinventorysizesremainboundedandkeepstock" time="0.0">
+        <failure message="java.lang.NegativeArraySizeException: -1"/>
+    </testcase>
+    <testcase classname="crimeadditions.gametest" name="vendingmalformedpricearraysrecoverconfigureddefaults" time="0.001">
+        <failure message="java.lang.RuntimeException: java.lang.AssertionError: BUG: invalid price array bypassed configured default recovery: [0, 1, 2, 3]"/>
+    </testcase>
+    <testcase classname="crimeadditions.gametest" name="vendingrandomizedpurchasesremainatomicandisolated" time="0.041"/>
+    <testcase classname="crimeadditions.gametest" name="walletandbanktransactionsremainatomic" time="0.0"/>
+</testsuite>

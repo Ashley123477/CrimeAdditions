@@ -1,0 +1,64 @@
+{
+  "release": "1.0.34",
+  "date": "2026-10-18",
+  "control": {
+    "errors": "0",
+    "failures": "5",
+    "name": "CrimeAdditions GameTests",
+    "skipped": "0",
+    "tests": "20"
+  },
+  "server_runs": [
+    {
+      "name": "final-seed-548821",
+      "tests": 25,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cleanup_ms": 1.529
+    },
+    {
+      "name": "final-seed-9917281-no-ae2",
+      "tests": 25,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cleanup_ms": 1.3861
+    },
+    {
+      "name": "final-seed-20261018",
+      "tests": 25,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cleanup_ms": 12.3573
+    },
+    {
+      "name": "minimal-nifty",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "absent-nifty",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "client_targets_per_run": 24,
+  "real_client_vending_payloads": 5696,
+  "upgrade_trash_bins": 9,
+  "upgrade_vending_shared_blocks": 15,
+  "artifact": {
+    "path": "build\\libs\\crimeadditions-1.0.34.jar",
+    "bytes": 1445427,
+    "sha256": "910394b7414e5058ef9a6f08eb05df0698a78ccbd1974631b758998ae49712e4"
+  },
+  "final_server_test_executions": 79,
+  "seeded_operations": 27000,
+  "successful_server_purchases": 6000,
+  "invalid_stale_server_purchase_requests": 18105
+}

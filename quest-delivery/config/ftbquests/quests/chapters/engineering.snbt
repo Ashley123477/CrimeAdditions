@@ -1,0 +1,626 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "engineering"
+	group: "144D0F84A54362D9"
+	icon: {
+		id: "immersiveengineering:hammer"
+	}
+	id: "730B39935B234EDA"
+	images: [ ]
+	order_index: 3
+	quest_links: [
+		{
+			id: "2B11322F808C74E4"
+			linked_quest: "1BABDC39E469E1C5"
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "0F78D36B6DB1614E"
+			linked_quest: "69463821E0566441"
+			x: 1.0d
+			y: 1.0d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "immersiveengineering:hammer"
+			}
+			id: "04C8395D14A91705"
+			rewards: [{
+				id: "28E163E89DED4EBA"
+				item: {
+					count: 1
+					id: "ceconomy:cheap_money_bag"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0395AB39103F261B"
+					type: "checkmark"
+				}
+				{
+					id: "00B1A14780637253"
+					item: { count: 1, id: "immersiveengineering:hammer" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10EDAFC9DF3906DB"]
+			icon: {
+				id: "create:clipboard"
+			}
+			id: "0F437410E026F431"
+			optional: true
+			tasks: [
+				{
+					count: 6L
+					id: "017DEB8D558EB421"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "315A255C49C915B8"
+					item: { count: 1, id: "immersiveengineering:wooden_barrel" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5FFAB8A3B3CBB18E"
+					item: { count: 1, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "08BC8432D878D010"
+					item: { count: 1, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					id: "3245FE0EFC4C8667"
+					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					type: "item"
+				}
+				{
+					id: "5559D7471A75336E"
+					item: { count: 1, id: "minecraft:piston" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "5A47F15BFE10770B"
+					item: { count: 1, id: "immersiveengineering:steel_fence" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["10EDAFC9DF3906DB"]
+			id: "7A3EDE760022DAE7"
+			tasks: [{
+				block: "immersiveengineering:squeezer"
+				block_type: 0
+				checkItem: 0b
+				id: "7164270512011CFB"
+				isItemInteraction: 0b
+				type: "questsadditions:use"
+				value: 1L
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["04C8395D14A91705"]
+			icon: {
+				id: "immersiveengineering:squeezer"
+			}
+			id: "10EDAFC9DF3906DB"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "509B29DD0EA5341A"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7A3EDE760022DAE7"]
+			icon: {
+				id: "immersiveengineering:squeezer"
+			}
+			id: "4D03F1CEAA6DB6E1"
+			rewards: [{
+				id: "73E15F86718FC053"
+				item: {
+					count: 1
+					id: "ceconomy:cheap_money_bag"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "079815FD75A0D3BD"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["04C8395D14A91705"]
+			icon: {
+				id: "immersiveengineering:coke_oven"
+			}
+			id: "6E2F5CFB7D91060E"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "7BDF878FEDA9E893"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6E2F5CFB7D91060E"]
+			icon: {
+				id: "create:clipboard"
+			}
+			id: "09E4B431065C7C6C"
+			optional: true
+			tasks: [
+				{
+					count: 72L
+					id: "61EE10C3517E2EF9"
+					item: { count: 1, id: "minecraft:clay_ball" }
+					type: "item"
+				}
+				{
+					count: 36L
+					id: "4DCE738DA605EFD0"
+					item: { count: 1, id: "minecraft:sand" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1CCDE146CE8C2E7D"]
+			id: "5B60EA5FF6D98A03"
+			tasks: [{
+				block: "immersiveengineering:coke_oven"
+				block_type: 0
+				checkItem: 0b
+				id: "5BB76F433BD5A456"
+				isItemInteraction: 0b
+				type: "questsadditions:use"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6E2F5CFB7D91060E"]
+			id: "1CCDE146CE8C2E7D"
+			rewards: [{
+				count: 3
+				id: "02F19CB2B03B3D4C"
+				item: {
+					count: 1
+					id: "minecraft:blaze_powder"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 27L
+				id: "79021A717594AE80"
+				item: { count: 1, id: "immersiveengineering:cokebrick" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5B60EA5FF6D98A03"]
+			icon: {
+				id: "immersiveengineering:coke_oven"
+			}
+			id: "6800C3681756EB48"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "13BE6FBA6F47B42C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["04C8395D14A91705"]
+			icon: {
+				id: "immersiveengineering:fermenter"
+			}
+			id: "09758B7284649366"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "2758D03D089BA5DE"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["09758B7284649366"]
+			id: "0C5119D54068373F"
+			tasks: [{
+				block: "immersiveengineering:fermenter"
+				block_type: 0
+				checkItem: 0b
+				id: "2979183587A7B2FB"
+				isItemInteraction: 0b
+				type: "questsadditions:use"
+				value: 1L
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["09758B7284649366"]
+			icon: {
+				id: "create:clipboard"
+			}
+			id: "16E5F8581EE96C0E"
+			optional: true
+			tasks: [
+				{
+					count: 6L
+					id: "6BC0D1BC9F377119"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5F97BD01CB5414C6"
+					item: { count: 1, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					id: "023F73ACD833F0EF"
+					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "74567FA0B6EBB9CF"
+					item: { count: 1, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3497A46AEEFC3AD4"
+					item: { count: 1, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0C5119D54068373F"]
+			icon: {
+				id: "immersiveengineering:fermenter"
+			}
+			id: "57BEEE191C626AF3"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "3D15A3BE8A61B6B9"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["04C8395D14A91705"]
+			icon: {
+				id: "immersiveengineering:refinery"
+			}
+			id: "417E76FA4B07EA99"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "27CDA217748D6E59"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["417E76FA4B07EA99"]
+			id: "41DA640E7C30507B"
+			tasks: [{
+				block: "immersiveengineering:refinery"
+				block_type: 0
+				checkItem: 0b
+				id: "1B311B380EBF8038"
+				isItemInteraction: 0b
+				type: "questsadditions:use"
+				value: 1L
+			}]
+			x: 9.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["417E76FA4B07EA99"]
+			icon: {
+				id: "create:clipboard"
+			}
+			id: "088004CCAA29DA67"
+			optional: true
+			tasks: [
+				{
+					count: 8L
+					id: "05BB5790381C94A0"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5CC590CD9DF06DC2"
+					item: { count: 1, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "62AD661A310FA11D"
+					item: { count: 1, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					id: "746358DCBC75871D"
+					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1143F28C7D7F06FB"
+					item: { count: 1, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "56540CE0A501728E"
+					item: { count: 1, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["41DA640E7C30507B"]
+			icon: {
+				id: "immersiveengineering:refinery"
+			}
+			id: "7D81EE44BB809109"
+			rewards: [{
+				id: "4FE719350E62FF05"
+				item: {
+					count: 1
+					id: "ceconomy:cheap_money_bag"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "3B9995531122681B"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6C10096E55AEC015"]
+			icon: {
+				id: "create:clipboard"
+			}
+			id: "7DC4896BECA57723"
+			optional: true
+			tasks: [
+				{
+					count: 10L
+					id: "71A951A42DB8F324"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "01A19DB0BA049313"
+					item: { count: 1, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "62E3A5B5865E84B3"
+					item: { count: 1, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					id: "27F060238ADFD930"
+					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "3D8F8F25A4D00151"
+					item: { count: 1, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6C10096E55AEC015"]
+			id: "770E03163EEF94DA"
+			tasks: [{
+				block: "immersivepetroleum:hydrotreater"
+				block_type: 0
+				checkItem: 0b
+				id: "0DD1E9396537251E"
+				isItemInteraction: 0b
+				type: "questsadditions:use"
+				value: 1L
+			}]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["770E03163EEF94DA"]
+			icon: {
+				id: "immersivepetroleum:hydrotreater"
+			}
+			id: "5CC548D05ECA7AD1"
+			rewards: [{
+				id: "0A1570296177F1FB"
+				item: {
+					count: 1
+					id: "ceconomy:cheap_money_bag"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "1C488ABAA901A4EF"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["04C8395D14A91705"]
+			id: "6C10096E55AEC015"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "1EFB9E4B1EB06D49"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3E20D7661E75E238"]
+			icon: {
+				id: "create:clipboard"
+			}
+			id: "53A9336BFCD6474F"
+			optional: true
+			tasks: [
+				{
+					count: 25L
+					id: "0D8DE94225E43087"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_grate_top" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7148E976C5A660CB"
+					item: { count: 1, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					id: "7CDDE256E251D96A"
+					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					type: "item"
+				}
+				{
+					count: 60L
+					id: "126E8B531F11DEAD"
+					item: { count: 1, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					count: 17L
+					id: "3F5DC7E829DAA3EC"
+					item: { count: 1, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					count: 33L
+					id: "1FBE1479D021384B"
+					item: { count: 1, id: "immersiveengineering:slab_steel_scaffolding_grate_top" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3E20D7661E75E238"]
+			id: "045D860B0E710CBC"
+			tasks: [{
+				block: "immersivepetroleum:distillation_tower"
+				block_type: 0
+				checkItem: 0b
+				id: "4A671CE6D70E075A"
+				isItemInteraction: 0b
+				type: "questsadditions:use"
+				value: 1L
+			}]
+			x: 15.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["04C8395D14A91705"]
+			id: "3E20D7661E75E238"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "18BFF7ED41DAD3D5"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["045D860B0E710CBC"]
+			icon: {
+				id: "immersivepetroleum:distillation_tower"
+			}
+			id: "00746C047612C352"
+			rewards: [{
+				id: "2E320C9CACD32801"
+				item: {
+					count: 1
+					id: "ceconomy:cheap_money_bag"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "1611F33E954650E0"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: -5.5d
+		}
+	]
+}

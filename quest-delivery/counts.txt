@@ -1,0 +1,3 @@
+Before: 770
+After: 746
+Retired: 24

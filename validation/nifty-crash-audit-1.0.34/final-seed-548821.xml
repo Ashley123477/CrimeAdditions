@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="0" name="CrimeAdditions GameTests" skipped="0" tests="25">
+    <testcase classname="crimeadditions.gametest" name="allmodelssharebackendandupper" time="0.0"/>
+    <testcase classname="crimeadditions.gametest" name="binsusescheduledfiveminutecleanupandcrateskeepstorage" time="0.004"/>
+    <testcase classname="crimeadditions.gametest" name="copiedvendingitemscannotreactivatesurvivalplacements" time="0.019"/>
+    <testcase classname="crimeadditions.gametest" name="dispensenotificationsonlyfollowsuccessfulpurchases" time="0.052"/>
+    <testcase classname="crimeadditions.gametest" name="emeraldsneverbuyordispenseitems" time="0.001"/>
+    <testcase classname="crimeadditions.gametest" name="everyvariantpreservesplacementpolicyandsavedsettings" time="0.001"/>
+    <testcase classname="crimeadditions.gametest" name="multipleproductsuseindependentpricesandsharedstock" time="0.023"/>
+    <testcase classname="crimeadditions.gametest" name="nesteditemshoppersandallremovalpathsaresafe" time="0.023"/>
+    <testcase classname="crimeadditions.gametest" name="packetsrequirecurrentnearbyauthorizedmenu" time="0.007"/>
+    <testcase classname="crimeadditions.gametest" name="payloadcodecsrejecttruncationandpreserveextremevalues" time="0.001"/>
+    <testcase classname="crimeadditions.gametest" name="randomizedtrashlifecyclematchesreferencemodel" time="0.084"/>
+    <testcase classname="crimeadditions.gametest" name="reloadandupperbreakpreservesecurityandstock" time="0.005"/>
+    <testcase classname="crimeadditions.gametest" name="sharedclassretainsoriginalnonvendingbehavior" time="0.026"/>
+    <testcase classname="crimeadditions.gametest" name="thousandsofloadedbinshaveboundedscheduledwork" time="0.282"/>
+    <testcase classname="crimeadditions.gametest" name="trashbreaksexplosionsandstalemenuscannotduplicateitems" time="0.031"/>
+    <testcase classname="crimeadditions.gametest" name="trashcorruptfuturedeadlinecannotdisablecleanupforever" time="0.002"/>
+    <testcase classname="crimeadditions.gametest" name="trashlivedatareloadcannotforgetopenviewers" time="0.043"/>
+    <testcase classname="crimeadditions.gametest" name="trashlivedatareloadclearsslotsabsentfromsnapshot" time="0.0"/>
+    <testcase classname="crimeadditions.gametest" name="trashreplacementtimerscannoterasenewblocksorduplicatedrops" time="0.005"/>
+    <testcase classname="crimeadditions.gametest" name="vendingcustomnestedproductsandhugeamountsstayatomic" time="0.001"/>
+    <testcase classname="crimeadditions.gametest" name="vendinginvalidrequestsoverflowandstalemenusarerejected" time="0.017"/>
+    <testcase classname="crimeadditions.gametest" name="vendingmalformedinventorysizesremainboundedandkeepstock" time="0.0"/>
+    <testcase classname="crimeadditions.gametest" name="vendingmalformedpricearraysrecoverconfigureddefaults" time="0.0"/>
+    <testcase classname="crimeadditions.gametest" name="vendingrandomizedpurchasesremainatomicandisolated" time="0.028"/>
+    <testcase classname="crimeadditions.gametest" name="walletandbanktransactionsremainatomic" time="0.0"/>
+</testsuite>

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "crimeadditions:item/potion_cake",
+    "layer1": "crimeadditions:item/potion_cake_frosting"
+  }
+}

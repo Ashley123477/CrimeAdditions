@@ -1,0 +1,29 @@
+{
+  "type": "crimeadditions:industrial_growing",
+  "plant": {
+    "item": "minecraft:beetroot_seeds"
+  },
+  "consume_plant": false,
+  "water": 500,
+  "phytogro": 1,
+  "energy": 32000,
+  "duration": 400,
+  "outputs": [
+    {
+      "item": {
+        "id": "minecraft:beetroot"
+      },
+      "min": 2,
+      "max": 4,
+      "chance": 1.0
+    },
+    {
+      "item": {
+        "id": "minecraft:beetroot_seeds"
+      },
+      "min": 1,
+      "max": 1,
+      "chance": 0.25
+    }
+  ]
+}

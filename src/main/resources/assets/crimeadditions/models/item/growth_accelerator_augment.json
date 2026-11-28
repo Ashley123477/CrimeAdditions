@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "crimeadditions:item/growth_accelerator_augment"
+  }
+}

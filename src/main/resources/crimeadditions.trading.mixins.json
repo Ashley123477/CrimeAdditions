@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ashley.crimeadditions.compat.mixin.trading",
+  "plugin": "com.ashley.crimeadditions.compat.mixin.trading.TradeStatisticsMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["LegacyTradeMoneyMixin", "LegacyQuoteMoneyMixin", "QuotedTradePrice", "TradeTransactionMixin"],
+  "injectors": {"defaultRequire": 1}
+}

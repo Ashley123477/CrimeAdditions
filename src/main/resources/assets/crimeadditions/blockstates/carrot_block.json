@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "crimeadditions:block/carrot_block"
+      },
+      {
+        "model": "crimeadditions:block/carrot_block",
+        "y": 90
+      },
+      {
+        "model": "crimeadditions:block/carrot_block",
+        "y": 180
+      },
+      {
+        "model": "crimeadditions:block/carrot_block",
+        "y": 270
+      }
+    ]
+  }
+}

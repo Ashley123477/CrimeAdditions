@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "questsadditions:block/lootcrate_block",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "questsadditions:block/lootcrate_block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "questsadditions:block/lootcrate_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "questsadditions:block/lootcrate_block",
+      "y": 270
+    }
+  }
+}

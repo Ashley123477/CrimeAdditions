@@ -1,0 +1,263 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_cancer"
+	group: "3548E6591A580400"
+	icon: {
+		id: "nifty:rad_sign"
+	}
+	id: "6D6843A9D8063F33"
+	images: [ ]
+	order_index: 4
+	quest_links: [
+		{
+			id: "2DB918BE3D6C6433"
+			linked_quest: "675FEF39D7502644"
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			id: "06BB04B3626DA003"
+			linked_quest: "6589CDC777496358"
+			x: 6.5d
+			y: 7.5d
+		}
+		{
+			id: "6254913D13C8C3B5"
+			linked_quest: "1AA7DF4621894469"
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			id: "2A4C76AD54A2ABF3"
+			linked_quest: "532061609AF4C382"
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			id: "08FDBBF0AF00BDEE"
+			linked_quest: "54DCA32702615525"
+			size: 0.6d
+			x: 7.5d
+			y: 6.5d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:netherite_block"
+			}
+			id: "3BE592F1D889C2F6"
+			rewards: [{
+				id: "7B94615B4752142C"
+				item: {
+					count: 1
+					id: "ceconomy:cheap_money_bag"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:netherite_block"
+				}
+				id: "5CE2BFB451BF4152"
+				ignore_dimension: false
+				position: [I;
+					272
+					0
+					-950
+				]
+				size: [I;
+					375
+					1000
+					250
+				]
+				type: "location"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3BE592F1D889C2F6"
+				"675FEF39D7502644"
+				"6589CDC777496358"
+				"3A172AE24A06814C"
+				"1AA7DF4621894469"
+				"532061609AF4C382"
+			]
+			icon: {
+				id: "calemicrime:black_tar_heroin"
+			}
+			id: "5460028374BD3F1D"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "05B8E45701B28AA1"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3BE592F1D889C2F6"]
+			id: "22B45A5B92F5A3A8"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "railways:smokestack_coalburner"
+				}
+				id: "58A1F123CC9E6A63"
+				ignore_dimension: false
+				position: [I;
+					290
+					0
+					-863
+				]
+				size: [I;
+					128
+					1000
+					64
+				]
+				type: "location"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22B45A5B92F5A3A8"]
+			id: "3A172AE24A06814C"
+			tasks: [{
+				block: "minecraft:ancient_debris"
+				block_type: 0
+				checkItem: 0b
+				icon: {
+					id: "minecraft:ancient_debris"
+				}
+				id: "7F9877EDBB2669AE"
+				type: "questsadditions:break"
+				value: 1L
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5460028374BD3F1D"]
+			id: "76E4D059F3DBD61C"
+			tasks: [{
+				count: 9L
+				id: "24BC9C6FA8856826"
+				item: { count: 1, id: "crimeadditions:oil_sand" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5460028374BD3F1D"]
+			id: "07FE690123E142F8"
+			tasks: [{
+				id: "5093D37B6922D1F6"
+				item: { count: 1, id: "crimeadditions:hydrochloric_acid_bucket" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5460028374BD3F1D"]
+			id: "57160DDDAD6FA40F"
+			tasks: [{
+				id: "6FC2B36FE2F977DA"
+				item: { count: 1, id: "calemicrime:heroin" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5460028374BD3F1D"]
+			id: "7DE84EF584ED264C"
+			tasks: [{
+				id: "4F9775D4A4B1CA1E"
+				item: { count: 1, id: "calemicrime:psilocybin_mushroom" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"07FE690123E142F8"
+				"76E4D059F3DBD61C"
+				"57160DDDAD6FA40F"
+				"7DE84EF584ED264C"
+			]
+			id: "74B6C5362E027222"
+			tasks: [{
+				id: "79E122299F1C0DA4"
+				item: { count: 1, id: "calemicrime:black_tar_heroin" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5460028374BD3F1D"]
+			id: "3B304AAAEA6A75CE"
+			tasks: [{
+				id: "7E51C4FF8F35EE79"
+				item: { count: 1, id: "calemicrime:bag" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"74B6C5362E027222"
+				"3B304AAAEA6A75CE"
+			]
+			id: "2FD5E986BCDC3638"
+			tasks: [{
+				id: "3915B2AFDD1CE8D2"
+				item: { count: 1, id: "calemicrime:teenth_of_black_tar_heroin" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2FD5E986BCDC3638"]
+			icon: {
+				id: "ceconomy:trading_post"
+			}
+			id: "5F85DED25B2F6B97"
+			rewards: [{
+				id: "75804868E7E304A9"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Pool: "cosmetic"
+						}
+					}
+					count: 1
+					id: "calemicrime:loot_box"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "19981B9D62A9EC1D"
+				item: { count: 1, id: "calemicrime:teenth_of_black_tar_heroin" }
+				type: "calemicrime:sell"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+	]
+}

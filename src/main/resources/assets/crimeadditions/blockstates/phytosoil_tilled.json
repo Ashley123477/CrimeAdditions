@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "charged=0": {
+      "model": "crimeadditions:block/phytosoil_tilled"
+    },
+    "charged=1": {
+      "model": "crimeadditions:block/phytosoil_charged_tilled"
+    },
+    "charged=2": {
+      "model": "crimeadditions:block/phytosoil_charged_tilled"
+    },
+    "charged=3": {
+      "model": "crimeadditions:block/phytosoil_charged_tilled"
+    },
+    "charged=4": {
+      "model": "crimeadditions:block/phytosoil_charged_tilled"
+    }
+  }
+}

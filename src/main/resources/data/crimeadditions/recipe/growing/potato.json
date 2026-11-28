@@ -1,0 +1,29 @@
+{
+  "type": "crimeadditions:industrial_growing",
+  "plant": {
+    "item": "minecraft:potato"
+  },
+  "consume_plant": false,
+  "water": 750,
+  "phytogro": 1,
+  "energy": 48000,
+  "duration": 480,
+  "outputs": [
+    {
+      "item": {
+        "id": "minecraft:potato"
+      },
+      "min": 3,
+      "max": 5,
+      "chance": 1.0
+    },
+    {
+      "item": {
+        "id": "minecraft:poisonous_potato"
+      },
+      "min": 1,
+      "max": 1,
+      "chance": 0.02
+    }
+  ]
+}

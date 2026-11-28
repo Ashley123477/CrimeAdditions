@@ -1,0 +1,71 @@
+{
+  "baseline": {
+    "passed": 61,
+    "failed": 0,
+    "skipped": [
+      {
+        "test": "nativepressinstallprocessreusereloadremove",
+        "reason": "Required integration mod is absent: immersiveengineering"
+      }
+    ],
+    "report": "C:\\Users\\Ashley\\Desktop\\Modding\\C&KOrganizedCrime Workspace\\CrimeAdditions\\build\\ci-gametest\\baseline\\test-results\\gametest.xml"
+  },
+  "ae2": {
+    "passed": 61,
+    "failed": 0,
+    "skipped": [
+      {
+        "test": "nativepressinstallprocessreusereloadremove",
+        "reason": "Required integration mod is absent: immersiveengineering"
+      }
+    ],
+    "report": "C:\\Users\\Ashley\\Desktop\\Modding\\C&KOrganizedCrime Workspace\\CrimeAdditions\\build\\ci-gametest\\ae2\\test-results\\gametest.xml"
+  },
+  "quests": {
+    "passed": 24,
+    "failed": 0,
+    "skipped": [
+      {
+        "test": "migrateandloadquestbook",
+        "reason": "Original-pack migration not selected; requires -PquestMigrationChecks and explicit read-only fixture paths"
+      },
+      {
+        "test": "partymembersdonotsharetradeprogress",
+        "reason": "Required integration mod is absent: calemicrime"
+      }
+    ],
+    "report": "C:\\Users\\Ashley\\Desktop\\Modding\\C&KOrganizedCrime Workspace\\CrimeAdditions\\build\\ci-gametest\\quests\\test-results\\gametest.xml"
+  },
+  "party": {
+    "passed": 25,
+    "failed": 0,
+    "skipped": [
+      {
+        "test": "migrateandloadquestbook",
+        "reason": "Original-pack migration not selected; requires -PquestMigrationChecks and explicit read-only fixture paths"
+      }
+    ],
+    "report": "C:\\Users\\Ashley\\Desktop\\Modding\\C&KOrganizedCrime Workspace\\CrimeAdditions\\build\\ci-gametest\\party\\test-results\\gametest.xml"
+  },
+  "cavemine": {
+    "passed": 3,
+    "failed": 0,
+    "skipped": [
+      {
+        "test": "installedoreids",
+        "reason": "Required integration mod is absent: create"
+      }
+    ],
+    "report": "C:\\Users\\Ashley\\Desktop\\Modding\\C&KOrganizedCrime Workspace\\CrimeAdditions\\build\\ci-gametest\\cavemine\\test-results\\gametest.xml"
+  },
+  "migration": {
+    "passed": 26,
+    "failed": 0,
+    "skipped": [],
+    "report": "C:\\Users\\Ashley\\Desktop\\Modding\\C&KOrganizedCrime Workspace\\CrimeAdditions\\build\\ci-gametest\\migration\\test-results\\gametest.xml"
+  },
+  "original_inputs_unchanged": 30,
+  "migration_output": "C:\\Users\\Ashley\\Desktop\\Modding\\C&KOrganizedCrime Workspace\\CrimeAdditions\\build\\ci-gametest\\migration\\migration-verification\\original-11471601921660371273",
+  "migration_counts": "Before: 770\nAfter: 750\nRetired: 20\n",
+  "loaded_counts": "Loaded quests: 750\nLoaded tasks: 937\n"
+}

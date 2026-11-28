@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "crimeadditions:amaranth_block",
+    "crimeadditions:barley_block",
+    "crimeadditions:bell_pepper_block",
+    "crimeadditions:coffee_block",
+    "crimeadditions:corn_block",
+    "crimeadditions:eggplant_block",
+    "crimeadditions:flax_block",
+    "crimeadditions:green_bean_block",
+    "crimeadditions:hops_block",
+    "crimeadditions:onion_block",
+    "crimeadditions:peanut_block",
+    "crimeadditions:radish_block",
+    "crimeadditions:rice_block",
+    "crimeadditions:sadiroot_block",
+    "crimeadditions:spinach_block",
+    "crimeadditions:strawberry_block",
+    "crimeadditions:tea_block",
+    "crimeadditions:tomato_block",
+    "crimeadditions:apple_block",
+    "crimeadditions:bamboo_block",
+    "crimeadditions:beetroot_block",
+    "crimeadditions:carrot_block",
+    "crimeadditions:potato_block",
+    "crimeadditions:sugar_cane_block"
+  ]
+}

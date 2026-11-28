@@ -1,0 +1,16 @@
+{
+ id:"1000000000000001", filename:"legacy", title:"Migration fixture", quests:[
+  {id:"2000000000000001",title:"Retain IDs and text",description:["Original quest description"],tasks:[
+   {id:"3000000000000001",type:"questsadditions:break",block:"legacy:stone",value:3L}
+  ],rewards:[]},
+  {id:"2000000000000002",title:"Retire unavailable content",dependencies:["2000000000000001"],tasks:[
+   {id:"3000000000000002",type:"item",item:"legacy:removed_item"}
+  ],rewards:[]},
+  {id:"2000000000000003",title:"Wallet and dependency rewiring",dependencies:["2000000000000002"],secret:true,repeatable:true,tasks:[
+   {id:"3000000000000003",type:"calemicrime:buy",item:{id:"calemieconomy:wallet",Count:1b,tag:{Currency:{Amount:1234L}}},count:2L}
+  ],rewards:[{id:"4000000000000001",type:"item",item:"legacy:coin"},{id:"4000000000000002",type:"item",item:"legacy:removed_item"}]},
+  {id:"2000000000000004",title:"Nested filter and legacy crate",tasks:[
+   {id:"3000000000000004",type:"item",item:{id:"itemfilters:or",Count:1b,tag:{items:[{id:"legacy:coin",Count:1b},{id:"legacy:removed_item",Count:1b}]}}}
+  ],rewards:[{id:"4000000000000003",type:"item",item:{id:"questsadditions:lootcrate_block",Count:1b,tag:{BlockEntityTag:{type:"fixture_crate"}}}}]}
+ ]
+}

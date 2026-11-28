@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="0" name="CrimeAdditions GameTests" skipped="0" tests="9">
+    <testcase classname="crimeadditions.gametest" name="allmodelssharebackendandupper" time="0.001"/>
+    <testcase classname="crimeadditions.gametest" name="dispensenotificationsonlyfollowsuccessfulpurchases" time="0.104"/>
+    <testcase classname="crimeadditions.gametest" name="emeraldsneverbuyordispenseitems" time="0.001"/>
+    <testcase classname="crimeadditions.gametest" name="everyvariantpreservesplacementpolicyandsavedsettings" time="0.005"/>
+    <testcase classname="crimeadditions.gametest" name="multipleproductsuseindependentpricesandsharedstock" time="0.083"/>
+    <testcase classname="crimeadditions.gametest" name="packetsrequirecurrentnearbyauthorizedmenu" time="0.011"/>
+    <testcase classname="crimeadditions.gametest" name="reloadandupperbreakpreservesecurityandstock" time="0.018"/>
+    <testcase classname="crimeadditions.gametest" name="sharedclassretainsoriginalnonvendingbehavior" time="0.014"/>
+    <testcase classname="crimeadditions.gametest" name="walletandbanktransactionsremainatomic" time="0.001"/>
+</testsuite>

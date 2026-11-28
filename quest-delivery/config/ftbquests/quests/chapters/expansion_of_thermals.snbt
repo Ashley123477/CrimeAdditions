@@ -1,0 +1,208 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "expansion_of_thermals"
+	group: "144D0F84A54362D9"
+	id: "7788576FB67D21A7"
+	images: [ ]
+	order_index: 2
+	quest_links: [
+		{
+			id: "5C4E136B9A4625D2"
+			linked_quest: "2FE4D1194B7FCF93"
+			x: 4.5d
+			y: -7.0d
+		}
+		{
+			id: "10AF4B13B8AC63BB"
+			linked_quest: "5812217F3837402F"
+			size: 0.6d
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			id: "4F63A2FA825A8EED"
+			linked_quest: "239DA04608EEA45A"
+			x: -1.0d
+			y: 1.0d
+		}
+	]
+	quests: [
+		{
+			id: "674734B87DC0F7A2"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "335651DA202E22B8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["633910789712FC7F"]
+			id: "63DA470832480F5A"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "765F1CFDEF55CBA6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["674734B87DC0F7A2"]
+			id: "2F69A7BF944E05BB"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "296606E6C6686129"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2F69A7BF944E05BB"]
+			id: "633910789712FC7F"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "2D04F13130B744D4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["63DA470832480F5A"]
+			id: "6A7D3237C95D8591"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "0615A816A59B434B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"633910789712FC7F"
+				"2FE4D1194B7FCF93"
+			]
+			id: "53D8979053E48F9B"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "25F15622BC5041ED"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["53D8979053E48F9B"]
+			id: "48610B0A1DD591C7"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "5B2142A7A0C0D9C5"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["674734B87DC0F7A2"]
+			icon: {
+				id: "crimeadditions:oil_sand"
+			}
+			id: "1D1F9838703F76F6"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "6B21839EF71A3228"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D1F9838703F76F6"]
+			icon: {
+				id: "supplementaries:soap"
+			}
+			id: "4480B05899723228"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "5EC29EE99C37D4B7"
+				ignore_dimension: false
+				position: [I;
+					-459
+					66
+					833
+				]
+				size: [I;
+					9
+					3
+					9
+				]
+				type: "location"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4480B05899723228"]
+			id: "553E39C21E5E2D52"
+			tasks: [{
+				id: "10E2AADDDDEBC467"
+				item: { count: 1, id: "crimeadditions:oil_sand" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["553E39C21E5E2D52"]
+			icon: {
+				id: "crimeadditions:oil_sand"
+			}
+			id: "1AA7DF4621894469"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "77194E1A84F59966"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["633910789712FC7F"]
+			id: "0D1BA5758B13CA3D"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "263A03222B3509A2"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0D1BA5758B13CA3D"]
+			id: "532061609AF4C382"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "192D07A11466696C"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -10.0d
+		}
+	]
+}

@@ -1,0 +1,1858 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "halloween_2023"
+	group: "1FF83834A7E1AFEC"
+	icon: {
+		id: "moa_cookery:calabaza"
+	}
+	id: "10B20B693EE03437"
+	images: [ ]
+	order_index: 0
+	quest_links: [{
+		id: "2DBDFF37C3866718"
+		linked_quest: "0001010420D82A68"
+		size: 0.6d
+		x: 0.5d
+		y: 4.0d
+	}]
+	quests: [
+		{
+			icon: {
+				id: "moa_cookery:calabaza"
+			}
+			id: "3F8527D0794AD23C"
+			rewards: [
+				{
+					id: "7A0E74332495B452"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+				{
+					command: "lp user @p permission set deluxetags.tag.halloween"
+					icon: {
+						id: "minecraft:name_tag"
+					}
+					id: "6871F4F0450BF68B"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "79957865079319F6"
+					type: "checkmark"
+				}
+				{
+					id: "7CB4315008527E45"
+					type: "custom"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5BE6CC48FFA0BCF6"]
+			id: "347F642E31073E8F"
+			rewards: [{
+				command: "lp user @p permission set deluxetags.tag.spooky"
+				icon: {
+					id: "minecraft:name_tag"
+				}
+				id: "09F7768AE3A6187F"
+				type: "command"
+			}]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: false
+					count: 10L
+					id: "41D174FBEE6F88F6"
+					item: { components: { "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "7C9694868449BCBB"
+					type: "custom"
+				}
+			]
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["347F642E31073E8F"]
+			id: "075C4B9B6051F1C4"
+			rewards: [{
+				command: "lp user @p permission set deluxetags.tag.trickortreat"
+				icon: {
+					id: "minecraft:name_tag"
+				}
+				id: "60F480F79DF44373"
+				type: "command"
+			}]
+			shape: "pentagon"
+			tasks: [
+				{
+					consume_items: false
+					count: 100L
+					id: "02F7CADE7E7FB950"
+					item: { components: { "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "525C0F69088E21E3"
+					type: "custom"
+				}
+			]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["075C4B9B6051F1C4"]
+			id: "501283312203D5E1"
+			rewards: [{
+				command: "lp user @p permission set deluxetags.tag.jackskellington"
+				icon: {
+					id: "minecraft:name_tag"
+				}
+				id: "0197DF87004D9CE0"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					consume_items: false
+					count: 1000L
+					id: "5E4997F1AA716688"
+					item: { components: { "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "0C5462E149EB9A94"
+					type: "custom"
+				}
+			]
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3F8527D0794AD23C"]
+			icon: {
+				id: "quark:blossom_door"
+			}
+			id: "5BE6CC48FFA0BCF6"
+			rewards: [{
+				id: "6C0C16E6E92112AD"
+				item: {
+					count: 1
+					id: "simplehats:jackohat"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "7D1AB0F06C6FAEDA"
+					item: { components: { "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "1EAF2DAE66C684C5"
+					type: "custom"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5BE6CC48FFA0BCF6"]
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "59BA29993C6D6B10"
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "490ADA7C32C9D473"
+					ignore_dimension: false
+					position: [I;
+						772
+						70
+						-278
+					]
+					size: [I;
+						5
+						2
+						5
+					]
+					type: "location"
+				}
+				{
+					id: "6C4EC4B465A4E7BE"
+					type: "custom"
+				}
+			]
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5BE6CC48FFA0BCF6"]
+			icon: {
+				id: "simplehats:demoneyes"
+			}
+			id: "7E41D66888880F2E"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2C59782B4DB70EB1"
+					type: "checkmark"
+				}
+				{
+					id: "0623E9B4A1CBE76B"
+					type: "custom"
+				}
+			]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7E41D66888880F2E"]
+			icon: {
+				id: "calemicrime:kush"
+			}
+			id: "03649F0B8855F640"
+			rewards: [{
+				id: "7986028DA90A1BA8"
+				item: {
+					count: 1
+					id: "ceconomy:netherite_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "1C2FC931FB771311"
+					item: { components: { "calemicrime:drugged_contents": [{ drug: "calemicrime:kush" }], "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "2298185FF709579E"
+					type: "custom"
+				}
+			]
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7E41D66888880F2E"]
+			icon: {
+				id: "calemicrime:cracked_taniun"
+			}
+			id: "164B6314CA59C09C"
+			rewards: [{
+				id: "187F23F2D92009CD"
+				item: {
+					count: 1
+					id: "ceconomy:netherite_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "21B4CCFCFEEECB62"
+					item: { components: { "calemicrime:drugged_contents": [{ drug: "calemicrime:cracked_taniun" }], "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "106B0866BE063D34"
+					type: "custom"
+				}
+			]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7E41D66888880F2E"]
+			icon: {
+				id: "calemicrime:meth"
+			}
+			id: "32C848E09420D36F"
+			rewards: [{
+				id: "6C1BA339EFB7A4C0"
+				item: {
+					count: 1
+					id: "ceconomy:netherite_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "4D684AEBDF8A7CD5"
+					item: { components: { "calemicrime:drugged_contents": [{ drug: "calemicrime:meth" }], "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "7F35F2D5C6F6F024"
+					type: "custom"
+				}
+			]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7E41D66888880F2E"]
+			icon: {
+				id: "calemicrime:lsd"
+			}
+			id: "645D8028BAC08C40"
+			rewards: [{
+				id: "77E8A8A34E7BE344"
+				item: {
+					count: 1
+					id: "ceconomy:netherite_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "495D2AC6C03EA1BA"
+					item: { components: { "calemicrime:drugged_contents": [{ drug: "calemicrime:lsd" }], "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "5B631EF7C75D6C7D"
+					type: "custom"
+				}
+			]
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7E41D66888880F2E"]
+			icon: {
+				id: "calemicrime:psilocybin_mushroom"
+			}
+			id: "0486D925266F36B2"
+			rewards: [{
+				id: "73BD5F1F9EB94BA4"
+				item: {
+					count: 1
+					id: "ceconomy:netherite_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "2DE428FF206ACE3B"
+					item: { components: { "calemicrime:drugged_contents": [{ drug: "calemicrime:psilocybin_mushroom" }], "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "784C29C6E6C79010"
+					type: "custom"
+				}
+			]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7E41D66888880F2E"]
+			icon: {
+				id: "calemicrime:ketamine"
+			}
+			id: "4274E9D821AD7D91"
+			rewards: [{
+				id: "07A39923E225F3C8"
+				item: {
+					count: 1
+					id: "ceconomy:netherite_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "68B68414BC3CD884"
+					item: { components: { "calemicrime:drugged_contents": [{ drug: "calemicrime:ketamine" }], "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "74601A1485CD91C6"
+					type: "custom"
+				}
+			]
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7E41D66888880F2E"]
+			icon: {
+				id: "calemicrime:p2p_meth"
+			}
+			id: "2BDA94A2AEE3EC9C"
+			rewards: [{
+				id: "71ACB6F6B7651CEC"
+				item: {
+					count: 1
+					id: "ceconomy:netherite_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "6BB06B8AF2F37BED"
+					item: { components: { "calemicrime:drugged_contents": [{ drug: "calemicrime:p2p_meth" }], "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "630E333D8DF2CB73"
+					type: "custom"
+				}
+			]
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7E41D66888880F2E"]
+			icon: {
+				id: "calemicrime:heroin"
+			}
+			id: "4CE570C4B6875CF3"
+			rewards: [{
+				id: "3D4251B81AEA46A2"
+				item: {
+					count: 1
+					id: "ceconomy:netherite_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "6362A2D557FAF9EF"
+					item: { components: { "calemicrime:drugged_contents": [{ drug: "calemicrime:heroin" }], "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "59052B86DB5C6A06"
+					type: "custom"
+				}
+			]
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7E41D66888880F2E"]
+			icon: {
+				id: "calemicrime:cocaine"
+			}
+			id: "0D2634066DBD5931"
+			rewards: [{
+				id: "15C2BAF5C642F14D"
+				item: {
+					count: 1
+					id: "ceconomy:netherite_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "77432E8D3A9EB1F7"
+					item: { components: { "calemicrime:drugged_contents": [{ drug: "calemicrime:cocaine" }], "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "18342451ACE7D7EB"
+					type: "custom"
+				}
+			]
+			x: -5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7E41D66888880F2E"]
+			icon: {
+				id: "calemicrime:black_tar_heroin"
+			}
+			id: "7366CBBE4131875B"
+			rewards: [{
+				id: "0E5A26A3CDAF0F76"
+				item: {
+					count: 1
+					id: "ceconomy:netherite_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "5111DB6F46696CAC"
+					item: { components: { "calemicrime:drugged_contents": [{ drug: "calemicrime:black_tar_heroin" }], "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}", "{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}" ] }, count: 1, id: "supplementaries:candy" }
+					type: "item"
+				}
+				{
+					id: "384CC929849C0A77"
+					type: "custom"
+				}
+			]
+			x: -5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"4274E9D821AD7D91"
+				"7366CBBE4131875B"
+				"4CE570C4B6875CF3"
+				"645D8028BAC08C40"
+				"2BDA94A2AEE3EC9C"
+				"32C848E09420D36F"
+				"164B6314CA59C09C"
+				"03649F0B8855F640"
+				"0D2634066DBD5931"
+				"0486D925266F36B2"
+			]
+			icon: {
+				id: "simplehats:demoneyes"
+			}
+			id: "110CCF4EBF4348E6"
+			rewards: [{
+				command: "lp user @p permission set deluxetags.tag.ghostnbuster"
+				icon: {
+					id: "minecraft:name_tag"
+				}
+				id: "3EC36F9A4B66E8E1"
+				type: "command"
+			}]
+			size: 1.25d
+			tasks: [
+				{
+					id: "61443A4AF8C87DC8"
+					type: "checkmark"
+				}
+				{
+					id: "2D18BB4243229B84"
+					type: "custom"
+				}
+			]
+			x: -7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5BE6CC48FFA0BCF6"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "319F4103569ABC0F"
+			size: 1.25d
+			tasks: [
+				{
+					id: "509276C178B90D0D"
+					type: "checkmark"
+				}
+				{
+					id: "39D9888068EE7D49"
+					type: "custom"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "67BE0641177A0CF1"
+			rewards: [
+				{
+					count: 5
+					id: "2BAA965617CCE3A5"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "41B1BFE12D3D4C15"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "596838C4BA147E58"
+					ignore_dimension: false
+					position: [I;
+						107
+						81
+						508
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "40EC0D6323610F82"
+					type: "custom"
+				}
+			]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:traditional_carved_pumpkin"
+			}
+			id: "0D0436BD577FE99E"
+			rewards: [
+				{
+					count: 5
+					id: "4134F0D8879D48CD"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "63D49736861964F6"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "49C191D28DED8087"
+					ignore_dimension: false
+					position: [I;
+						567
+						111
+						598
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "18001EB39005D546"
+					type: "custom"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:devious_carved_pumpkin"
+			}
+			id: "06E6063AE7A88A27"
+			rewards: [
+				{
+					count: 5
+					id: "53E5BA508CFA5B92"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "59D5E79E997ADB5B"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "35AD0094BC09A69D"
+					ignore_dimension: false
+					position: [I;
+						-490
+						71
+						345
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "3C9CF444D1F00E80"
+					type: "custom"
+				}
+			]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:wide_eyed_carved_pumpkin"
+			}
+			id: "29E030712CAB198D"
+			rewards: [
+				{
+					count: 5
+					id: "619B10F326503CCB"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "6D95C0483DC43CE5"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "7BB4F9E2CDC5E360"
+					ignore_dimension: false
+					position: [I;
+						-777
+						110
+						-600
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "78206CC8CB70AC6C"
+					type: "custom"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:overjoyed_carved_pumpkin"
+			}
+			id: "2B1C939C14447F55"
+			rewards: [
+				{
+					count: 5
+					id: "325470678438ACAE"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "51A7D6B43D4297C9"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "2EF018E00C997477"
+					ignore_dimension: false
+					position: [I;
+						416
+						102
+						-416
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "539AE0EAF4CEC8E6"
+					type: "custom"
+				}
+			]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:boo_carved_pumpkin"
+			}
+			id: "3892D4C7BDDBAC40"
+			rewards: [
+				{
+					count: 5
+					id: "0591160E592BB0C0"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "3BEA8FE2BC8630A3"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "6D651892BA885163"
+					ignore_dimension: false
+					position: [I;
+						-851
+						13
+						903
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "1275AFB7D1F72524"
+					type: "custom"
+				}
+			]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:suspicious_carved_pumpkin"
+			}
+			id: "27B8634E83B2C632"
+			rewards: [
+				{
+					count: 5
+					id: "331614D850D739CD"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "04D024522BF7AB75"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "0EA6F32E9FFA9FED"
+					ignore_dimension: false
+					position: [I;
+						-729
+						79
+						138
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "6F081610E32E5435"
+					type: "custom"
+				}
+			]
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:silly_carved_pumpkin"
+			}
+			id: "673DEC117689417F"
+			rewards: [
+				{
+					count: 5
+					id: "539D695BE55BDB03"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "211A6C9114253CCC"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "51A63E07C4E32A30"
+					ignore_dimension: false
+					position: [I;
+						-129
+						91
+						-513
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "4E53B108CA832013"
+					type: "custom"
+				}
+			]
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:smiling_carved_pumpkin"
+			}
+			id: "3DA38B28CE0C0F69"
+			rewards: [
+				{
+					count: 5
+					id: "497C40E71CAE9EF3"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2DB18108A5A7A5CA"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "5E0350E5F5E0A288"
+					ignore_dimension: false
+					position: [I;
+						-183
+						112
+						272
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "521302E2B3CF8ECB"
+					type: "custom"
+				}
+			]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:creepy_carved_pumpkin"
+			}
+			id: "47CA003559C09A54"
+			rewards: [
+				{
+					count: 5
+					id: "474BB943EA34B14F"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "04FCFD5B7057AF4E"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "3AB0E3A102BB2363"
+					ignore_dimension: false
+					position: [I;
+						25
+						81
+						168
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "256FA219F28FD528"
+					type: "custom"
+				}
+			]
+			x: 5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:kitty_faced_carved_pumpkin"
+			}
+			id: "0C0630998A1E3CB7"
+			rewards: [
+				{
+					count: 5
+					id: "15391FAC5309BDB6"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "099B78252E6EFAAF"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "09F8BB70B4653710"
+					ignore_dimension: false
+					position: [I;
+						257
+						63
+						-678
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "70D1827511BE3556"
+					type: "custom"
+				}
+			]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:anguished_carved_pumpkin"
+			}
+			id: "0A8C70FB4247BE75"
+			rewards: [
+				{
+					count: 5
+					id: "0040DA4ECE344FAE"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "013500266EA48655"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "10678131148EA1E0"
+					ignore_dimension: false
+					position: [I;
+						-644
+						103
+						-606
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "71035A6C493C2892"
+					type: "custom"
+				}
+			]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:owo_carved_pumpkin"
+			}
+			id: "01999C09045A815A"
+			rewards: [
+				{
+					count: 5
+					id: "131DD7085A26E053"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1BE12408367EE807"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "418F0CAF5F85C854"
+					ignore_dimension: false
+					position: [I;
+						-212
+						91
+						-270
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "5C873F52C26A1CFA"
+					type: "custom"
+				}
+			]
+			x: 5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:tiny_smug_carved_pumpkin"
+			}
+			id: "3CBFEDD931BC600F"
+			rewards: [
+				{
+					count: 5
+					id: "740C1FFD23B8815F"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7E53FB80BDC42918"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "6C540DA602B9947C"
+					ignore_dimension: false
+					position: [I;
+						-676
+						70
+						301
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "29FBB82390CBD047"
+					type: "custom"
+				}
+			]
+			x: 5.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:bad_time_carved_pumpkin"
+			}
+			id: "571C3D1F8241FFF8"
+			rewards: [
+				{
+					count: 5
+					id: "6D60A0A2A238B10A"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "77E42136601960EF"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "3A22C55CD5A24A1C"
+					ignore_dimension: false
+					position: [I;
+						-270
+						78
+						896
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "745B55BD39046971"
+					type: "custom"
+				}
+			]
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:bad_time_carved_pumpkin"
+			}
+			id: "3FAEAEF5CFD67EF3"
+			rewards: [
+				{
+					count: 5
+					id: "0CDBABB68877A5E7"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "11615175D9DBA5D4"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "476BAF0264C2CD2E"
+					ignore_dimension: false
+					position: [I;
+						791
+						69
+						-358
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "2B722107E30D5F81"
+					type: "custom"
+				}
+			]
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:horrified_carved_pumpkin"
+			}
+			id: "59BE73D6DEDC4D15"
+			rewards: [
+				{
+					count: 5
+					id: "08FC44148875AF42"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "221A0FDDB4ABE183"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "0FC65E2368B7695C"
+					ignore_dimension: false
+					position: [I;
+						112
+						80
+						773
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "4EF05D8F03E767BA"
+					type: "custom"
+				}
+			]
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:slight_smile_carved_pumpkin"
+			}
+			id: "43E80B25FED93C2B"
+			rewards: [
+				{
+					count: 5
+					id: "43D5FBDF04047755"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "35B928B97EDB08E3"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "521DD2AB79388F29"
+					ignore_dimension: false
+					position: [I;
+						-294
+						108
+						-331
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "7FEE267A4AE3B4AB"
+					type: "custom"
+				}
+			]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:squished_cute_carved_pumpkin"
+			}
+			id: "7F93FEE4E5B063C3"
+			rewards: [
+				{
+					count: 5
+					id: "578B77F62DB0D715"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "78F25EFF58DFAE16"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "5291AEEDAA8D203F"
+					ignore_dimension: false
+					position: [I;
+						704
+						72
+						75
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "1EF5B5D12431E781"
+					type: "custom"
+				}
+			]
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:spooky_carved_pumpkin"
+			}
+			id: "7D42DE88A2878498"
+			rewards: [
+				{
+					count: 5
+					id: "7BE075852334F753"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1B2BBB969135D6C1"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "5BF789858089A192"
+					ignore_dimension: false
+					position: [I;
+						244
+						200
+						44
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "10C73DA3ED0F992A"
+					type: "custom"
+				}
+			]
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["319F4103569ABC0F"]
+			icon: {
+				id: "chipped:upside_down_carved_pumpkin"
+			}
+			id: "5C3D6A6DAC6F315C"
+			rewards: [
+				{
+					count: 5
+					id: "24E3CE164F395B8A"
+					item: {
+						count: 1
+						id: "ceconomy:platinum_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2D56D615AD1567C5"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Halloween Candy\"}"
+							"minecraft:lore": [
+								"{\"extra\":[{\"color\":\"aqua\",\"text\":\" Pumpkin King\"},{\"color\":\"dark_purple\",\"text\":\" for goodies.\"},{\"color\":\"dark_purple\",\"text\":\"\"}],\"italic\":false,\"text\":\"Can be traded to the\"}"
+								"{\"color\":\"dark_gray\",\"italic\":true,\"text\":\"Collected in Halloween Event 2023.\"}"
+							]
+						}
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "10041109FBCA857B"
+					ignore_dimension: false
+					position: [I;
+						682
+						70
+						-692
+					]
+					size: [I;
+						3
+						3
+						3
+					]
+					type: "location"
+				}
+				{
+					id: "315391E2E828C0B4"
+					type: "custom"
+				}
+			]
+			x: 7.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"59BE73D6DEDC4D15"
+				"5C3D6A6DAC6F315C"
+				"7F93FEE4E5B063C3"
+				"0A8C70FB4247BE75"
+				"47CA003559C09A54"
+				"3892D4C7BDDBAC40"
+				"3DA38B28CE0C0F69"
+				"01999C09045A815A"
+				"2B1C939C14447F55"
+				"06E6063AE7A88A27"
+				"67BE0641177A0CF1"
+				"3CBFEDD931BC600F"
+				"7D42DE88A2878498"
+				"27B8634E83B2C632"
+				"0C0630998A1E3CB7"
+				"29E030712CAB198D"
+				"0D0436BD577FE99E"
+				"673DEC117689417F"
+				"571C3D1F8241FFF8"
+				"3FAEAEF5CFD67EF3"
+				"43E80B25FED93C2B"
+			]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "63E4FF74F03D474B"
+			rewards: [{
+				command: "lp user @p permission set deluxetags.tag.pumpkinking"
+				icon: {
+					id: "minecraft:name_tag"
+				}
+				id: "3CA15F68B5D68394"
+				type: "command"
+			}]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5EFFC86A5C491105"
+					type: "checkmark"
+				}
+				{
+					id: "08E4C0630E9EADDA"
+					type: "custom"
+				}
+			]
+			x: 9.0d
+			y: 2.0d
+		}
+	]
+}

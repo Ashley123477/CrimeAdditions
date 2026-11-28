@@ -1,0 +1,23 @@
+{
+	id: "7CD399727D3CB00D"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ id: "2B18D6210C02231F", item: { count: 1, id: "minecraft:white_bed" } }
+		{ id: "57B6BF061D5598D0", item: { count: 1, id: "minecraft:orange_bed" } }
+		{ id: "6F6AAED15829B467", item: { count: 1, id: "minecraft:magenta_bed" } }
+		{ id: "7220464F8B09CC3C", item: { count: 1, id: "minecraft:light_blue_bed" } }
+		{ id: "7489F9924D90925B", item: { count: 1, id: "minecraft:yellow_bed" } }
+		{ id: "73A8FF8624A7AADC", item: { count: 1, id: "minecraft:lime_bed" } }
+		{ id: "7C820CD5293A0176", item: { count: 1, id: "minecraft:pink_bed" } }
+		{ id: "1F62FC93527A8012", item: { count: 1, id: "minecraft:gray_bed" } }
+		{ id: "4F724646F3FBAFF6", item: { count: 1, id: "minecraft:light_gray_bed" } }
+		{ id: "4BEE32470D372ED9", item: { count: 1, id: "minecraft:cyan_bed" } }
+		{ id: "3C50711590A0B0D5", item: { count: 1, id: "minecraft:purple_bed" } }
+		{ id: "60BD283B0A765B6A", item: { count: 1, id: "minecraft:blue_bed" } }
+		{ id: "2D64B0686DCAEEE0", item: { count: 1, id: "minecraft:brown_bed" } }
+		{ id: "365A576C6460E9B5", item: { count: 1, id: "minecraft:green_bed" } }
+		{ id: "6341AD3C29A25B6A", item: { count: 1, id: "minecraft:red_bed" } }
+		{ id: "52F68FD90BA97B0D", item: { count: 1, id: "minecraft:black_bed" } }
+	]
+}

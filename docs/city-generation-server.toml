@@ -1,0 +1,8 @@
+# Install only in the main city world's serverconfig BEFORE cleanup restart.
+[cityGeneration]
+enabled = true
+dimension = "minecraft:overworld"
+minX = -1024
+maxXExclusive = 1024
+minZ = -1024
+maxZExclusive = 1024

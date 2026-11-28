@@ -1,0 +1,115 @@
+Removed unavailable decorative icon: Removed/unavailable item car:license_plate
+Removed unavailable decorative icon: Removed/unavailable item car:license_plate
+Removed unavailable decorative icon: Removed/unavailable item car:license_plate
+Removed unavailable decorative icon: Removed/unavailable item car:license_plate
+Removed unavailable decorative icon: Removed/unavailable item car:license_plate
+Removed unavailable decorative icon: Removed/unavailable item car:license_plate
+Removed unavailable decorative icon: Removed/unavailable item car:license_plate
+Removed unavailable decorative icon: Removed/unavailable item car:license_plate
+Removed unavailable decorative icon: Removed/unavailable item car:license_plate
+Removed unavailable decorative icon: Removed/unavailable item simpleplanes:plane
+Removed unavailable decorative icon: Removed/unavailable item tconstruct:pickaxe
+Removed reward 4244212E23B82A0C: Removed/unavailable item tconstruct:encyclopedia
+Removed reward 4244212E23B82A0C: Removed/unavailable item tconstruct:materials_and_you
+Removed reward 4244212E23B82A0C: Removed/unavailable item tconstruct:puny_smelting
+Removed reward 4244212E23B82A0C: Removed/unavailable item tconstruct:mighty_smelting
+Removed reward 4244212E23B82A0C: Removed/unavailable item tconstruct:fantastic_foundry
+Removed reward 69C7DDD2036E043A: Command references removed item ashleyscrimeadditions:green_keycard
+Removed reward 7F3DE5DF739E45E2: Command references removed item ashleyscrimeadditions:prison_keycard
+Removed unavailable decorative icon: Removed/unavailable item tconstruct:travelers_boots
+Removed unavailable decorative icon: Removed/unavailable item buddycards:buddycard_pack_mystery
+Removed unavailable decorative icon: Removed/unavailable item buddycards:buddycard_pack_mystery
+Removed unavailable decorative icon: Empty replacement item tag: 
+Removed unavailable decorative icon: Removed/unavailable item car:white_suv_body
+Removed unavailable decorative icon: Removed/unavailable item car:white_suv_body
+Removed reward 5B144A2749130774: Removed/unavailable item ashleyscrimeadditions:green_keycard
+Removed unavailable decorative icon: Removed/unavailable item additionalguns:m4a1s
+Removed unavailable decorative icon: Removed/unavailable item dustrial_decor:rusty_sheet_metal_plating
+Removed obsolete OR-filter alternative: Removed/unavailable item car:spruce_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:jungle_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:crimson_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:oak_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:birch_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:acacia_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:dark_oak_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:warped_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:big_dark_oak_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:big_birch_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:big_acacia_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:big_oak_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:big_jungle_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:lime_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:magenta_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:orange_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:light_gray_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:green_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:cyan_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:white_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:yellow_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:black_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:blue_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:brown_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:light_blue_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:pink_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:gray_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:purple_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:red_suv_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:brown_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:green_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:light_blue_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:light_gray_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:black_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:purple_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:red_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:white_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:blue_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:lime_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:yellow_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:pink_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:orange_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:magenta_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:gray_sport_body
+Removed obsolete OR-filter alternative: Removed/unavailable item car:cyan_sport_body
+Removed unavailable decorative icon: Empty replacement item tag: 
+Removed unavailable decorative icon: Empty replacement item tag: 
+Removed unavailable decorative icon: Empty replacement item tag: 
+Removed unavailable decorative icon: Empty replacement item tag: 
+Removed unavailable decorative icon: Empty replacement item tag: 
+Removed unavailable decorative icon: Unsupported vanilla data after conversion: [Potion]
+Removed reward 7DDFA1DE4575D604: Removed/unavailable item pipez:filter_destination_tool
+Removed unavailable decorative icon: Empty replacement item tag: 
+Removed reward 55F066C7A800E2E5: Removed/unavailable item sophisticatedbackpacks:backpack
+Removed unavailable decorative icon: Removed/unavailable item tconstruct:pickaxe
+Removed unavailable decorative icon: Unsupported legacy data playingcards:card.UUID; install/register a compatible legacy trade adapter or use modern components
+Removed unavailable decorative icon: Removed/unavailable item additionalguns:m1911
+Removed unavailable decorative icon: Empty replacement item tag: 
+Removed unavailable decorative icon: Empty replacement item tag: 
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:unfired_clay_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:wooden_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:cobblestone_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:gold_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:flint_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:lapis_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:clay_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:copper_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:amethyst_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:diamond_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:emerald_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:obsidian_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:netherite_shears
+Removed obsolete OR-filter alternative: Removed/unavailable item bettershears3:star_shears
+Removed unavailable decorative icon: Removed/unavailable item buddycards:buddycard_pack_mystery
+Removed unavailable decorative icon: Empty replacement item tag: 
+Removed unavailable decorative icon: Empty replacement item tag: 
+Template mixer.nbt: create:basin -> create:basin
+Template mixer.nbt: create:mechanical_mixer -> create:mechanical_mixer
+Template mixer.nbt: removed empty item entry
+Template squeezer.nbt: minecraft:piston -> minecraft:piston
+Template squeezer.nbt: immersiveengineering:steel_scaffolding_standard -> immersiveengineering:steel_scaffolding_standard
+Template squeezer.nbt: immersiveengineering:light_engineering -> immersiveengineering:light_engineering
+Template squeezer.nbt: immersiveengineering:rs_engineering -> immersiveengineering:rs_engineering
+Template squeezer.nbt: immersiveengineering:steel_fence -> immersiveengineering:steel_fence
+Template squeezer.nbt: immersiveengineering:steel_fence -> immersiveengineering:steel_fence
+Template squeezer.nbt: immersiveengineering:steel_fence -> immersiveengineering:steel_fence
+Template squeezer.nbt: immersiveengineering:fluid_pipe -> immersiveengineering:fluid_pipe
+Template squeezer.nbt: immersiveengineering:wooden_barrel -> immersiveengineering:wooden_barrel

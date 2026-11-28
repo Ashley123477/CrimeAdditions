@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "crimeadditions:block/potato_block_top",
+    "bottom": "crimeadditions:block/potato_block_bottom",
+    "side": "crimeadditions:block/potato_block_side"
+  }
+}

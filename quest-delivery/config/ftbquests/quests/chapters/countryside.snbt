@@ -1,0 +1,1861 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "countryside"
+	group: "3548E6591A580400"
+	icon: {
+		id: "minecraft:fishing_rod"
+	}
+	id: "0D64015A6F873C41"
+	images: [ ]
+	order_index: 2
+	quest_links: [
+		{
+			id: "00B4AD93AEEE7908"
+			linked_quest: "4D03F1CEAA6DB6E1"
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			id: "1D2A09D5312BACF1"
+			linked_quest: "0811C75D08064A44"
+			size: 0.6d
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			id: "250E92FED9152297"
+			linked_quest: "5B00006897B8A4FB"
+			size: 0.6d
+			x: -9.0d
+			y: -0.5d
+		}
+		{
+			id: "2F89F3F91EA0C751"
+			linked_quest: "15230277D13063D4"
+			size: 0.6d
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			id: "14C6438E74523F8D"
+			linked_quest: "6BF5DCE02F72A10A"
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			id: "30CB8689D40C6405"
+			linked_quest: "48610B0A1DD591C7"
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			id: "1578ABD3644C22B1"
+			linked_quest: "6800C3681756EB48"
+			x: 2.5d
+			y: 8.5d
+		}
+		{
+			id: "7C4203C7740F067B"
+			linked_quest: "5B00006897B8A4FB"
+			size: 0.6d
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			id: "4A812160427C2067"
+			linked_quest: "6C20CF521B70A18D"
+			size: 0.6d
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			id: "5E8C4502579C8B0C"
+			linked_quest: "54DCA32702615524"
+			size: 0.6d
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			id: "359287EFF9694C3A"
+			linked_quest: "4390B3F8C1E122F2"
+			size: 0.6d
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			id: "54FABDE45B111D02"
+			linked_quest: "54DCA32702615527"
+			size: 0.6d
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			id: "58A4F2374DC40B74"
+			linked_quest: "54DCA32702615526"
+			size: 0.6d
+			x: 3.5d
+			y: 9.0d
+		}
+		{
+			id: "17770ACF977708E9"
+			linked_quest: "0CD90F6A655D15C3"
+			size: 0.6d
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			id: "7113061726FFD747"
+			linked_quest: "3BE246C1FCAADDB3"
+			size: 0.6d
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			id: "11BC7D43158C0674"
+			linked_quest: "33940EC04620447D"
+			size: 0.6d
+			x: 11.0d
+			y: 1.5d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "6F5BED5261E9B85E"
+			rewards: [{
+				id: "019C0D904FCCCF28"
+				item: {
+					count: 1
+					id: "ceconomy:cheap_money_bag"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:emerald"
+				}
+				id: "54A74FC132AFF123"
+				ignore_dimension: false
+				position: [I;
+					-450
+					0
+					-750
+				]
+				size: [I;
+					900
+					1000
+					450
+				]
+				type: "location"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B70E8A3818733D9"]
+			id: "011A418F31F20C77"
+			rewards: [
+				{
+					command: "lp user @p permission set banitem.bypass.organizedcrime.simpleplanes_plane.*"
+					id: "6A0ED9123E691911"
+					type: "command"
+				}
+				{
+					count: 5
+					id: "0F18A0528306F02A"
+					item: {
+						count: 1
+						id: "ceconomy:netherite_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "5F1613E823296284"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"5E0FE3C44807D99E"
+				"52DDF3C063AA9742"
+				"548A6CA8B56CEBE9"
+				"4CFF6BAC4B00362B"
+				"79E071BF474D29A6"
+			]
+			id: "18B27A67C410190B"
+			rewards: [
+				{
+					command: "lp user @p permission set banitem.bypass.organizedcrime.simpleplanes_large_plane.*"
+					id: "4A800D00E8A01F71"
+					type: "command"
+				}
+				{
+					count: 5
+					id: "733AFD56B99627E6"
+					item: {
+						count: 1
+						id: "ceconomy:netherite_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "50C39A33923180F0"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -15.0d
+		}
+		{
+			dependencies: [
+				"364F9E67EBBF2FD2"
+				"10A3B5DAF331B1AF"
+				"5940D76E32157526"
+				"7A476DDCCF11FA85"
+				"7DC383499C0BBADE"
+			]
+			id: "50CC7E21035DB99D"
+			rewards: [
+				{
+					command: "lp user @p permission set banitem.bypass.organizedcrime.simpleplanes_helicopter.*"
+					id: "2E4E3BAB94BFDB39"
+					type: "command"
+				}
+				{
+					count: 5
+					id: "1131DF13CD105341"
+					item: {
+						count: 1
+						id: "ceconomy:netherite_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "4EA077F0FCE58BE8"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6F5BED5261E9B85E"]
+			icon: {
+				id: "supplementaries:globe_sepia"
+			}
+			id: "68D55B1D0C4A0EC2"
+			size: 1.25d
+			tasks: [{
+				id: "6E11B44826B0755A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["68D55B1D0C4A0EC2"]
+			id: "747200EA9439F1AB"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "railways:track_dark_oak"
+				}
+				id: "797A103F961F62A3"
+				ignore_dimension: false
+				position: [I;
+					-25
+					86
+					-627
+				]
+				size: [I;
+					10
+					3
+					11
+				]
+				type: "location"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["68D55B1D0C4A0EC2"]
+			id: "791F573542B59786"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:oak_log"
+				}
+				id: "5A544159EAE1A36F"
+				ignore_dimension: false
+				position: [I;
+					-205
+					81
+					-202
+				]
+				size: [I;
+					50
+					3
+					25
+				]
+				type: "location"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["68D55B1D0C4A0EC2"]
+			id: "62CF02324F989363"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "27D358DB66EC6F3C"
+				ignore_dimension: false
+				position: [I;
+					-380
+					75
+					-877
+				]
+				size: [I;
+					27
+					10
+					35
+				]
+				type: "location"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["68D55B1D0C4A0EC2"]
+			id: "0500B8EA3F38C00C"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "alcocraftplus:sun_pale_ale"
+				}
+				id: "7B3334175BE74BA4"
+				ignore_dimension: false
+				position: [I;
+					393
+					76
+					-451
+				]
+				size: [I;
+					74
+					10
+					106
+				]
+				type: "location"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["68D55B1D0C4A0EC2"]
+			id: "47D7F12223A0649B"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:wheat"
+				}
+				id: "530127CFC2A252B5"
+				ignore_dimension: false
+				position: [I;
+					-335
+					93
+					-765
+				]
+				size: [I;
+					11
+					3
+					6
+				]
+				type: "location"
+			}]
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["68D55B1D0C4A0EC2"]
+			id: "477B23B30902F072"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "4D92AD97169CE021"
+				ignore_dimension: false
+				position: [I;
+					-299
+					80
+					-343
+				]
+				size: [I;
+					25
+					15
+					25
+				]
+				type: "location"
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"62CF02324F989363"
+				"477B23B30902F072"
+				"791F573542B59786"
+				"747200EA9439F1AB"
+				"0500B8EA3F38C00C"
+				"47D7F12223A0649B"
+			]
+			icon: {
+				id: "supplementaries:globe"
+			}
+			id: "7480CCF99E4FA9D6"
+			rewards: [{
+				id: "7A04216ECFFD1548"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Pool: "cosmetic"
+						}
+					}
+					count: 1
+					id: "calemicrime:loot_box"
+				}
+				type: "item"
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "3BAA7AC347777F3B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6F5BED5261E9B85E"]
+			icon: {
+				id: "calemicrime:psilocybin_mushroom"
+			}
+			id: "027ED8DA0785781D"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "7C141CFDD475B49D"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["027ED8DA0785781D"]
+			id: "31A68AAF8083EF56"
+			tasks: [{
+				icon: {
+					id: "calemicrime:psilocybin_mushroom"
+				}
+				id: "251CDAE14166E656"
+				item: { count: 1, id: "calemicrime:psilocybin_mushroom" }
+				type: "calemicrime:buy"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["31A68AAF8083EF56"]
+			id: "1001EF2F337802E2"
+			rewards: [{
+				id: "23D72AB6AD14779E"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Pool: "cosmetic"
+						}
+					}
+					count: 1
+					id: "calemicrime:loot_box"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 3L
+				id: "175C44C5C35C628F"
+				item: { count: 1, id: "calemicrime:psilocybin_mushroom" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"6F5BED5261E9B85E"
+				"4D03F1CEAA6DB6E1"
+				"6BF5DCE02F72A10A"
+			]
+			icon: {
+				id: "calemicrime:ketamine"
+			}
+			id: "64860ACD2D19B9D6"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "19FE017830605375"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0D65BFD5DA23365B"]
+			disable_toast: true
+			icon: {
+				id: "supplementaries:checker_block"
+			}
+			id: "349DD094FC23E2C1"
+			optional: true
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @p {\"text\":\"Timer has started, RUN!!!\",\"bold\":true,\"color\":\"green\"}"
+				id: "4059092EDCC904D0"
+				type: "command"
+			}]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "supplementaries:checker_block"
+				}
+				id: "3E4C61D2A811BB6B"
+				ignore_dimension: false
+				position: [I;
+					-337
+					75
+					-878
+				]
+				size: [I;
+					3
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["349DD094FC23E2C1"]
+			disable_toast: true
+			id: "784C7FE9EFE8EAB3"
+			invisible: true
+			optional: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/ftbquests change_progress @p reset 349DD094FC23E2C1"
+					id: "5121B93E1EC1F8FF"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/minecraft:tp @p -335.0 76 -870.0"
+					id: "54ECC84DB5ACD923"
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/tellraw @p {\"text\":\"You ran out of time!\",\"bold\":true,\"color\":\"red\"}"
+					id: "535586069A4AC9D6"
+					type: "command"
+				}
+			]
+			tasks: [{
+				elapsedTime: 165L
+				gameTime: "auto"
+				id: "33E0FF759031B534"
+				type: "questsadditions:time"
+			}]
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6F5BED5261E9B85E"]
+			id: "66CBE07BD3486D70"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "0A6C0425CF499623"
+					type: "checkmark"
+				}
+				{
+					count: 20L
+					id: "4A95A6EBEA51F017"
+					item: { count: 1, id: "ceconomy:netherite_coin" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["349DD094FC23E2C1"]
+			id: "60BC46FE052948F8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 784C7FE9EFE8EAB3"
+					id: "27B12A31112DFE6A"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:tp @p -335.0 76 -870.0"
+					id: "491F8ED9B4173E7B"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 349DD094FC23E2C1"
+					id: "3E6B9B7235F0D159"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "alcocraftplus:sun_pale_ale"
+				}
+				id: "6B07041AD46A323F"
+				ignore_dimension: false
+				position: [I;
+					400
+					76
+					-394
+				]
+				size: [I;
+					3
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: -2.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["66CBE07BD3486D70"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "0D65BFD5DA23365B"
+			shape: "hexagon"
+			tasks: [{
+				id: "5D6F61D0B6BFB4B7"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["60BC46FE052948F8"]
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "4D3790E4B0EB5214"
+			shape: "hexagon"
+			tasks: [{
+				id: "0576057AD95C4702"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4D3790E4B0EB5214"]
+			disable_toast: true
+			id: "3809EEBAA8B1435E"
+			optional: true
+			rewards: [{
+				auto: "invisible"
+				command: "/minecraft:tp @p -406 300 -856 0 90"
+				id: "3C27CA0CEF4DE74B"
+				type: "command"
+			}]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "supplementaries:checker_block"
+				}
+				id: "64FB2FB38B9759F3"
+				ignore_dimension: false
+				position: [I;
+					-337
+					75
+					-865
+				]
+				size: [I;
+					3
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3809EEBAA8B1435E"]
+			disable_toast: true
+			id: "26A76B9252CCD7DD"
+			invisible: true
+			optional: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/ftbquests change_progress @p reset 3809EEBAA8B1435E"
+					id: "0273D1DDCEDA6260"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/minecraft:tp @p -335.0 76 -870.0"
+					id: "1676EFF77F58679D"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/tellraw @p {\"text\":\"You failed! Try again.\",\"bold\":true,\"color\":\"red\"}"
+					id: "340FBA43EB8C769F"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/ftbquests change_progress @p reset 511AE1825C88C5A8"
+					id: "62A8A3A8C20B85EA"
+					type: "command"
+				}
+			]
+			tasks: [{
+				elapsedTime: 6L
+				gameTime: "auto"
+				id: "578CEE7E69B1E575"
+				type: "questsadditions:time"
+			}]
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3809EEBAA8B1435E"]
+			id: "511AE1825C88C5A8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 26A76B9252CCD7DD"
+					id: "761F38B91F054283"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 3809EEBAA8B1435E"
+					id: "37DAEAA8244CE92F"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/minecraft:tp @p -335.0 76 -870.0"
+					id: "18807074428279E7"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					icon: {
+						id: "ftbquests:barrier"
+					}
+					id: "2E581934C08D040D"
+					ignore_dimension: false
+					position: [I;
+						-407
+						280
+						-855
+					]
+					size: [I;
+						3
+						5
+						3
+					]
+					type: "location"
+				}
+				{
+					dimension: "minecraft:overworld"
+					icon: {
+						id: "ftbquests:barrier"
+					}
+					id: "04C54D4E50EEA058"
+					ignore_dimension: false
+					position: [I;
+						-409
+						215
+						-860
+					]
+					size: [I;
+						3
+						10
+						3
+					]
+					type: "location"
+				}
+				{
+					dimension: "minecraft:overworld"
+					icon: {
+						id: "ftbquests:barrier"
+					}
+					id: "40E153196D056FBD"
+					ignore_dimension: false
+					position: [I;
+						-405
+						140
+						-855
+					]
+					size: [I;
+						2
+						10
+						2
+					]
+					type: "location"
+				}
+			]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["511AE1825C88C5A8"]
+			icon: {
+				id: "minecraft:rabbit_foot"
+			}
+			id: "5397817C60587C61"
+			shape: "hexagon"
+			tasks: [{
+				id: "6ABB32BB2A94B556"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5397817C60587C61"]
+			disable_toast: true
+			id: "4099EA917994E877"
+			optional: true
+			rewards: [{
+				auto: "invisible"
+				command: "/minecraft:tp @p -323.50 82.50 -850.50 180 0"
+				id: "4A50211C49B3347A"
+				type: "command"
+			}]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "supplementaries:checker_block"
+				}
+				id: "1C4C25D4E4984C21"
+				ignore_dimension: false
+				position: [I;
+					-337
+					75
+					-852
+				]
+				size: [I;
+					3
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["4099EA917994E877"]
+			disable_toast: true
+			id: "3AD94B0A9469A6D6"
+			invisible: true
+			optional: true
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @p reset 4099EA917994E877"
+				id: "22F6625E3934E80C"
+				type: "command"
+			}]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "2FF7C3EF61921E94"
+				ignore_dimension: false
+				position: [I;
+					-332
+					75
+					-860
+				]
+				size: [I;
+					20
+					2
+					20
+				]
+				type: "location"
+			}]
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4099EA917994E877"]
+			id: "5B70E8A3818733D9"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @p reset 4099EA917994E877"
+				id: "3301DCF70F9CC3C7"
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "create:linear_chassis"
+				}
+				id: "70172BAB3355E1E9"
+				ignore_dimension: false
+				position: [I;
+					-315
+					82
+					-852
+				]
+				size: [I;
+					3
+					1
+					3
+				]
+				type: "location"
+			}]
+			x: 2.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["011A418F31F20C77"]
+			id: "3A3DABF6173DD2AC"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "5B707620CDFF5F5E"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3A3DABF6173DD2AC"]
+			icon: {
+				id: "minecraft:end_crystal"
+			}
+			id: "548A6CA8B56CEBE9"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:end_crystal"
+				}
+				id: "79D641A64356ACB3"
+				ignore_dimension: false
+				position: [I;
+					351
+					97
+					-832
+				]
+				size: [I;
+					4
+					5
+					5
+				]
+				type: "location"
+			}]
+			x: -5.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["3A3DABF6173DD2AC"]
+			id: "52DDF3C063AA9742"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:end_crystal"
+				}
+				id: "1960DD64A05BE8E9"
+				ignore_dimension: false
+				position: [I;
+					-498
+					107
+					340
+				]
+				size: [I;
+					4
+					5
+					5
+				]
+				type: "location"
+			}]
+			x: -3.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["3A3DABF6173DD2AC"]
+			id: "4CFF6BAC4B00362B"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:end_crystal"
+				}
+				id: "358BF318A14DDCF5"
+				ignore_dimension: false
+				position: [I;
+					-189
+					73
+					216
+				]
+				size: [I;
+					4
+					5
+					5
+				]
+				type: "location"
+			}]
+			x: -2.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["3A3DABF6173DD2AC"]
+			id: "5E0FE3C44807D99E"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:end_crystal"
+				}
+				id: "2723D818268D711E"
+				ignore_dimension: false
+				position: [I;
+					503
+					72
+					-477
+				]
+				size: [I;
+					4
+					5
+					5
+				]
+				type: "location"
+			}]
+			x: -1.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["3DAC3FC5F87FEA9A"]
+			id: "364F9E67EBBF2FD2"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:end_crystal"
+				}
+				id: "12180376A7245A5A"
+				ignore_dimension: false
+				position: [I;
+					678
+					208
+					286
+				]
+				size: [I;
+					4
+					5
+					5
+				]
+				type: "location"
+			}]
+			x: 1.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["3DAC3FC5F87FEA9A"]
+			id: "10A3B5DAF331B1AF"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:end_crystal"
+				}
+				id: "08BFCCAC6B1282D5"
+				ignore_dimension: false
+				position: [I;
+					-745
+					115
+					-577
+				]
+				size: [I;
+					5
+					5
+					4
+				]
+				type: "location"
+			}]
+			x: 2.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["3DAC3FC5F87FEA9A"]
+			id: "5940D76E32157526"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:end_crystal"
+				}
+				id: "497E67C085ACED7E"
+				ignore_dimension: false
+				position: [I;
+					737
+					181
+					-75
+				]
+				size: [I;
+					5
+					5
+					4
+				]
+				type: "location"
+			}]
+			x: 3.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["3DAC3FC5F87FEA9A"]
+			id: "7DC383499C0BBADE"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:end_crystal"
+				}
+				id: "131B85D63225F21A"
+				ignore_dimension: false
+				position: [I;
+					91
+					179
+					230
+				]
+				size: [I;
+					5
+					5
+					4
+				]
+				type: "location"
+			}]
+			x: 4.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["3DAC3FC5F87FEA9A"]
+			id: "7A476DDCCF11FA85"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:end_crystal"
+				}
+				id: "09F4702C976F716B"
+				ignore_dimension: false
+				position: [I;
+					-309
+					94
+					907
+				]
+				size: [I;
+					4
+					5
+					5
+				]
+				type: "location"
+			}]
+			x: 5.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["011A418F31F20C77"]
+			id: "3DAC3FC5F87FEA9A"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "75F527FEE6E61288"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["6F5BED5261E9B85E"]
+			icon: {
+				id: "alcocraftplus:keg"
+			}
+			id: "23DEA35EDE2FA46E"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "7C6A3DBDC220C6B5"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["23DEA35EDE2FA46E"]
+			id: "25023D23FFB60320"
+			tasks: [{
+				id: "414F0935261B4063"
+				item: { count: 1, id: "alcocraftplus:hop_seeds" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["25023D23FFB60320"]
+			id: "4ECA5F425C136778"
+			tasks: [{
+				id: "70F590ABD5D00AE7"
+				item: { count: 1, id: "alcocraftplus:hop" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4ECA5F425C136778"]
+			id: "08B634454ED85E5C"
+			tasks: [{
+				id: "2B61B5B682FA98C4"
+				item: { count: 1, id: "alcocraftplus:keg" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["23DEA35EDE2FA46E"]
+			id: "4DA6B39814E405F1"
+			tasks: [{
+				id: "326E58985033A02A"
+				item: { count: 1, id: "minecraft:water_bucket" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"08B634454ED85E5C"
+				"4DA6B39814E405F1"
+			]
+			icon: {
+				id: "alcocraftplus:keg"
+			}
+			id: "0921F667904C6191"
+			rewards: [{
+				id: "424F6987E0C26FE0"
+				item: {
+					count: 1
+					id: "ceconomy:platinum_coin"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "4A90B2B12EBCE82E"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0921F667904C6191"]
+			icon: {
+				id: "alcocraftplus:sun_pale_ale"
+			}
+			id: "6E7287D690F61DDE"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "1C6AB993BDD90E1D"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2DA430A19117A1FD"]
+			id: "4834117F5C27C365"
+			tasks: [{
+				count: 8L
+				id: "344FD406F92FE747"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(alcocraftplus:beer_mugs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4834117F5C27C365"]
+			icon: {
+				id: "alcocraftplus:keg"
+			}
+			id: "453EE61222F34EE2"
+			tasks: [{
+				id: "4FA2E9E912DC772F"
+				item: { components: { "minecraft:custom_data": { any: [ { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Sun Pale Ale Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Digger Bitter Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Nether Star Lager Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Chorus Ale Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Leprechaun Cider Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Kvass Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Ice Beer Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Night Rauch Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Drowned Ale Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Magnet Pilsner Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Wither Stout Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Nether Porter Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" } ] } }, count: 1, id: "crimequestaddons:legacy_filter" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["453EE61222F34EE2"]
+			id: "5A5B5616B900987F"
+			rewards: [{
+				id: "1536A54366948345"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Pool: "cosmetic"
+						}
+					}
+					count: 1
+					id: "calemicrime:loot_box"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				icon: {
+					id: "alcocraftplus:keg"
+				}
+				id: "0EAB834410783A8D"
+				item: { components: { "minecraft:custom_data": { any: [ { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Sun Pale Ale Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Digger Bitter Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Nether Star Lager Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Chorus Ale Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Leprechaun Cider Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Kvass Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Ice Beer Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Night Rauch Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Drowned Ale Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Magnet Pilsner Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Wither Stout Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }, { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Nether Porter Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" } ] } }, count: 1, id: "crimequestaddons:legacy_filter" }
+				type: "calemicrime:sell"
+			}]
+			x: -8.375d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6E7287D690F61DDE"]
+			icon: {
+				id: "alcocraftplus:mug"
+			}
+			id: "2DA430A19117A1FD"
+			tasks: [{
+				count: 8L
+				id: "410118A82C62E059"
+				item: { count: 1, id: "alcocraftplus:mug" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5A5B5616B900987F"]
+			icon: {
+				id: "alcocraftplus:drowned_ale"
+			}
+			id: "2CCE71DB06199D5C"
+			optional: true
+			rewards: [{
+				count: 10
+				id: "6B6BA0BD58B37F09"
+				item: {
+					count: 1
+					id: "ceconomy:netherite_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5322B8941E680136"
+					item: { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Sun Pale Ale Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }
+					type: "item"
+				}
+				{
+					id: "7737113CF64D0453"
+					item: { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Digger Bitter Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }
+					type: "item"
+				}
+				{
+					id: "03B863904F79FA68"
+					item: { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Nether Porter Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }
+					type: "item"
+				}
+				{
+					id: "16A7F8AD433138BE"
+					item: { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Wither Stout Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }
+					type: "item"
+				}
+				{
+					id: "25E0F9339D1290F0"
+					item: { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Magnet Pilsner Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }
+					type: "item"
+				}
+				{
+					id: "022F4A8C91BEE49F"
+					item: { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Drowned Ale Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }
+					type: "item"
+				}
+				{
+					id: "724CF9B1D776B98A"
+					item: { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Night Rauch Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }
+					type: "item"
+				}
+				{
+					id: "1FBD2E7B220A7043"
+					item: { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Ice Beer Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }
+					type: "item"
+				}
+				{
+					id: "0CF34781C7539E14"
+					item: { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Kvass Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }
+					type: "item"
+				}
+				{
+					id: "6E8A09A9C6186D83"
+					item: { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Leprechaun Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }
+					type: "item"
+				}
+				{
+					id: "281209341B1941E1"
+					item: { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Chorus Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }
+					type: "item"
+				}
+				{
+					id: "003F91CA1FEAD60A"
+					item: { components: { "minecraft:custom_name": "{\"italic\":false,\"text\":\"Nether Star Lager Keg\"}", "minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"Sell at Bennet Brewery in Emerald Acres.\"}"] }, count: 1, id: "alcocraftplus:keg" }
+					type: "item"
+				}
+			]
+			x: -10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["64860ACD2D19B9D6"]
+			id: "7A6E9CA806065CED"
+			tasks: [{
+				count: 5L
+				id: "0360DFCFE51CA83E"
+				item: { count: 1, id: "minecraft:acacia_log" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"2AA20F11A4880C79"
+				"4E55223FF15B45A7"
+			]
+			id: "40C321298FAE5963"
+			tasks: [{
+				id: "227EDDFB0F288C23"
+				item: { count: 1, id: "calemicrime:ketamine" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7A6E9CA806065CED"]
+			icon: {
+				id: "calemicrime:acacia_extract_bucket"
+			}
+			id: "6D4296C5971DECFB"
+			tasks: [{
+				id: "32595652E6E8D8A4"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["64860ACD2D19B9D6"]
+			id: "6E84E229C154A669"
+			tasks: [{
+				count: 6L
+				id: "73BC1F11EF332056"
+				item: { count: 1, id: "minecraft:sugar_cane" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6E84E229C154A669"]
+			id: "504D38A20C80837C"
+			tasks: [{
+				count: 6L
+				id: "21E4FEE20530C37B"
+				item: { count: 1, id: "minecraft:sugar" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["64860ACD2D19B9D6"]
+			id: "1FD49687A72C9175"
+			tasks: [{
+				id: "5599414BAA3CFD16"
+				item: { count: 1, id: "minecraft:water_bucket" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"6D4296C5971DECFB"
+				"504D38A20C80837C"
+			]
+			icon: {
+				id: "calemicrime:sweetened_acacia_extract_bucket"
+			}
+			id: "695338237D5CA08A"
+			tasks: [{
+				id: "2A6D6F58A3F571F7"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"64860ACD2D19B9D6"
+				"6800C3681756EB48"
+				"48610B0A1DD591C7"
+			]
+			id: "24E71901A9E9492A"
+			tasks: [{
+				id: "0FB3A21AB4632FDA"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["64860ACD2D19B9D6"]
+			id: "44E77057FC391F11"
+			tasks: [{
+				count: 8L
+				id: "1C38D52C349DB4F1"
+				item: { count: 1, id: "minecraft:coal" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["44E77057FC391F11"]
+			id: "29072A1AE658CA65"
+			tasks: [{
+				count: 8L
+				id: "2FAA9123199707DB"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:coal_coke)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["29072A1AE658CA65"]
+			id: "070A53DACC69C173"
+			tasks: [{
+				count: 8L
+				id: "3F93D0AA75095E0E"
+				item: { count: 1, id: "immersiveengineering:dust_coke" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["64860ACD2D19B9D6"]
+			id: "23C08DE604F9F812"
+			tasks: [{
+				id: "199FE0057DC57E32"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(create:sandpaper)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["657DE2BB6DB47335"]
+			id: "606F2655A76AB2B8"
+			tasks: [{
+				count: 8L
+				id: "50589224D4F9CB4D"
+				item: { count: 1, id: "minecraft:quartz" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["64860ACD2D19B9D6"]
+			id: "657DE2BB6DB47335"
+			tasks: [{
+				id: "7033E709C3FA9EF0"
+				item: { count: 1, id: "minecraft:diorite" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"606F2655A76AB2B8"
+				"23C08DE604F9F812"
+			]
+			id: "1F10FEF46AB8238F"
+			tasks: [{
+				id: "3D60CF3A8FBA208E"
+				item: { count: 1, id: "calemicrime:silica_dust" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"1F10FEF46AB8238F"
+				"070A53DACC69C173"
+				"1FD49687A72C9175"
+			]
+			id: "2AA20F11A4880C79"
+			tasks: [{
+				id: "60A3F0C0FE96EC5D"
+				item: { count: 1, id: "calemicrime:silica_gel" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["40C321298FAE5963"]
+			icon: {
+				id: "ceconomy:trading_post"
+			}
+			id: "351CF4F5EB083BB7"
+			rewards: [{
+				id: "37E0D050B4083EAB"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Pool: "cosmetic"
+						}
+					}
+					count: 1
+					id: "calemicrime:loot_box"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				icon: {
+					id: "calemicrime:ketamine"
+				}
+				id: "1E010F19731A91B8"
+				item: { count: 1, id: "calemicrime:ketamine" }
+				type: "calemicrime:sell"
+			}]
+			x: 11.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3A3DABF6173DD2AC"]
+			icon: {
+				id: "minecraft:end_crystal"
+			}
+			id: "79E071BF474D29A6"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:end_crystal"
+				}
+				id: "09C55F0B2C0D952C"
+				ignore_dimension: false
+				position: [I;
+					277
+					243
+					658
+				]
+				size: [I;
+					4
+					5
+					5
+				]
+				type: "location"
+			}]
+			x: -4.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["1001EF2F337802E2"]
+			icon: {
+				id: "createdeco:orange_placard"
+			}
+			id: "6BC4B81C8905C67E"
+			rewards: [{
+				id: "4B1247B48B10DCA7"
+				item: {
+					count: 1
+					id: "ceconomy:platinum_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6588AB62673B7CF8"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"695338237D5CA08A"
+				"0515A9263CFA3120"
+			]
+			id: "4E55223FF15B45A7"
+			tasks: [{
+				id: "3469B7BA4F0A9DDD"
+				item: { count: 1, id: "crimeadditions:ketamine_hydrochloride" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2F67B8E4E1C4EC04"]
+			icon: {
+				id: "mekanism:hydrogen_chloride_bucket"
+			}
+			id: "0515A9263CFA3120"
+			tasks: [{
+				id: "7E03B0A6ACD609FD"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"78092C7B18AEC851"
+				"01BB761C8FD5CB72"
+			]
+			icon: {
+				id: "mekanism:hydrogen_chloride_bucket"
+			}
+			id: "2F67B8E4E1C4EC04"
+			tasks: [{
+				id: "3D61C982FD2DC78A"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["775A25805A9C55FB"]
+			icon: {
+				id: "mekanism:chlorine_bucket"
+			}
+			id: "01BB761C8FD5CB72"
+			tasks: [{
+				id: "1AB85378EBB2A154"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A1EF492EAE188D0"]
+			icon: {
+				id: "mekanism:brine_bucket"
+			}
+			id: "775A25805A9C55FB"
+			tasks: [{
+				id: "3AC3BBEEA29CDF17"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["775A25805A9C55FB"]
+			icon: {
+				id: "mekanism:hydrogen_bucket"
+			}
+			id: "78092C7B18AEC851"
+			tasks: [{
+				id: "51D13DB6BF6A518B"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["64860ACD2D19B9D6"]
+			icon: {
+				id: "mekanism:thermal_evaporation_controller"
+			}
+			id: "3A1EF492EAE188D0"
+			tasks: [
+				{
+					id: "730CB78D650ABBBE"
+					type: "checkmark"
+				}
+				{
+					count: 25L
+					id: "43B55F8F38984396"
+					item: { count: 1, id: "mekanism:thermal_evaporation_block" }
+					type: "item"
+				}
+				{
+					id: "4ACC2238A0DB7E51"
+					item: { count: 1, id: "mekanism:thermal_evaporation_controller" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "608296C3C0F372E2"
+					item: { count: 1, id: "mekanism:thermal_evaporation_valve" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

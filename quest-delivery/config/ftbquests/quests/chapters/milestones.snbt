@@ -1,0 +1,997 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "milestones"
+	group: "6F02B58EB020DF41"
+	icon: {
+		id: "moa_art:premio_oscar"
+	}
+	id: "05FBD1C150A2E108"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "createdeco:netherite_coin"
+			}
+			id: "487EA042458529A0"
+			rewards: [{
+				id: "2A511242C84399E1"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "7EAB50F402D4A3C8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["487EA042458529A0"]
+			icon: {
+				components: {
+					"minecraft:enchantments": {
+						levels: {
+							"minecraft:efficiency": 5
+						}
+					}
+				}
+				id: "minecraft:netherite_pickaxe"
+			}
+			id: "2D19880E67E877A2"
+			size: 1.5d
+			tasks: [{
+				id: "04942D93BBDCDF14"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["487EA042458529A0"]
+			icon: {
+				components: {
+					"minecraft:enchantments": {
+						levels: {
+							"minecraft:efficiency": 5
+						}
+					}
+				}
+				id: "ceconomy:trading_post"
+			}
+			id: "1AFE40FA55A4ED1E"
+			size: 1.5d
+			tasks: [{
+				id: "022D48CCC84BD6B2"
+				type: "checkmark"
+			}]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["487EA042458529A0"]
+			id: "15C422FA5B9B2E81"
+			size: 1.5d
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["487EA042458529A0"]
+			id: "3043EA59A601CDF3"
+			rewards: [{
+				auto: "enabled"
+				command: "lp user @p permission set deluxetags.tag.elonmusk"
+				id: "4ED9DB490E7FB946"
+				type: "command"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "3431997E507423EF"
+				item: { components: { "ceconomy:wallet_currency": 50000000L }, count: 1, id: "ceconomy:wallet" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "4BE269983AFBBAEC"
+			tasks: [{
+				block: "minecraft:iron_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "72F44F8C6FFC380D"
+				type: "questsadditions:break"
+				value: 5000L
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "74C4D4D17B3BDC34"
+			tasks: [{
+				block: "minecraft:coal_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "5B9C616289A8242D"
+				type: "questsadditions:break"
+				value: 5000L
+			}]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "620E1639FC470DA4"
+			tasks: [{
+				block: "minecraft:gold_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "7FFC70023C69ECCD"
+				type: "questsadditions:break"
+				value: 2500L
+			}]
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "47DD78513A279BBB"
+			tasks: [{
+				block: "minecraft:redstone_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "1D5A99ECD36B5802"
+				type: "questsadditions:break"
+				value: 4000L
+			}]
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "2BB598390C516A65"
+			tasks: [{
+				block: "ceconomy:raritanium_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "30586D054F627D3C"
+				type: "questsadditions:break"
+				value: 100L
+			}]
+			x: 1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "0A1CC4CB35C27804"
+			tasks: [{
+				block: "minecraft:diamond_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "65CE0E3DD50ABE7B"
+				type: "questsadditions:break"
+				value: 1000L
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "0F0093B3782240CB"
+			tasks: [{
+				block: "immersiveengineering:ore_silver"
+				block_type: 0
+				checkItem: 0b
+				id: "658C6EC07C906307"
+				type: "questsadditions:break"
+				value: 100L
+			}]
+			x: -1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "59273270D4523843"
+			tasks: [{
+				block: "mekanism:tin_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "2D234870AE3BB857"
+				type: "questsadditions:break"
+				value: 100L
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "52F01EC7CFA7DA31"
+			tasks: [{
+				block: "crimeadditions:certus_quartz_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "77D3AA7C73A79608"
+				type: "questsadditions:break"
+				value: 100L
+			}]
+			x: 1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "4CA3C62EF75F4269"
+			tasks: [{
+				block: "immersiveengineering:ore_nickel"
+				block_type: 0
+				checkItem: 0b
+				id: "1517D11F30C09755"
+				type: "questsadditions:break"
+				value: 100L
+			}]
+			x: -1.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "083A005A6AA2CCA2"
+			tasks: [{
+				block: "minecraft:lapis_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "01360362B5BD7C7C"
+				type: "questsadditions:break"
+				value: 100L
+			}]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "65B7EFA9808A968A"
+			tasks: [{
+				block: "minecraft:stone"
+				block_type: 0
+				checkItem: 0b
+				id: "56476B547AF5B889"
+				type: "questsadditions:break"
+				value: 10000L
+			}]
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "0536D58A28F5A47C"
+			tasks: [{
+				block: "minecraft:andesite"
+				block_type: 0
+				checkItem: 0b
+				id: "305C77A8EE73DF90"
+				type: "questsadditions:break"
+				value: 2500L
+			}]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "67829CB3CCA9A642"
+			tasks: [{
+				block: "crimeadditions:apatite_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "7437F901BCC50540"
+				type: "questsadditions:break"
+				value: 100L
+			}]
+			x: 1.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "6B6809C012BA2A21"
+			tasks: [{
+				block: "crimeadditions:niter_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "3D7FBA5EF285783C"
+				type: "questsadditions:break"
+				value: 100L
+			}]
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "5CB49C8B57B8B2F7"
+			tasks: [{
+				block: "minecraft:emerald_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "2F3C2BA2A837C0EF"
+				type: "questsadditions:break"
+				value: 1000L
+			}]
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "08D522C369AAAB68"
+			tasks: [{
+				block: "crimeadditions:sulfur_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "1DE6B7CAD3294112"
+				type: "questsadditions:break"
+				value: 100L
+			}]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "2157A9CFAA62CB88"
+			tasks: [{
+				block: "mekanism:lead_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "62ADC2EB7BE5BFFE"
+				type: "questsadditions:break"
+				value: 100L
+			}]
+			x: -1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "4ED0279F7DBA5D9E"
+			tasks: [{
+				block: "minecraft:copper_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "69890BEBAE03EFB2"
+				type: "questsadditions:break"
+				value: 2000L
+			}]
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2D19880E67E877A2"]
+			id: "311D3B78FC938D59"
+			tasks: [{
+				block: "create:zinc_ore"
+				block_type: 0
+				checkItem: 0b
+				id: "1ED711F943D6495C"
+				type: "questsadditions:break"
+				value: 100L
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["487EA042458529A0"]
+			icon: {
+				id: "moa_science:microscopio"
+			}
+			id: "417CFBA06CC90F69"
+			size: 1.5d
+			tasks: [{
+				id: "61140534C7E4D17D"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["487EA042458529A0"]
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:iron_golem"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "38F0EC29B90A06AD"
+			size: 1.5d
+			tasks: [{
+				id: "614F5F97E99688A9"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["487EA042458529A0"]
+			icon: {
+				components: {
+					"minecraft:enchantments": {
+						levels: {
+							"minecraft:efficiency": 5
+						}
+					}
+				}
+				id: "ceconomy:trading_post"
+			}
+			id: "0BA199E1601EC044"
+			size: 1.5d
+			tasks: [{
+				id: "3AA24A87D4332641"
+				type: "checkmark"
+			}]
+			x: -3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["487EA042458529A0"]
+			icon: {
+				components: {
+					"minecraft:enchantments": {
+						levels: {
+							"minecraft:sharpness": 5
+						}
+					}
+				}
+				id: "minecraft:netherite_sword"
+			}
+			id: "4333CFF140801AA3"
+			size: 1.5d
+			tasks: [{
+				id: "48ABD003F49A8130"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["4333CFF140801AA3"]
+			icon: {
+				id: "minecraft:diamond_boots"
+			}
+			id: "1D6CC5B05ED5A4D2"
+			tasks: [{
+				icon: {
+					id: "minecraft:diamond_boots"
+				}
+				id: "5E3A7ACE210CC683"
+				stat: "minecraft:walk_one_cm"
+				type: "stat"
+				value: 10000000
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4333CFF140801AA3"]
+			icon: {
+				id: "minecraft:slime_block"
+			}
+			id: "7B8A2FBF9BFD9EBA"
+			tasks: [{
+				icon: {
+					id: "minecraft:slime_block"
+				}
+				id: "4BC208A40A99FC40"
+				stat: "minecraft:jump"
+				type: "stat"
+				value: 1000000
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4333CFF140801AA3"]
+			id: "1A28173CD47DEB29"
+			tasks: [{
+				id: "6E1CDA607BDA5615"
+				stat: "minecraft:sprint_one_cm"
+				type: "stat"
+				value: 5000000
+			}]
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4333CFF140801AA3"]
+			icon: {
+				id: "simplehats:clockface"
+			}
+			id: "3C71AE38B09ACD4D"
+			tasks: [{
+				icon: {
+					id: "simplehats:clockface"
+				}
+				id: "2DB4C72C3448FD72"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 48384000
+			}]
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4333CFF140801AA3"]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "155FC185AC84A6C7"
+			tasks: [{
+				icon: {
+					id: "minecraft:enchanting_table"
+				}
+				id: "330080D678CEC2A6"
+				stat: "minecraft:enchant_item"
+				type: "stat"
+				value: 1000
+			}]
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["417CFBA06CC90F69"]
+			dependency_requirement: "one_started"
+			id: "510D564165A5CB10"
+			tasks: [{
+				count: 1000L
+				id: "77848651B330F269"
+				item: { count: 1, id: "calemicrime:teenth_of_taniun" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["510D564165A5CB10"]
+			dependency_requirement: "one_started"
+			id: "31E761D742AC9B1E"
+			tasks: [{
+				count: 1000L
+				id: "4877BB345E4C56A1"
+				item: { count: 1, id: "calemicrime:teenth_of_kush" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["31E761D742AC9B1E"]
+			dependency_requirement: "one_started"
+			id: "1CCCF44EECB4EDB0"
+			tasks: [{
+				count: 1000L
+				id: "5E61ED1C138C088D"
+				item: { count: 1, id: "calemicrime:lsd" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1CCCF44EECB4EDB0"]
+			dependency_requirement: "one_started"
+			id: "6DAFB9B17A9BA95B"
+			tasks: [{
+				count: 1000L
+				id: "3A9160846F7954DF"
+				item: { count: 1, id: "calemicrime:teenth_of_meth" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1CCCF44EECB4EDB0"]
+			dependency_requirement: "one_started"
+			id: "3D00F978D156EF0D"
+			tasks: [{
+				count: 1000L
+				id: "2C7F5278BFF5FF31"
+				item: { count: 1, id: "calemicrime:psilocybin_mushroom" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3D00F978D156EF0D"]
+			dependency_requirement: "one_started"
+			id: "7FD27F11BCFF2A7E"
+			tasks: [{
+				count: 1000L
+				id: "00B696D9AE09846F"
+				item: { count: 1, id: "calemicrime:ketamine" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3D00F978D156EF0D"]
+			dependency_requirement: "one_started"
+			id: "7C4B6BBFF26433A9"
+			tasks: [{
+				count: 1000L
+				id: "6FC76938F77E9B44"
+				item: { count: 1, id: "calemicrime:teenth_of_biker_meth" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7C4B6BBFF26433A9"]
+			id: "0E7752B8A65698F6"
+			tasks: [{
+				count: 1000L
+				id: "0C5B4EC3AD2AA30B"
+				item: { count: 1, id: "calemicrime:teenth_of_heroin" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7C4B6BBFF26433A9"]
+			dependency_requirement: "one_started"
+			id: "02A30E82E7AF1F67"
+			tasks: [{
+				count: 1000L
+				id: "26BD72ED7149D158"
+				item: { count: 1, id: "calemicrime:teenth_of_cocaine" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["02A30E82E7AF1F67"]
+			dependency_requirement: "one_started"
+			id: "077BEFF422116679"
+			tasks: [{
+				count: 1000L
+				id: "028FE482AB26B1D8"
+				item: { count: 1, id: "calemicrime:teenth_of_black_tar_heroin" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "27D4271FFDBE21BE"
+			tasks: [{
+				id: "441D0BDF3857E98A"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:hoglin" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "617F3AC090CF63A6"
+			tasks: [{
+				id: "660681E73AA10D78"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:thermal/blizz" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "6A965729F0782AD0"
+			tasks: [{
+				id: "44613B74AF664F34"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:ender_dragon" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "64D4005CC4067F11"
+			tasks: [{
+				id: "1E520AA718A691D7"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:iron_golem" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "15A6D763C119A909"
+			tasks: [{
+				id: "5FF15DAF416A839B"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:zombified_piglin" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "60C58B1B60BB6CC8"
+			tasks: [{
+				id: "080D2C00B0D4C7C2"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:spider" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "6B26418387FDAAAC"
+			tasks: [{
+				id: "5F6F5739D5E24BA6"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:wither_skeleton" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "2F0F1CF9E4AE0719"
+			tasks: [{
+				id: "1361EEF1C4F4D8CD"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:creeper" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "6530BB2157183D78"
+			tasks: [{
+				id: "1F94EB7B215E2A19"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:blaze" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "629FAC5FC0366D24"
+			tasks: [{
+				id: "4452E9502AA2E132"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:zombie" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "3B710F23F706CCF0"
+			tasks: [{
+				id: "6CD32D87495CD137"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:pig" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "178C781C357D7E1B"
+			tasks: [{
+				id: "0E0950496752854F"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:vindicator" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "39BA1F15561F0EDA"
+			tasks: [{
+				id: "0370ECEE35D5BA68"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:elder_guardian" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "49CBA51BDDBF2C7C"
+			tasks: [{
+				id: "7487B65D449617F7"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:chicken" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "59DEFA26D7F966E0"
+			tasks: [{
+				id: "1B3A54C74CF6966D"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:slime" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "5D03DCC5761FD945"
+			tasks: [{
+				id: "6E5D92393DBD77C8"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:thermal/basalz" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "30129AAB7A0D363F"
+			tasks: [{
+				id: "39B8CAC4AE02496F"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:drowned" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "39B4C67D0B9F7B07"
+			tasks: [{
+				id: "11B23388EFABA505"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:phantom" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "6F79C4C0AC0DEC3A"
+			tasks: [{
+				id: "4152829BB1102D82"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:snow_golem" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "081CF808D8BC08C7"
+			tasks: [{
+				id: "168C1EE05B9DEC92"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:skeleton" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "377E5F86522E7337"
+			tasks: [{
+				id: "3FB143A816492CB6"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:rabbit" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "2E89320AB7CF5DE4"
+			tasks: [{
+				id: "22C72289672A4882"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:cow" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "71540D183E0DD601"
+			tasks: [{
+				id: "41BA933E56E4FA0F"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:mooshroom" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "09785925C630F246"
+			tasks: [{
+				id: "3BEADE64C8C817BB"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:squid" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "4DDF2735AA095D7B"
+			tasks: [{
+				id: "39E2198E0179DA43"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:thermal/blitz" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "370198D9422B00F2"
+			tasks: [{
+				id: "38C9A5D3EEA84F57"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:witch" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "36DA565CFF0955AB"
+			tasks: [{
+				id: "2319B9EB04C10082"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:magma_cube" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "105657231696D72E"
+			tasks: [{
+				id: "1AFE5706D52DC7BA"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:glow_squid" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "3E9284DE28FE5328"
+			tasks: [{
+				id: "43107CF5F3F45F52"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:shulker" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["38F0EC29B90A06AD"]
+			id: "610EB88D8BD04689"
+			tasks: [{
+				id: "5516D668B63BD18D"
+				item: { components: { "hostilenetworks:data": 10000, "hostilenetworks:data_model": "hostilenetworks:cod" }, count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -8.0d
+		}
+	]
+}

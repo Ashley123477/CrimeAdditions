@@ -1,0 +1,21 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "crimeadditions:apatite"
+    }
+  ],
+  "results": [
+    {
+      "id": "crimeadditions:apatite_dust",
+      "count": 1
+    }
+  ],
+  "processing_time": 150,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "crimeadditions:phytosoil",
+    "crimeadditions:phytosoil_tilled",
+    "crimeadditions:oil_sand",
+    "crimeadditions:oil_red_sand"
+  ]
+}

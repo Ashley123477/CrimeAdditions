@@ -1,0 +1,21 @@
+{
+  "type": "crimeadditions:industrial_growing",
+  "plant": {
+    "item": "minecraft:sugar_cane"
+  },
+  "consume_plant": false,
+  "water": 500,
+  "phytogro": 1,
+  "energy": 32000,
+  "duration": 400,
+  "outputs": [
+    {
+      "item": {
+        "id": "minecraft:sugar_cane"
+      },
+      "min": 2,
+      "max": 3,
+      "chance": 1.0
+    }
+  ]
+}

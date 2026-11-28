@@ -1,0 +1,184 @@
+name: Build and gameplay tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      offline_integrations:
+        description: Run vending/trash and duplication checks on the prepared offline integration runner
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          java-version: '21.0.12+8'
+          distribution: temurin
+      - uses: gradle/actions/setup-gradle@48b5f213c81028ace310571dc5ec0fbbca0b2947 # v4
+      - name: Test verification report handling
+        run: python3 tools/test_gametest_report.py
+      - name: Test offline dependency staging
+        run: python3 tools/test_prepare_integration_mods.py
+      - name: Test local offline runner failure handling
+        run: python3 tools/test_offline_integrations.py
+      - name: Build and compile verification suites
+        run: bash ./gradlew build compileGametestJava compileQuestVerificationJava --no-daemon
+      - name: Verify reproducible release archive
+        shell: bash
+        run: |
+          cp build/libs/crimeadditions-*.jar "$RUNNER_TEMP/first-build.jar"
+          bash ./gradlew clean build --no-daemon --no-build-cache
+          cmp "$RUNNER_TEMP/first-build.jar" build/libs/crimeadditions-*.jar
+          sha256sum build/libs/crimeadditions-*.jar
+      - name: Upload release and build diagnostics
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: release-and-build-reports
+          path: |
+            build/libs/*.jar
+            build/reports/
+
+  offline-integrations:
+    # Explicit dispatch only: never execute untrusted pull-request code on a private runner.
+    if: github.event_name == 'workflow_dispatch' && inputs.offline_integrations
+    runs-on: [self-hosted, linux, x64, crimeadditions-integration]
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - suite: vending
+            flags: -PvendingChecks -PvendingPlotChecks -PpackModsDir=build/integration-mods/vending -PwithoutMekanism -PwithoutJei
+            requirements: --require allmodelssharebackendandupper --require barrelanddumpsteropenateverypartandretainnativestorage --require uppertradesinprotectedareawithoutgrantingbuildaccess --require chunkrepairsareboundedandeventuallycomplete --require helpergeometryandlightingneverreadworldorloadchunks --require legacyhelpergeometryrepairsandpersistswithoutlosingcontents
+          - suite: dupes
+            flags: -PdupeChecks -PdupeModsDir=build/integration-mods/dupes -PwithoutJei
+            requirements: --require workbenchpartialfullandnormaltransfers --require assemblerpipedfluidandrealbucketsacrossgrid --require repackagerfulloutputcycleconservesincompleteorders --require schematicclipboardcannotmaterializeunpaidcomponents
+    env:
+      CRIME_INTEGRATION_MODS: ${{ vars.CRIME_INTEGRATION_MODS }}
+      GAMEPLAY_FLAGS: ${{ matrix.flags }}
+      REPORT_REQUIREMENTS: ${{ matrix.requirements }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Verify and stage local dependency pins
+        run: python3 tools/prepare_integration_mods.py "${{ matrix.suite }}" "$CRIME_INTEGRATION_MODS" "build/integration-mods/${{ matrix.suite }}"
+      - name: Run ${{ matrix.suite }} GameTests offline
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p build/ci-logs
+          bash ./gradlew runGameTestServer -PciChecks $GAMEPLAY_FLAGS --offline --no-daemon --no-configuration-cache 2>&1 | tee build/ci-logs/${{ matrix.suite }}.log
+      - name: Verify required integration checks ran
+        if: always()
+        run: python3 tools/check_gametest_report.py build/ci-gametest/${{ matrix.suite }}/test-results/gametest.xml $REPORT_REQUIREMENTS
+      - name: Verify native duplication evidence after restart
+        if: matrix.suite == 'dupes'
+        run: bash ./gradlew runServer -PciChecks -PdupeReload $GAMEPLAY_FLAGS --offline --no-daemon --no-configuration-cache
+      - name: Upload integration diagnostics
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: offline-integration-${{ matrix.suite }}
+          path: |
+            build/ci-logs/
+            build/ci-gametest/**/logs/
+            build/ci-gametest/**/crash-reports/
+            build/ci-gametest/**/test-results/
+            build/reports/
+
+  gameplay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - suite: baseline
+            flags: -PwithoutMekanism -PwithoutJei
+            requirements: --require certusmining --require growersdistributerecipechecksacrossticks --require growersshareorderingandrefreshonrecipereplacement --require growingrecipecacherefreshesafterdatapackreload
+          - suite: ae2
+            flags: -PwithAe2 -PwithoutJei
+            requirements: --require certusmining
+          - suite: quests
+            flags: -PquestChecks -PwithoutMekanism -PwithoutJei
+            requirements: --require portablelegacymigrationandnativereload --require unknownlegacytaskisaconverterfailure --require structurevalidationrespectstoggleandleavesbuildingitemsusable --require structureserverrejectswrongitemsandacceptsdisabledfilters
+          - suite: party
+            flags: -PquestPartyChecks -PwithoutMekanism -PwithoutJei
+            requirements: --require portablelegacymigrationandnativereload --require partymembersdonotsharetradeprogress
+          - suite: cavemine
+            flags: -PcaveMineChecks -PwithoutMekanism -PwithoutJei
+            requirements: --require liveprotectionthresholdbudgetandrecovery --require miningbatchesavoidsnapshotrewritesandrecoverbeforecompaction --require breakjournalcorruptionandwritefailurekeepprotectionclosed --require breakrecordscheckepochchecksumtruncationandiofailure --require breakjournalrolloverpreserveseveryauthorization --require legacysnapshotupgradesbeforefirstdurablebreak
+          - suite: npc
+            flags: -PnpcFacingChecks -PwithoutMekanism -PwithoutJei
+            requirements: --require eightdirectionsholdthroughnativeticksandunlock --require directionsurvivesnbtreloadandpreservespriorfreeze --require frozennpcstillopensandadvancesdialogue
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          java-version: '21.0.12+8'
+          distribution: temurin
+      - uses: gradle/actions/setup-gradle@48b5f213c81028ace310571dc5ec0fbbca0b2947 # v4
+      - name: Run ${{ matrix.suite }} GameTests
+        shell: bash
+        env:
+          GAMEPLAY_FLAGS: ${{ matrix.flags }}
+        run: |
+          set -o pipefail
+          mkdir -p build/ci-logs
+          bash ./gradlew runGameTestServer -PciChecks $GAMEPLAY_FLAGS --no-daemon 2>&1 | tee build/ci-logs/${{ matrix.suite }}.log
+      - name: Verify executed tests and report skips
+        if: always()
+        env:
+          REPORT_REQUIREMENTS: ${{ matrix.requirements }}
+        run: python3 tools/check_gametest_report.py build/ci-gametest/${{ matrix.suite }}/test-results/gametest.xml $REPORT_REQUIREMENTS
+      - name: Upload gameplay diagnostics
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: gameplay-${{ matrix.suite }}
+          path: |
+            build/ci-logs/
+            build/ci-gametest/**/logs/
+            build/ci-gametest/**/crash-reports/
+            build/ci-gametest/**/*.xml
+            build/reports/
+
+  quest-client:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          java-version: '21.0.12+8'
+          distribution: temurin
+      - uses: gradle/actions/setup-gradle@48b5f213c81028ace310571dc5ec0fbbca0b2947 # v4
+      - name: Exercise native quest UI and actual structure-guide clicks
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p build/ci-logs
+          xvfb-run -a bash ./gradlew runClient -PquestClientSmoke -PwithoutMekanism -PwithoutJei --no-daemon --no-configuration-cache 2>&1 | tee build/ci-logs/quest-client.log
+      - name: Upload client evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: quest-client-evidence
+          path: |
+            client-smoke-passed.txt
+            build/ci-logs/quest-client.log
+            run-quest-client/logs/
+            run-quest-client/crash-reports/
+            run-quest-client/screenshots/

@@ -1,0 +1,50 @@
+{
+  "jar": "C:\\Users\\Ashley\\Desktop\\Modding\\NeoForge\\1.21.1\\CrimeAdditions\\build\\libs\\crimeadditions-1.0.5.jar",
+  "bytes": 264256,
+  "sha256": "4bc21f3e70869e609a64f9083820fb30add8dcaef872ba04f29df5554ee69721",
+  "checks": [
+    "No test fixtures/classes, worldgen, or deepslate Certus in release",
+    "All previous classes/resources preserved; every existing PNG and recipe unchanged",
+    "All 8 new textures/models/translations present; native dimensions and binary alpha verified",
+    "All four bills share the exact redesigned 28x24 alpha mask; Pressed and Counterfeit retain identical dark print positions",
+    "All four cleaner GUI icons share a mask, use front lighting, and preserve the original non-GUI models",
+    "Exact vanilla bucket: only 24 liquid pixels changed, all 232 other pixels identical",
+    "Certus retains every vanilla non-mineral background pixel",
+    "JSON parses; Sulfuride Dust has no sulfur equivalence tags; no shipped progression recipes",
+    "AE2 crystal loot pool guarded by actual AE2 presence"
+  ],
+  "native_texture_dimensions": {
+    "sulfuride_dust": [
+      16,
+      16
+    ],
+    "money_ink_bucket": [
+      16,
+      16
+    ],
+    "wet_bill": [
+      32,
+      32
+    ],
+    "dry_unpressed_bill": [
+      32,
+      32
+    ],
+    "counterfeit_money_press": [
+      16,
+      16
+    ],
+    "pressed_bill": [
+      32,
+      32
+    ],
+    "counterfeit_money": [
+      32,
+      32
+    ],
+    "certus_quartz_ore": [
+      16,
+      16
+    ]
+  }
+}

@@ -1,0 +1,2137 @@
+{
+  "ashleyscrimeadditions:blank_keycard": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 102,
+      "text": "event.shaped('ashleyscrimeadditions:blank_keycard',['APP','PPP','PPA'],{A: 'minecraft:air', P: 'mekanism:hdpe_sheet'})"
+    }
+  ],
+  "ashleyscrimeadditions:blunt": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 101,
+      "text": "event.shaped('ashleyscrimeadditions:blunt',['AAA','GGG','PPP'],{A: 'minecraft:air', G: 'ashleyscrimeadditions:ground_up_kush', P: 'ashleyscrimeadditions:rolling_papers'})"
+    }
+  ],
+  "ashleyscrimeadditions:counterfeit_money": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 245,
+      "text": "event.custom({\"type\":\"mekanism:painting\",\"itemInput\":{\"ingredient\":{\"item\":\"ashleyscrimeadditions:pressed_bill\"}},\"chemicalInput\":{\"amount\":512,\"pigment\":\"mekanism:green\"},\"output\":{\"item\":\"ashleyscrimeadditions:counterfeit_money\"}})"
+    }
+  ],
+  "ashleyscrimeadditions:counterfeit_money_press": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 229,
+      "text": "event.custom({\"type\":\"immersiveengineering:metal_press\",\"mold\":\"ashleyscrimeadditions:counterfeit_money_press\",\"result\":{\"item\":\"ashleyscrimeadditions:pressed_bill\"},\"input\":{\"item\":\"ashleyscrimeadditions:dry_unpressed_bill\"},\"energy\":2400})"
+    }
+  ],
+  "ashleyscrimeadditions:crushed_psilocybin_piece": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 135,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"item\": \"ashleyscrimeadditions:crushed_psilocybin_piece\", \"count\": 2},{\"item\": \"calemicrime:ergot\", \"count\": 1},{\"fluid\": \"create:potion\", \"amount\": 250, \"nbt\":{\"Potion\": \"minecraft:long_weakness\"}}],\"results\": [{\"fluid\": \"calemicrime:ergotamine\"}],\"heatRequirement\": \"heated\"})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 169,
+      "text": "event.custom({\"type\": \"create:crushing\",\"ingredients\": [{\"item\": \"calemicrime:psilocybin_mushroom\"}],\"results\": [{\"item\": \"ashleyscrimeadditions:crushed_psilocybin_piece\",\"count\": 5},{\"item\": \"createaddition:biomass\",\"count\": 1,\"chance\": 0.10}],\"processingTime\": 100})"
+    }
+  ],
+  "ashleyscrimeadditions:dry_unpressed_bill": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 229,
+      "text": "event.custom({\"type\":\"immersiveengineering:metal_press\",\"mold\":\"ashleyscrimeadditions:counterfeit_money_press\",\"result\":{\"item\":\"ashleyscrimeadditions:pressed_bill\"},\"input\":{\"item\":\"ashleyscrimeadditions:dry_unpressed_bill\"},\"energy\":2400})"
+    }
+  ],
+  "ashleyscrimeadditions:ground_up_kush": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 100,
+      "text": "event.shaped('ashleyscrimeadditions:thin_blunt',['AAA','AGA','PPP'],{A: 'minecraft:air', G: 'ashleyscrimeadditions:ground_up_kush', P: 'ashleyscrimeadditions:rolling_papers'})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 101,
+      "text": "event.shaped('ashleyscrimeadditions:blunt',['AAA','GGG','PPP'],{A: 'minecraft:air', G: 'ashleyscrimeadditions:ground_up_kush', P: 'ashleyscrimeadditions:rolling_papers'})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 103,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"item\": \"ashleyscrimeadditions:ground_up_kush\", \"count\": 1},{\"fluid\": \"create_confectionery:black_chocolate\", \"amount\": 100}],\"results\": [{\"item\": \"ashleyscrimeadditions:weed_brownie\", \"count\": 1}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 163,
+      "text": "event.custom({\"type\": \"create:crushing\",\"ingredients\": [{\"item\": \"calemicrime:kush\"}],\"results\": [{\"item\": \"ashleyscrimeadditions:ground_up_kush\",\"count\": 1}],\"processingTime\": 200})"
+    }
+  ],
+  "ashleyscrimeadditions:hydrochloric_acid": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 239,
+      "text": "event.custom({\"type\":\"mekanism:rotary\",\"fluidInput\":{\"amount\":1,\"fluid\":\"ashleyscrimeadditions:hydrochloric_acid_fluid\"},\"gasOutput\":{\"gas\":\"ashleyscrimeadditions:hydrochloric_acid\",\"amount\":1},\"gasInput\":{\"amount\":1,\"gas\":\"ashleyscrimeadditions:hydrochloric_acid\"},\"fluidOutput\":{\"fluid\":\"ashleyscrimeadditions:hydrochloric_acid_fluid\",\"amount\":1}})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 241,
+      "text": "event.custom({\"type\":\"mekanism:chemical_infusing\",\"leftInput\":{\"amount\":1,\"gas\":\"mekanism:hydrogen_chloride\"},\"rightInput\":{\"amount\":1,\"gas\":\"mekanism:sulfuric_acid\"},\"output\":{\"gas\":\"ashleyscrimeadditions:hydrochloric_acid\",\"amount\":1}})"
+    }
+  ],
+  "ashleyscrimeadditions:hydrochloric_acid_fluid": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 150,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"fluid\": \"ashleyscrimeadditions:hydrochloric_acid_fluid\", \"amount\": 1000}, {\"item\": \"calemicrime:psilocybin_mushroom\", \"count\": 1}, {\"item\": \"thermal:tar_block\", \"count\": 1}, {\"item\": \"calemicrime:heroin\", \"count\": 1}], \"results\": [{\"item\": \"calemicrime:black_tar_heroin\"}], \"heatRequirement\": \"superheated\"})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 239,
+      "text": "event.custom({\"type\":\"mekanism:rotary\",\"fluidInput\":{\"amount\":1,\"fluid\":\"ashleyscrimeadditions:hydrochloric_acid_fluid\"},\"gasOutput\":{\"gas\":\"ashleyscrimeadditions:hydrochloric_acid\",\"amount\":1},\"gasInput\":{\"amount\":1,\"gas\":\"ashleyscrimeadditions:hydrochloric_acid\"},\"fluidOutput\":{\"fluid\":\"ashleyscrimeadditions:hydrochloric_acid_fluid\",\"amount\":1}})"
+    }
+  ],
+  "ashleyscrimeadditions:ketamine_hydrochloride": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 140,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"fluid\": \"mekanism:hydrogen_chloride\", \"amount\": 250},{\"fluid\": \"calemicrime:sweetened_acacia_extract\", \"amount\": 250},{\"item\": \"minecraft:glass_bottle\",\"count\": 1}],\"results\": [{\"item\": \"ashleyscrimeadditions:ketamine_hydrochloride\"}],\"heatRequirement\": \"heated\"})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 141,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"item\": \"ashleyscrimeadditions:ketamine_hydrochloride\",\"count\": 1}, {\"item\": \"calemicrime:silica_gel\",\"count\": 1}],\"results\": [{\"item\": \"calemicrime:ketamine\"}],\"heatRequirement\": \"heated\"})"
+    }
+  ],
+  "ashleyscrimeadditions:money_ink_fluid": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 104,
+      "text": "event.custom({\"type\": \"create:filling\",\"ingredients\": [{\"item\": \"minecraft:paper\"},{\"fluid\": \"ashleyscrimeadditions:money_ink_fluid\",\"amount\": 250}],\"results\": [{\"item\": \"ashleyscrimeadditions:wet_bill\"}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 131,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"item\": \"minecraft:glow_ink_sac\", \"count\": 1}, {\"item\": \"minecraft:black_dye\", \"count\": 1}, {\"fluid\": \"minecraft:water\", \"amount\": 1000}], \"results\": [{\"fluid\": \"ashleyscrimeadditions:money_ink_fluid\"}],\"heatRequirement\": \"heated\"})"
+    }
+  ],
+  "ashleyscrimeadditions:murky_superheated_opium": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 240,
+      "text": "event.custom({\"type\":\"mekanism:rotary\",\"fluidInput\":{\"amount\":1,\"fluid\":\"ashleyscrimeadditions:superheated_opium_fluid\"},\"gasOutput\":{\"gas\":\"ashleyscrimeadditions:murky_superheated_opium\",\"amount\":1},\"gasInput\":{\"amount\":1,\"gas\":\"ashleyscrimeadditions:murky_superheated_opium\"},\"fluidOutput\":{\"fluid\":\"ashleyscrimeadditions:superheated_opium_fluid\",\"amount\":1}})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 242,
+      "text": "event.custom({\"type\":\"mekanism:chemical_infusing\",\"leftInput\":{\"amount\":2,\"gas\":\"ashleyscrimeadditions:murky_superheated_opium\"},\"rightInput\":{\"amount\":5,\"gas\":\"mekanism:water_vapor\"},\"output\":{\"gas\":\"ashleyscrimeadditions:purified_opium\",\"amount\":1}})"
+    }
+  ],
+  "ashleyscrimeadditions:opium_crystal": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 170,
+      "text": "event.custom({\"type\": \"create:crushing\",\"ingredients\": [{\"item\": \"ashleyscrimeadditions:opium_crystal\"}],\"results\": [{\"item\": \"ashleyscrimeadditions:powdered_opium\",\"count\": 1}],\"processingTime\": 100})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 243,
+      "text": "event.custom({\"type\":\"mekanism:crushing\",\"input\":{\"ingredient\":{\"item\":\"ashleyscrimeadditions:opium_crystal\"}},\"output\":{\"item\":\"ashleyscrimeadditions:powdered_opium\"}})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 244,
+      "text": "event.custom({\"type\":\"mekanism:crystallizing\",\"chemicalType\":\"gas\",\"input\":{\"amount\":100,\"gas\":\"ashleyscrimeadditions:purified_opium\"},\"output\":{\"item\":\"ashleyscrimeadditions:opium_crystal\"}})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 268,
+      "text": "event.custom({\"type\": \"thermal:pulverizer\",\"ingredient\": {\"value\": [{\"item\": \"ashleyscrimeadditions:opium_crystal\"}],\"count\": 1},\"result\": [{\"item\": \"ashleyscrimeadditions:powdered_opium\",\"count\": 1}],\"experience\": 0.1})"
+    }
+  ],
+  "ashleyscrimeadditions:opium_resin": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 154,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"item\": \"ashleyscrimeadditions:opium_resin\", \"count\": 1}], \"results\": [{\"fluid\": \"ashleyscrimeadditions:superheated_opium_fluid\", \"amount\": 1000}], \"heatRequirement\": \"superheated\"})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 263,
+      "text": "event.custom({\"type\": \"thermal:centrifuge\",\"ingredient\": {\"item\": \"minecraft:poppy\"},\"result\": [{\"item\": \"ashleyscrimeadditions:opium_resin\",\"count\": 1},{\"item\": \"createaddition:biomass\",\"chance\": 0.05}],\"energy\": 1600});"
+    }
+  ],
+  "ashleyscrimeadditions:powdered_opium": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 155,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"item\": \"ashleyscrimeadditions:powdered_opium\", \"count\": 1},{\"fluid\": \"create:honey\", \"amount\": 1000}], \"results\": [{\"fluid\": \"calemicrime:morphine\", \"amount\": 50}], \"heatRequirement\": \"heated\"})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 170,
+      "text": "event.custom({\"type\": \"create:crushing\",\"ingredients\": [{\"item\": \"ashleyscrimeadditions:opium_crystal\"}],\"results\": [{\"item\": \"ashleyscrimeadditions:powdered_opium\",\"count\": 1}],\"processingTime\": 100})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 243,
+      "text": "event.custom({\"type\":\"mekanism:crushing\",\"input\":{\"ingredient\":{\"item\":\"ashleyscrimeadditions:opium_crystal\"}},\"output\":{\"item\":\"ashleyscrimeadditions:powdered_opium\"}})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 268,
+      "text": "event.custom({\"type\": \"thermal:pulverizer\",\"ingredient\": {\"value\": [{\"item\": \"ashleyscrimeadditions:opium_crystal\"}],\"count\": 1},\"result\": [{\"item\": \"ashleyscrimeadditions:powdered_opium\",\"count\": 1}],\"experience\": 0.1})"
+    }
+  ],
+  "ashleyscrimeadditions:pressed_bill": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 229,
+      "text": "event.custom({\"type\":\"immersiveengineering:metal_press\",\"mold\":\"ashleyscrimeadditions:counterfeit_money_press\",\"result\":{\"item\":\"ashleyscrimeadditions:pressed_bill\"},\"input\":{\"item\":\"ashleyscrimeadditions:dry_unpressed_bill\"},\"energy\":2400})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 245,
+      "text": "event.custom({\"type\":\"mekanism:painting\",\"itemInput\":{\"ingredient\":{\"item\":\"ashleyscrimeadditions:pressed_bill\"}},\"chemicalInput\":{\"amount\":512,\"pigment\":\"mekanism:green\"},\"output\":{\"item\":\"ashleyscrimeadditions:counterfeit_money\"}})"
+    }
+  ],
+  "ashleyscrimeadditions:purified_opium": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 242,
+      "text": "event.custom({\"type\":\"mekanism:chemical_infusing\",\"leftInput\":{\"amount\":2,\"gas\":\"ashleyscrimeadditions:murky_superheated_opium\"},\"rightInput\":{\"amount\":5,\"gas\":\"mekanism:water_vapor\"},\"output\":{\"gas\":\"ashleyscrimeadditions:purified_opium\",\"amount\":1}})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 244,
+      "text": "event.custom({\"type\":\"mekanism:crystallizing\",\"chemicalType\":\"gas\",\"input\":{\"amount\":100,\"gas\":\"ashleyscrimeadditions:purified_opium\"},\"output\":{\"item\":\"ashleyscrimeadditions:opium_crystal\"}})"
+    }
+  ],
+  "ashleyscrimeadditions:rolling_papers": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 100,
+      "text": "event.shaped('ashleyscrimeadditions:thin_blunt',['AAA','AGA','PPP'],{A: 'minecraft:air', G: 'ashleyscrimeadditions:ground_up_kush', P: 'ashleyscrimeadditions:rolling_papers'})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 101,
+      "text": "event.shaped('ashleyscrimeadditions:blunt',['AAA','GGG','PPP'],{A: 'minecraft:air', G: 'ashleyscrimeadditions:ground_up_kush', P: 'ashleyscrimeadditions:rolling_papers'})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 205,
+      "text": "event.custom({\"type\":\"createaddition:rolling\",\"input\": {\"item\": \"fantasyfurniture:decorations/paper_stack\"},\"result\": {\"item\": \"ashleyscrimeadditions:rolling_papers\",\"count\": 1},})"
+    }
+  ],
+  "ashleyscrimeadditions:superheated_opium_fluid": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 154,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"item\": \"ashleyscrimeadditions:opium_resin\", \"count\": 1}], \"results\": [{\"fluid\": \"ashleyscrimeadditions:superheated_opium_fluid\", \"amount\": 1000}], \"heatRequirement\": \"superheated\"})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 240,
+      "text": "event.custom({\"type\":\"mekanism:rotary\",\"fluidInput\":{\"amount\":1,\"fluid\":\"ashleyscrimeadditions:superheated_opium_fluid\"},\"gasOutput\":{\"gas\":\"ashleyscrimeadditions:murky_superheated_opium\",\"amount\":1},\"gasInput\":{\"amount\":1,\"gas\":\"ashleyscrimeadditions:murky_superheated_opium\"},\"fluidOutput\":{\"fluid\":\"ashleyscrimeadditions:superheated_opium_fluid\",\"amount\":1}})"
+    }
+  ],
+  "ashleyscrimeadditions:thin_blunt": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 100,
+      "text": "event.shaped('ashleyscrimeadditions:thin_blunt',['AAA','AGA','PPP'],{A: 'minecraft:air', G: 'ashleyscrimeadditions:ground_up_kush', P: 'ashleyscrimeadditions:rolling_papers'})"
+    }
+  ],
+  "ashleyscrimeadditions:weed_brownie": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 103,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"item\": \"ashleyscrimeadditions:ground_up_kush\", \"count\": 1},{\"fluid\": \"create_confectionery:black_chocolate\", \"amount\": 100}],\"results\": [{\"item\": \"ashleyscrimeadditions:weed_brownie\", \"count\": 1}]})"
+    }
+  ],
+  "ashleyscrimeadditions:wet_bill": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 104,
+      "text": "event.custom({\"type\": \"create:filling\",\"ingredients\": [{\"item\": \"minecraft:paper\"},{\"fluid\": \"ashleyscrimeadditions:money_ink_fluid\",\"amount\": 250}],\"results\": [{\"item\": \"ashleyscrimeadditions:wet_bill\"}]})"
+    }
+  ],
+  "tconstruct:armor/building/slime_boots": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 752,
+      "text": "event.remove({id: 'tconstruct:armor/building/slime_boots'})"
+    }
+  ],
+  "tconstruct:blazing_blood": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 298,
+      "text": "event.custom({\"type\": \"tconstruct:melting\",\"ingredient\": {\"item\": \"minecraft:blaze_rod\"},\"result\": {\"fluid\": \"tconstruct:blazing_blood\",\"amount\": 160},\"temperature\": 850,\"time\": 160})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 303,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:rod_cast\"},\"cast_consumed\": false,\"fluid\":{\"name\": \"tconstruct:blazing_blood\",\"amount\": 160},\"result\": \"minecraft:blaze_rod\",\"cooling_time\": 68})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 304,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:rod_sand_cast\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"tconstruct:blazing_blood\",\"amount\": 160},\"result\": \"minecraft:blaze_rod\",\"cooling_time\": 68})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 305,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:rod_red_sand_cast\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"tconstruct:blazing_blood\",\"amount\": 160},\"result\": \"minecraft:blaze_rod\",\"cooling_time\": 68})"
+    }
+  ],
+  "tconstruct:casting_table": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 300,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"minecraft:paper\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"calemicrime:ergotamine\",\"amount\": 1000},\"result\": \"calemicrime:lsd\",\"cooling_time\": 68})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 301,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"minecraft:glass_pane\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"calemicrime:methylsulfonylmethane\",\"amount\": 1000},\"result\": \"calemicrime:unprocessed_meth\",\"cooling_time\": 68})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 302,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"createaddition:biomass\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"tconstruct:venom\",\"amount\": 144},\"result\": \"minecraft:spider_eye\",\"cooling_time\": 68})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 303,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:rod_cast\"},\"cast_consumed\": false,\"fluid\":{\"name\": \"tconstruct:blazing_blood\",\"amount\": 160},\"result\": \"minecraft:blaze_rod\",\"cooling_time\": 68})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 304,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:rod_sand_cast\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"tconstruct:blazing_blood\",\"amount\": 160},\"result\": \"minecraft:blaze_rod\",\"cooling_time\": 68})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 305,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:rod_red_sand_cast\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"tconstruct:blazing_blood\",\"amount\": 160},\"result\": \"minecraft:blaze_rod\",\"cooling_time\": 68})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 306,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:gear_cast\"},\"cast_consumed\": false,\"fluid\":{\"name\": \"create:honey\",\"amount\": 250},\"result\": \"minecraft:honeycomb\",\"cooling_time\": 68})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 307,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:gear_sand_cast\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"create:honey\",\"amount\": 250},\"result\": \"minecraft:honeycomb\",\"cooling_time\": 68})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 308,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:gear_red_sand_cast\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"create:honey\",\"amount\": 250},\"result\": \"minecraft:honeycomb\",\"cooling_time\": 68})"
+    }
+  ],
+  "tconstruct:earth_slime": [
+    {
+      "file": "data/hostilenetworks/data_models/slime.json",
+      "line": 4,
+      "text": "\"tconstruct:earth_slime\","
+    }
+  ],
+  "tconstruct:earth_slime_sling": [
+    {
+      "file": "data/darkauction/items.json",
+      "line": 3,
+      "text": "\"id\": \"tconstruct:earth_slime_sling\","
+    },
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 738,
+      "text": "event.remove({output: 'tconstruct:earth_slime_sling'})"
+    }
+  ],
+  "tconstruct:efln_ball": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 742,
+      "text": "event.remove({output: 'tconstruct:efln_ball'})"
+    }
+  ],
+  "tconstruct:ender_slime": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 151,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"fluid\": \"tconstruct:molten_obsidian\", \"amount\": 1000},{\"fluid\": \"tconstruct:ender_slime\",\"amount\": 1000}],\"results\": [{\"item\": \"minecraft:ender_pearl\"}],\"heatRequirement\": \"heated\"})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 256,
+      "text": "event.recipes.thermal.crucible(Fluid.of('tconstruct:ender_slime', 250), 'tconstruct:ender_slime_ball')"
+    }
+  ],
+  "tconstruct:ender_slime_ball": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 207,
+      "text": "event.custom({\"type\": \"create:haunting\",\"ingredients\": [{\"tag\": \"forge:slimeballs\"}],\"results\": [{\"item\": \"tconstruct:ender_slime_ball\"}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 256,
+      "text": "event.recipes.thermal.crucible(Fluid.of('tconstruct:ender_slime', 250), 'tconstruct:ender_slime_ball')"
+    }
+  ],
+  "tconstruct:ender_slime_sling": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 741,
+      "text": "event.remove({output: 'tconstruct:ender_slime_sling'})"
+    }
+  ],
+  "tconstruct:gear_cast": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 306,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:gear_cast\"},\"cast_consumed\": false,\"fluid\":{\"name\": \"create:honey\",\"amount\": 250},\"result\": \"minecraft:honeycomb\",\"cooling_time\": 68})"
+    }
+  ],
+  "tconstruct:gear_red_sand_cast": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 308,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:gear_red_sand_cast\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"create:honey\",\"amount\": 250},\"result\": \"minecraft:honeycomb\",\"cooling_time\": 68})"
+    }
+  ],
+  "tconstruct:gear_sand_cast": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 307,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:gear_sand_cast\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"create:honey\",\"amount\": 250},\"result\": \"minecraft:honeycomb\",\"cooling_time\": 68})"
+    }
+  ],
+  "tconstruct:glow_ball": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 743,
+      "text": "event.remove({output: 'tconstruct:glow_ball'})"
+    }
+  ],
+  "tconstruct:ichor_slime_sling": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 740,
+      "text": "event.remove({output: 'tconstruct:ichor_slime_sling'})"
+    }
+  ],
+  "tconstruct:manyullyn_ingot": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 128,
+      "text": "event.recipes.createMechanicalCrafting('hostilenetworks:loot_fabricator', ['OBO','MDM','OPO'], {O: 'minecraft:obsidian',B: 'sophisticatedbackpacks:netherite_backpack',M: 'tconstruct:manyullyn_ingot',D: 'ae2:item_storage_cell_64k',P: 'create:precision_mechanism'})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 129,
+      "text": "event.recipes.createMechanicalCrafting('hostilenetworks:sim_chamber', ['OSO','MDM','OPO'], {O: 'minecraft:obsidian',S: 'minecraft:netherite_sword',M: 'tconstruct:manyullyn_ingot',D: 'ae2:item_storage_cell_64k',P: 'create:precision_mechanism'})"
+    }
+  ],
+  "tconstruct:melting": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 295,
+      "text": "event.custom({\"type\": \"tconstruct:melting\",\"ingredient\": {\"item\": \"create_confectionery:caramel_bricks\"},\"result\": {\"fluid\": \"create:honey\",\"amount\": 1000},\"temperature\": 300,\"time\": 480})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 296,
+      "text": "event.custom({\"type\": \"tconstruct:melting\",\"ingredient\": {\"item\": \"create_confectionery:bar_of_caramel\"},\"result\": {\"fluid\": \"create:honey\",\"amount\": 250},\"temperature\": 300,\"time\": 160})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 297,
+      "text": "event.custom({\"type\": \"tconstruct:melting\",\"ingredient\": {\"item\": \"minecraft:redstone\"},\"result\": {\"fluid\": \"thermal:redstone\",\"amount\": 100},\"temperature\": 850,\"time\": 160})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 298,
+      "text": "event.custom({\"type\": \"tconstruct:melting\",\"ingredient\": {\"item\": \"minecraft:blaze_rod\"},\"result\": {\"fluid\": \"tconstruct:blazing_blood\",\"amount\": 160},\"temperature\": 850,\"time\": 160})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 299,
+      "text": "event.custom({\"type\": \"tconstruct:melting\",\"ingredient\": {\"item\": \"minecraft:poisonous_potato\"},\"result\": {\"fluid\": \"tconstruct:venom\",\"amount\": 16},\"temperature\": 300,\"time\": 80})"
+    }
+  ],
+  "tconstruct:molten_obsidian": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 151,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"fluid\": \"tconstruct:molten_obsidian\", \"amount\": 1000},{\"fluid\": \"tconstruct:ender_slime\",\"amount\": 1000}],\"results\": [{\"item\": \"minecraft:ender_pearl\"}],\"heatRequirement\": \"heated\"})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 255,
+      "text": "event.recipes.thermal.crucible(Fluid.of('tconstruct:molten_obsidian', 1000), 'minecraft:obsidian')"
+    }
+  ],
+  "tconstruct:potion_bucket": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 766,
+      "text": "event.remove({output: 'tconstruct:potion_bucket'})"
+    }
+  ],
+  "tconstruct:rod_cast": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 303,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:rod_cast\"},\"cast_consumed\": false,\"fluid\":{\"name\": \"tconstruct:blazing_blood\",\"amount\": 160},\"result\": \"minecraft:blaze_rod\",\"cooling_time\": 68})"
+    }
+  ],
+  "tconstruct:rod_red_sand_cast": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 305,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:rod_red_sand_cast\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"tconstruct:blazing_blood\",\"amount\": 160},\"result\": \"minecraft:blaze_rod\",\"cooling_time\": 68})"
+    }
+  ],
+  "tconstruct:rod_sand_cast": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 304,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"tconstruct:rod_sand_cast\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"tconstruct:blazing_blood\",\"amount\": 160},\"result\": \"minecraft:blaze_rod\",\"cooling_time\": 68})"
+    }
+  ],
+  "tconstruct:scorched_fuel_gauge": [
+    {
+      "file": "server_scripts/RightClickEvents.js",
+      "line": 32,
+      "text": "if (event.block.id == 'create:depot' && event.item.id == \"tconstruct:scorched_fuel_gauge\") {"
+    },
+    {
+      "file": "server_scripts/RightClickEvents.js",
+      "line": 77,
+      "text": "if (event.block.id == 'createaddition:liquid_blaze_burner' && event.item.id == \"tconstruct:scorched_fuel_gauge\") {"
+    }
+  ],
+  "tconstruct:scorched_fuel_tank": [
+    {
+      "file": "server_scripts/RightClickEvents.js",
+      "line": 27,
+      "text": "if (event.block.id == 'create:depot' && event.item.id == \"tconstruct:scorched_fuel_tank\") {"
+    }
+  ],
+  "tconstruct:scorched_ingot_gauge": [
+    {
+      "file": "server_scripts/RightClickEvents.js",
+      "line": 92,
+      "text": "if (event.block.id == 'createaddition:liquid_blaze_burner' && event.item.id == \"tconstruct:scorched_ingot_gauge\") {"
+    }
+  ],
+  "tconstruct:scorched_ingot_tank": [
+    {
+      "file": "server_scripts/RightClickEvents.js",
+      "line": 42,
+      "text": "if (event.block.id == 'create:depot' && event.item.id == \"tconstruct:scorched_ingot_tank\") {"
+    },
+    {
+      "file": "server_scripts/RightClickEvents.js",
+      "line": 67,
+      "text": "if (event.block.id == 'createaddition:liquid_blaze_burner' && event.item.id == \"tconstruct:scorched_ingot_tank\") {"
+    }
+  ],
+  "tconstruct:scorched_lantern": [
+    {
+      "file": "server_scripts/RightClickEvents.js",
+      "line": 102,
+      "text": "if (event.block.id == 'createaddition:liquid_blaze_burner' && event.item.id == \"tconstruct:scorched_lantern\") {"
+    }
+  ],
+  "tconstruct:seared_fuel_gauge": [
+    {
+      "file": "server_scripts/RightClickEvents.js",
+      "line": 82,
+      "text": "if (event.block.id == 'createaddition:liquid_blaze_burner' && event.item.id == \"tconstruct:seared_fuel_gauge\") {"
+    }
+  ],
+  "tconstruct:seared_ingot_gauge": [
+    {
+      "file": "server_scripts/RightClickEvents.js",
+      "line": 87,
+      "text": "if (event.block.id == 'createaddition:liquid_blaze_burner' && event.item.id == \"tconstruct:seared_ingot_gauge\") {"
+    }
+  ],
+  "tconstruct:seared_ingot_tank": [
+    {
+      "file": "server_scripts/RightClickEvents.js",
+      "line": 22,
+      "text": "if (event.block.id == 'create:depot' && event.item.id == \"tconstruct:seared_ingot_tank\") {"
+    },
+    {
+      "file": "server_scripts/RightClickEvents.js",
+      "line": 72,
+      "text": "if (event.block.id == 'createaddition:liquid_blaze_burner' && event.item.id == \"tconstruct:seared_ingot_tank\") {"
+    }
+  ],
+  "tconstruct:seared_lantern": [
+    {
+      "file": "server_scripts/RightClickEvents.js",
+      "line": 97,
+      "text": "if (event.block.id == 'createaddition:liquid_blaze_burner' && event.item.id == \"tconstruct:seared_lantern\") {"
+    }
+  ],
+  "tconstruct:sky_slime_sling": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 739,
+      "text": "event.remove({output: 'tconstruct:sky_slime_sling'})"
+    }
+  ],
+  "tconstruct:smeltery/casting//obsidian/chest": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 748,
+      "text": "event.remove({id: 'tconstruct:smeltery/casting//obsidian/chest'})"
+    }
+  ],
+  "tconstruct:smeltery/casting/blaze/rod_gold_cast": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 749,
+      "text": "event.remove({id: 'tconstruct:smeltery/casting/blaze/rod_gold_cast'})"
+    }
+  ],
+  "tconstruct:smeltery/casting/blaze/rod_sand_cast": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 750,
+      "text": "event.remove({id: 'tconstruct:smeltery/casting/blaze/rod_sand_cast'})"
+    }
+  ],
+  "tconstruct:smeltery/entity_nelting/spider": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 751,
+      "text": "event.remove({id: 'tconstruct:smeltery/entity_nelting/spider'})"
+    }
+  ],
+  "tconstruct:smeltery/melting/amethyst/spyglass": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 737,
+      "text": "event.remove({id: 'tconstruct:smeltery/melting/amethyst/spyglass'})"
+    }
+  ],
+  "tconstruct:smeltery/melting/metal/iron/anvil": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 747,
+      "text": "event.remove({id: 'tconstruct:smeltery/melting/metal/iron/anvil'})"
+    }
+  ],
+  "tconstruct:smeltery/melting/metal/iron/bucket": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 746,
+      "text": "event.remove({id: 'tconstruct:smeltery/melting/metal/iron/bucket'})"
+    }
+  ],
+  "tconstruct:smeltery/melting/metal/iron/crossbow": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 745,
+      "text": "event.remove({id: 'tconstruct:smeltery/melting/metal/iron/crossbow'})"
+    }
+  ],
+  "tconstruct:smeltery/melting/metal/iron/tripwire": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 744,
+      "text": "event.remove({id: 'tconstruct:smeltery/melting/metal/iron/tripwire'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/ability/ambidextrous": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 754,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/ability/ambidextrous'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/ability/bouncy": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 755,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/ability/bouncy'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/ability/bucketing": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 757,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/ability/bucketing'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/ability/exchanging": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 758,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/ability/exchanging'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/ability/expanded": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 756,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/ability/expanded'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/ability/flamewake": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 759,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/ability/flamewake'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/ability/luck_pants": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 765,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/ability/luck_pants'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/ability/path_maker": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 760,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/ability/path_maker'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/ability/plowing": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 761,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/ability/plowing'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/ability/snowdrift": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 762,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/ability/snowdrift'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/slotless/harmonious": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 753,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/slotless/harmonious'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/upgrade/soulbound": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 764,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/upgrade/soulbound'})"
+    }
+  ],
+  "tconstruct:tools/modifiers/upgrade/tank": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 763,
+      "text": "event.remove({id: 'tconstruct:tools/modifiers/upgrade/tank'})"
+    }
+  ],
+  "tconstruct:venom": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 174,
+      "text": "event.custom({\"type\": \"create:filling\",\"ingredients\": [{\"item\": \"createaddition:biomass\"},{\"fluid\": \"tconstruct:venom\",\"amount\": 144}],\"results\": [{\"item\": \"minecraft:spider_eye\"}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 185,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:poisonous_potato\"}],\"results\": [{\"fluid\": \"tconstruct:venom\", \"amount\": 16}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 299,
+      "text": "event.custom({\"type\": \"tconstruct:melting\",\"ingredient\": {\"item\": \"minecraft:poisonous_potato\"},\"result\": {\"fluid\": \"tconstruct:venom\",\"amount\": 16},\"temperature\": 300,\"time\": 80})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 302,
+      "text": "event.custom({\"type\": \"tconstruct:casting_table\",\"cast\":{\"item\": \"createaddition:biomass\"},\"cast_consumed\": true,\"fluid\":{\"name\": \"tconstruct:venom\",\"amount\": 144},\"result\": \"minecraft:spider_eye\",\"cooling_time\": 68})"
+    }
+  ],
+  "thermal:apatite_dust": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 259,
+      "text": "event.shapeless('8x thermal:phytogro', ['#forge:sand', 'thermal:apatite_dust', 'thermal:apatite_dust', 'minecraft:charcoal'])"
+    }
+  ],
+  "thermal:apatite_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 23,
+      "text": "'thermal:apatite_ore', 'thermal:deepslate_apatite_ore',"
+    }
+  ],
+  "thermal:area_radius_augment": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 705,
+      "text": "event.remove({output: 'thermal:area_radius_augment'})"
+    }
+  ],
+  "thermal:basalz": [
+    {
+      "file": "data/hostilenetworks/data_models/thermal/basalz.json",
+      "line": 8,
+      "text": "\"type\": \"thermal:basalz\","
+    }
+  ],
+  "thermal:basalz_rod": [
+    {
+      "file": "data/hostilenetworks/data_models/thermal/basalz.json",
+      "line": 28,
+      "text": "\"item\": \"thermal:basalz_rod\","
+    }
+  ],
+  "thermal:bitumen": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 232,
+      "text": "event.recipes.immersivepetroleum.distillation({byproducts: [{item: \"thermal:bitumen\", chance: \"0.10\"}], results: [{ fluid: \"thermal:light_oil\", amount: 60}, { fluid: \"thermal:heavy_oil\", amount: 40}], input: { tag: \"forge:crude_oil\", amount: 100}, time: 1, energy: 512})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 257,
+      "text": "event.recipes.thermal.crucible(Fluid.of('thermal:crude_oil', 25), 'thermal:bitumen')"
+    }
+  ],
+  "thermal:bitumen_block": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 258,
+      "text": "event.recipes.thermal.crucible(Fluid.of('thermal:crude_oil', 225), 'thermal:bitumen_block').energy(32000)"
+    }
+  ],
+  "thermal:blitz": [
+    {
+      "file": "data/hostilenetworks/data_models/thermal/blitz.json",
+      "line": 8,
+      "text": "\"type\": \"thermal:blitz\","
+    }
+  ],
+  "thermal:blitz_rod": [
+    {
+      "file": "data/hostilenetworks/data_models/thermal/blitz.json",
+      "line": 28,
+      "text": "\"item\": \"thermal:blitz_rod\","
+    }
+  ],
+  "thermal:blizz": [
+    {
+      "file": "data/hostilenetworks/data_models/thermal/blizz.json",
+      "line": 8,
+      "text": "\"type\": \"thermal:blizz\","
+    }
+  ],
+  "thermal:blizz_rod": [
+    {
+      "file": "data/hostilenetworks/data_models/thermal/blizz.json",
+      "line": 28,
+      "text": "\"item\": \"thermal:blizz_rod\","
+    }
+  ],
+  "thermal:centrifuge": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 263,
+      "text": "event.custom({\"type\": \"thermal:centrifuge\",\"ingredient\": {\"item\": \"minecraft:poppy\"},\"result\": [{\"item\": \"ashleyscrimeadditions:opium_resin\",\"count\": 1},{\"item\": \"createaddition:biomass\",\"chance\": 0.05}],\"energy\": 1600});"
+    }
+  ],
+  "thermal:charge_bench": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 274,
+      "text": "event.recipes.createMechanicalCrafting('thermal:machine_insolator', ['AEKFI','ELJLF','DCHCD','FBGBE','IFKEA'], {A: 'immersiveengineering:heavy_engineering',B: 'thermal:device_tree_extractor',C: 'immersiveengineering:ethanol_bucket',D: 'thermal:charge_bench',E: 'thermal:enderium_gear',F: 'thermal:lumium_gear',G: 'create:precision_mechanism',H: 'culturaldelights:avocado_crate',I: 'immersiveengineering:light_engineering',J: 'thermal:rf_coil',K: 'thermal:phytogro',L: 'thermal:enderium_glass'})"
+    }
+  ],
+  "thermal:chiller": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 269,
+      "text": "event.custom({\"type\": \"thermal:chiller\",\"ingredients\": [{\"fluid\": \"minecraft:lava\",\"amount\": 1000},{\"item\": \"minecraft:dripstone_block\"}],\"result\": [{\"item\": \"minecraft:pointed_dripstone\",\"count\": 1}],\"energy\": 20000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 270,
+      "text": "event.custom({\"type\": \"thermal:chiller\",\"ingredients\": [{\"fluid\": \"minecraft:lava\",\"amount\": 1000},{\"item\": \"minecraft:dripstone_block\"}],\"result\": [{\"item\": \"minecraft:pointed_dripstone\",\"count\": 1}],\"energy\": 20000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 271,
+      "text": "event.custom({\"type\": \"thermal:chiller\",\"ingredients\": [{\"fluid\": \"thermal:latex\",\"amount\": 1000}],\"result\": [{\"item\": \"thermal:rubber\",\"count\": 4}],\"energy\": 16000})"
+    }
+  ],
+  "thermal:cinnabar_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 24,
+      "text": "'thermal:cinnabar_ore', 'thermal:deepslate_cinnabar_ore',"
+    }
+  ],
+  "thermal:compat/create/pulverizer_create_raw_zinc": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 735,
+      "text": "event.remove({id: 'thermal:compat/create/pulverizer_create_raw_zinc'})"
+    }
+  ],
+  "thermal:compat/tconstruct_ie/chiller_tconstruct_ie_iron_rod": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 701,
+      "text": "event.remove({id: 'thermal:compat/tconstruct_ie/chiller_tconstruct_ie_iron_rod'})"
+    }
+  ],
+  "thermal:copper_gear": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 261,
+      "text": "event.shaped('thermal:dynamo_gourmand', ['ARA','ICI','ULU'], {R: 'thermal:rf_coil', I: 'minecraft:iron_ingot', C: 'thermal:copper_gear', A: 'minecraft:air', L: 'minecraft:redstone', U: '#forge:ingots/uranium'})"
+    }
+  ],
+  "thermal:crude_oil": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 257,
+      "text": "event.recipes.thermal.crucible(Fluid.of('thermal:crude_oil', 25), 'thermal:bitumen')"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 258,
+      "text": "event.recipes.thermal.crucible(Fluid.of('thermal:crude_oil', 225), 'thermal:bitumen_block').energy(32000)"
+    }
+  ],
+  "thermal:crystallizer": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 272,
+      "text": "event.custom({\"type\": \"thermal:crystallizer\",\"ingredients\": [{\"fluid\": \"minecraft:water\",\"amount\": 1000},{\"item\": \"minecraft:grass_block\"},{\"item\": \"calemicrime:psilocybin_mushroom\", \"count\": 8}],\"result\": [{\"item\": \"minecraft:mycelium\"}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 273,
+      "text": "event.custom({\"type\": \"thermal:crystallizer\",\"ingredients\": [{\"fluid\": \"minecraft:water\",\"amount\": 500},{\"item\": \"thermal:sulfur_dust\", \"count\": 1}],\"result\": [{\"item\": \"thermal:sulfur\"}]})"
+    }
+  ],
+  "thermal:cured_rubber": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 262,
+      "text": "event.shaped('thermal:hazmat_fabric', ['AHA','HRH','AHA'], {A: 'minecraft:air', R: 'thermal:cured_rubber', H: 'immersiveengineering:hemp_fiber'})"
+    }
+  ],
+  "thermal:deepslate_apatite_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 23,
+      "text": "'thermal:apatite_ore', 'thermal:deepslate_apatite_ore',"
+    }
+  ],
+  "thermal:deepslate_cinnabar_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 24,
+      "text": "'thermal:cinnabar_ore', 'thermal:deepslate_cinnabar_ore',"
+    }
+  ],
+  "thermal:deepslate_lead_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 28,
+      "text": "'thermal:lead_ore', 'thermal:deepslate_lead_ore',"
+    }
+  ],
+  "thermal:deepslate_nickel_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 30,
+      "text": "'thermal:nickel_ore', 'thermal:deepslate_nickel_ore',"
+    }
+  ],
+  "thermal:deepslate_niter_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 25,
+      "text": "'thermal:niter_ore', 'thermal:deepslate_niter_ore',"
+    }
+  ],
+  "thermal:deepslate_silver_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 29,
+      "text": "'thermal:silver_ore', 'thermal:deepslate_silver_ore',"
+    }
+  ],
+  "thermal:deepslate_sulfur_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 26,
+      "text": "'thermal:sulfur_ore', 'thermal:deepslate_sulfur_ore',"
+    }
+  ],
+  "thermal:deepslate_tin_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 27,
+      "text": "'thermal:tin_ore', 'thermal:deepslate_tin_ore',"
+    }
+  ],
+  "thermal:device_collector": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 719,
+      "text": "event.remove({output: 'thermal:device_collector'})"
+    }
+  ],
+  "thermal:device_composter": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 706,
+      "text": "event.remove({output: 'thermal:device_composter'})"
+    }
+  ],
+  "thermal:device_soil_infuser": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 721,
+      "text": "event.remove({output: 'thermal:device_soil_infuser'})"
+    }
+  ],
+  "thermal:device_tree_extractor": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 274,
+      "text": "event.recipes.createMechanicalCrafting('thermal:machine_insolator', ['AEKFI','ELJLF','DCHCD','FBGBE','IFKEA'], {A: 'immersiveengineering:heavy_engineering',B: 'thermal:device_tree_extractor',C: 'immersiveengineering:ethanol_bucket',D: 'thermal:charge_bench',E: 'thermal:enderium_gear',F: 'thermal:lumium_gear',G: 'create:precision_mechanism',H: 'culturaldelights:avocado_crate',I: 'immersiveengineering:light_engineering',J: 'thermal:rf_coil',K: 'thermal:phytogro',L: 'thermal:enderium_glass'})"
+    }
+  ],
+  "thermal:devices/tree_extractor/tree_extractor_acacia": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 688,
+      "text": "event.remove({id: 'thermal:devices/tree_extractor/tree_extractor_acacia'})"
+    }
+  ],
+  "thermal:devices/tree_extractor/tree_extractor_birch": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 691,
+      "text": "event.remove({id: 'thermal:devices/tree_extractor/tree_extractor_birch'})"
+    }
+  ],
+  "thermal:devices/tree_extractor/tree_extractor_dark_oak": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 684,
+      "text": "event.remove({id: 'thermal:devices/tree_extractor/tree_extractor_dark_oak'})"
+    }
+  ],
+  "thermal:devices/tree_extractor/tree_extractor_jungle": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 693,
+      "text": "event.remove({id: 'thermal:devices/tree_extractor/tree_extractor_jungle'})"
+    }
+  ],
+  "thermal:devices/tree_extractor/tree_extractor_oak": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 690,
+      "text": "event.remove({id: 'thermal:devices/tree_extractor/tree_extractor_oak'})"
+    }
+  ],
+  "thermal:devices/tree_extractor/tree_extractor_spruce": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 685,
+      "text": "event.remove({id: 'thermal:devices/tree_extractor/tree_extractor_spruce'})"
+    }
+  ],
+  "thermal:devices/tree_extractor/tree_extractor_tconstruct_blood_slime": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 686,
+      "text": "event.remove({id: 'thermal:devices/tree_extractor/tree_extractor_tconstruct_blood_slime'})"
+    }
+  ],
+  "thermal:devices/tree_extractor/tree_extractor_tconstruct_earth_slime": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 687,
+      "text": "event.remove({id: 'thermal:devices/tree_extractor/tree_extractor_tconstruct_earth_slime'})"
+    }
+  ],
+  "thermal:devices/tree_extractor/tree_extractor_tconstruct_ender_slime": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 689,
+      "text": "event.remove({id: 'thermal:devices/tree_extractor/tree_extractor_tconstruct_ender_slime'})"
+    }
+  ],
+  "thermal:devices/tree_extractor/tree_extractor_tconstruct_sky_slime": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 692,
+      "text": "event.remove({id: 'thermal:devices/tree_extractor/tree_extractor_tconstruct_sky_slime'})"
+    }
+  ],
+  "thermal:dynamo_gourmand": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 261,
+      "text": "event.shaped('thermal:dynamo_gourmand', ['ARA','ICI','ULU'], {R: 'thermal:rf_coil', I: 'minecraft:iron_ingot', C: 'thermal:copper_gear', A: 'minecraft:air', L: 'minecraft:redstone', U: '#forge:ingots/uranium'})"
+    },
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 724,
+      "text": "event.remove({output: 'thermal:dynamo_gourmand'})"
+    }
+  ],
+  "thermal:dynamo_lapidary": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 260,
+      "text": "event.shaped('thermal:dynamo_lapidary', ['ARA','NFN','GLG'], {R: 'thermal:rf_coil', N: 'minecraft:netherite_ingot', F: 'ae2:cell_component_4k', A: 'minecraft:air', L: 'minecraft:redstone', G: 'thermal:enderium_gear'})"
+    },
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 725,
+      "text": "event.remove({output: 'thermal:dynamo_lapidary'})"
+    }
+  ],
+  "thermal:earth_grenade": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 709,
+      "text": "event.remove({output: 'thermal:earth_grenade'})"
+    }
+  ],
+  "thermal:earth_tnt": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 715,
+      "text": "event.remove({output: 'thermal:earth_tnt'})"
+    }
+  ],
+  "thermal:eggplant": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 176,
+      "text": "event.custom({\"type\": \"create:pressing\",\"ingredients\": [{\"item\": \"thermal:eggplant\"}],\"results\": [{\"item\": \"minecraft:egg\"}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 217,
+      "text": "event.shapeless('thermal:eggplant', ['culturaldelights:eggplant'])"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 293,
+      "text": "event.shapeless('culturaldelights:eggplant', ['thermal:eggplant'])"
+    }
+  ],
+  "thermal:electrum_ingot": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 98,
+      "text": "event.shapeless('4x ae2:fluix_glass_cable', ['ae2:quartz_fiber','ae2:fluix_crystal','ae2:fluix_crystal','thermal:electrum_ingot'])"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 127,
+      "text": "event.recipes.createMechanicalCrafting('ae2:drive', ['SRRRS','FAAAF','FEEEF','FAAAF','SRRRS'], {S: 'immersiveengineering:ingot_steel',A: 'minecraft:air',R: 'ae2:engineering_processor',E: 'thermal:electrum_ingot',F: 'ae2:fluix_crystal'})"
+    }
+  ],
+  "thermal:ender": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 146,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"item\": \"hostilenetworks:end_prediction\", \"count\": 1}],\"results\": [{\"fluid\": \"thermal:ender\",\"amount\": 5}],\"heatRequirement\": \"heated\"})"
+    }
+  ],
+  "thermal:ender_grenade": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 710,
+      "text": "event.remove({output: 'thermal:ender_grenade'})"
+    }
+  ],
+  "thermal:ender_tnt": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 716,
+      "text": "event.remove({output: 'thermal:ender_tnt'})"
+    }
+  ],
+  "thermal:enderium_gear": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 260,
+      "text": "event.shaped('thermal:dynamo_lapidary', ['ARA','NFN','GLG'], {R: 'thermal:rf_coil', N: 'minecraft:netherite_ingot', F: 'ae2:cell_component_4k', A: 'minecraft:air', L: 'minecraft:redstone', G: 'thermal:enderium_gear'})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 274,
+      "text": "event.recipes.createMechanicalCrafting('thermal:machine_insolator', ['AEKFI','ELJLF','DCHCD','FBGBE','IFKEA'], {A: 'immersiveengineering:heavy_engineering',B: 'thermal:device_tree_extractor',C: 'immersiveengineering:ethanol_bucket',D: 'thermal:charge_bench',E: 'thermal:enderium_gear',F: 'thermal:lumium_gear',G: 'create:precision_mechanism',H: 'culturaldelights:avocado_crate',I: 'immersiveengineering:light_engineering',J: 'thermal:rf_coil',K: 'thermal:phytogro',L: 'thermal:enderium_glass'})"
+    }
+  ],
+  "thermal:enderium_glass": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 274,
+      "text": "event.recipes.createMechanicalCrafting('thermal:machine_insolator', ['AEKFI','ELJLF','DCHCD','FBGBE','IFKEA'], {A: 'immersiveengineering:heavy_engineering',B: 'thermal:device_tree_extractor',C: 'immersiveengineering:ethanol_bucket',D: 'thermal:charge_bench',E: 'thermal:enderium_gear',F: 'thermal:lumium_gear',G: 'create:precision_mechanism',H: 'culturaldelights:avocado_crate',I: 'immersiveengineering:light_engineering',J: 'thermal:rf_coil',K: 'thermal:phytogro',L: 'thermal:enderium_glass'})"
+    }
+  ],
+  "thermal:fire_grenade": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 707,
+      "text": "event.remove({output: 'thermal:fire_grenade'})"
+    }
+  ],
+  "thermal:fire_tnt": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 713,
+      "text": "event.remove({output: 'thermal:fire_tnt'})"
+    }
+  ],
+  "thermal:fluid_reservoir": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 666,
+      "text": "event.remove({output: 'thermal:fluid_reservoir'})"
+    }
+  ],
+  "thermal:furnace_1290863471": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 84,
+      "text": "event.remove({ id: 'thermal:furnace_1290863471'}) //remove thermal redstone furnace recipe for p2p meth"
+    }
+  ],
+  "thermal:furnace_492354327": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 696,
+      "text": "event.remove({id: 'thermal:furnace_492354327'})"
+    }
+  ],
+  "thermal:furnace_540456873": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 83,
+      "text": "event.remove({ id: 'thermal:furnace_540456873'}) //remove thermal redstone furnace recipe for meth"
+    }
+  ],
+  "thermal:gunpowder_mushroom_spores": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 704,
+      "text": "event.remove({output: 'thermal:gunpowder_mushroom_spores'})"
+    }
+  ],
+  "thermal:hazmat_fabric": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 262,
+      "text": "event.shaped('thermal:hazmat_fabric', ['AHA','HRH','AHA'], {A: 'minecraft:air', R: 'thermal:cured_rubber', H: 'immersiveengineering:hemp_fiber'})"
+    },
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 703,
+      "text": "event.remove({output: 'thermal:hazmat_fabric'})"
+    }
+  ],
+  "thermal:heavy_oil": [
+    {
+      "file": "server_scripts/FluidTags.js",
+      "line": 4,
+      "text": "onEvent('tags.fluids', event => {event.add('forge:heavy_oil', 'thermal:heavy_oil')})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 232,
+      "text": "event.recipes.immersivepetroleum.distillation({byproducts: [{item: \"thermal:bitumen\", chance: \"0.10\"}], results: [{ fluid: \"thermal:light_oil\", amount: 60}, { fluid: \"thermal:heavy_oil\", amount: 40}], input: { tag: \"forge:crude_oil\", amount: 100}, time: 1, energy: 512})"
+    }
+  ],
+  "thermal:ice_charge/obsidian_from_lava_bucket": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 697,
+      "text": "event.remove({id: 'thermal:ice_charge/obsidian_from_lava_bucket'})"
+    }
+  ],
+  "thermal:ice_grenade": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 708,
+      "text": "event.remove({output: 'thermal:ice_grenade'})"
+    }
+  ],
+  "thermal:ice_tnt": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 714,
+      "text": "event.remove({output: 'thermal:ice_tnt'})"
+    }
+  ],
+  "thermal:invar_ingot": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 180,
+      "text": "event.custom({\"type\": \"create:pressing\",\"ingredients\": [{\"item\": \"thermal:invar_ingot\"}],\"results\": [{\"item\": \"thermal:invar_plate\"}]})"
+    }
+  ],
+  "thermal:invar_plate": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 180,
+      "text": "event.custom({\"type\": \"create:pressing\",\"ingredients\": [{\"item\": \"thermal:invar_ingot\"}],\"results\": [{\"item\": \"thermal:invar_plate\"}]})"
+    }
+  ],
+  "thermal:latex": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 187,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:oak_log\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 188,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:jungle_log\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 189,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:birch_log\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 190,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:acacia_log\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 125}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 191,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:spruce_log\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 192,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:dark_oak_log\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 193,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:warped_stem\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 194,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:crimson_stem\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 195,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:stripped_oak_log\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 196,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:stripped_jungle_log\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 197,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:stripped_birch_log\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 198,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:stripped_acacia_log\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 125}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 199,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:stripped_spruce_log\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 200,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:stripped_dark_oak_log\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 201,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:stripped_warped_stem\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 202,
+      "text": "event.custom({\"type\": \"create:compacting\",\"ingredients\": [{\"item\": \"minecraft:stripped_crimson_stem\"}],\"results\": [{\"fluid\": \"thermal:latex\", \"amount\": 25}]})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 271,
+      "text": "event.custom({\"type\": \"thermal:chiller\",\"ingredients\": [{\"fluid\": \"thermal:latex\",\"amount\": 1000}],\"result\": [{\"item\": \"thermal:rubber\",\"count\": 4}],\"energy\": 16000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 275,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:oak_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 276,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:spruce_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 277,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:birch_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 278,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:dark_oak_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 279,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:jungle_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 280,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:acacia_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 250}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 281,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:crimson_stem\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 282,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:warped_stem\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 283,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_oak_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 286,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_spruce_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 287,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_birch_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 288,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_dark_oak_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 289,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_jungle_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 290,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_acacia_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 250}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 291,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_crimson_stem\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 292,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_warped_stem\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    }
+  ],
+  "thermal:lead_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 28,
+      "text": "'thermal:lead_ore', 'thermal:deepslate_lead_ore',"
+    }
+  ],
+  "thermal:light_oil": [
+    {
+      "file": "server_scripts/FluidTags.js",
+      "line": 3,
+      "text": "onEvent('tags.fluids', event => {event.add('forge:light_oil', 'thermal:light_oil')})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 232,
+      "text": "event.recipes.immersivepetroleum.distillation({byproducts: [{item: \"thermal:bitumen\", chance: \"0.10\"}], results: [{ fluid: \"thermal:light_oil\", amount: 60}, { fluid: \"thermal:heavy_oil\", amount: 40}], input: { tag: \"forge:crude_oil\", amount: 100}, time: 1, energy: 512})"
+    }
+  ],
+  "thermal:lumium_gear": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 274,
+      "text": "event.recipes.createMechanicalCrafting('thermal:machine_insolator', ['AEKFI','ELJLF','DCHCD','FBGBE','IFKEA'], {A: 'immersiveengineering:heavy_engineering',B: 'thermal:device_tree_extractor',C: 'immersiveengineering:ethanol_bucket',D: 'thermal:charge_bench',E: 'thermal:enderium_gear',F: 'thermal:lumium_gear',G: 'create:precision_mechanism',H: 'culturaldelights:avocado_crate',I: 'immersiveengineering:light_engineering',J: 'thermal:rf_coil',K: 'thermal:phytogro',L: 'thermal:enderium_glass'})"
+    }
+  ],
+  "thermal:machine_insolator": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 274,
+      "text": "event.recipes.createMechanicalCrafting('thermal:machine_insolator', ['AEKFI','ELJLF','DCHCD','FBGBE','IFKEA'], {A: 'immersiveengineering:heavy_engineering',B: 'thermal:device_tree_extractor',C: 'immersiveengineering:ethanol_bucket',D: 'thermal:charge_bench',E: 'thermal:enderium_gear',F: 'thermal:lumium_gear',G: 'create:precision_mechanism',H: 'culturaldelights:avocado_crate',I: 'immersiveengineering:light_engineering',J: 'thermal:rf_coil',K: 'thermal:phytogro',L: 'thermal:enderium_glass'})"
+    },
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 726,
+      "text": "event.remove({output: 'thermal:machine_insolator'})"
+    }
+  ],
+  "thermal:machines/centrifuge/centrifuge_gunpowder_mushroom_spores": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 695,
+      "text": "event.remove({id: 'thermal:machines/centrifuge/centrifuge_gunpowder_mushroom_spores'})"
+    }
+  ],
+  "thermal:machines/centrifuge/centrifuge_poppy": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 667,
+      "text": "event.remove({id: 'thermal:machines/centrifuge/centrifuge_poppy'})"
+    }
+  ],
+  "thermal:machines/chiller/chiller_lava_to_obsidian": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 682,
+      "text": "event.remove({id: 'thermal:machines/chiller/chiller_lava_to_obsidian'})"
+    }
+  ],
+  "thermal:machines/crucible/crucible_netherrack_to_lava": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 668,
+      "text": "event.remove({id: 'thermal:machines/crucible/crucible_netherrack_to_lava'})"
+    }
+  ],
+  "thermal:machines/crystallizer/crystallizer_amethyst_cluster": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 683,
+      "text": "event.remove({id: 'thermal:machines/crystallizer/crystallizer_amethyst_cluster'})"
+    }
+  ],
+  "thermal:machines/crystallizer/crystallizer_sulfur": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 733,
+      "text": "event.remove({id: 'thermal:machines/crystallizer/crystallizer_sulfur'})"
+    }
+  ],
+  "thermal:machines/insolator/insolator_acacia_sapling": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 673,
+      "text": "event.remove({id: 'thermal:machines/insolator/insolator_acacia_sapling'})"
+    }
+  ],
+  "thermal:machines/insolator/insolator_glowstone_mushroom": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 677,
+      "text": "event.remove({id: 'thermal:machines/insolator/insolator_glowstone_mushroom'})"
+    }
+  ],
+  "thermal:machines/insolator/insolator_gunpowder_mushroom": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 678,
+      "text": "event.remove({id: 'thermal:machines/insolator/insolator_gunpowder_mushroom'})"
+    }
+  ],
+  "thermal:machines/insolator/insolator_poppy": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 674,
+      "text": "event.remove({id: 'thermal:machines/insolator/insolator_poppy'})"
+    }
+  ],
+  "thermal:machines/insolator/insolator_redstone_mushroom": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 676,
+      "text": "event.remove({id: 'thermal:machines/insolator/insolator_redstone_mushroom'})"
+    }
+  ],
+  "thermal:machines/insolator/insolator_vine": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 675,
+      "text": "event.remove({id: 'thermal:machines/insolator/insolator_vine'})"
+    }
+  ],
+  "thermal:machines/press/press_dandelion_to_latex": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 680,
+      "text": "event.remove({id: 'thermal:machines/press/press_dandelion_to_latex'})"
+    }
+  ],
+  "thermal:machines/press/press_vine_to_latex": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 679,
+      "text": "event.remove({id: 'thermal:machines/press/press_vine_to_latex'})"
+    }
+  ],
+  "thermal:machines/pulverizer/pulverizer_blaze_rod": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 732,
+      "text": "event.remove({id: 'thermal:machines/pulverizer/pulverizer_blaze_rod'})"
+    }
+  ],
+  "thermal:machines/pyrolyzer/pyrolyzer_bitumen": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 672,
+      "text": "event.remove({id: 'thermal:machines/pyrolyzer/pyrolyzer_bitumen'})"
+    }
+  ],
+  "thermal:machines/refinery/refinery_crude_oil": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 671,
+      "text": "event.remove({id: 'thermal:machines/refinery/refinery_crude_oil'})"
+    }
+  ],
+  "thermal:machines/refinery/refinery_heavy_oil": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 670,
+      "text": "event.remove({id: 'thermal:machines/refinery/refinery_heavy_oil'})"
+    }
+  ],
+  "thermal:machines/refinery/refinery_light_oil": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 669,
+      "text": "event.remove({id: 'thermal:machines/refinery/refinery_light_oil'})"
+    }
+  ],
+  "thermal:machines/smelter/smelter_alloy_steel": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 681,
+      "text": "event.remove({id: 'thermal:machines/smelter/smelter_alloy_steel'})"
+    }
+  ],
+  "thermal:mycelium_crafting": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 734,
+      "text": "event.remove({id: 'thermal:mycelium_crafting'})"
+    }
+  ],
+  "thermal:nickel_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 30,
+      "text": "'thermal:nickel_ore', 'thermal:deepslate_nickel_ore',"
+    }
+  ],
+  "thermal:niter_dust": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 133,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"item\": \"thermal:sulfur_dust\", \"count\": 1},{\"item\": \"thermal:niter_dust\", \"count\": 1},{\"fluid\": \"create:potion\", \"amount\": 250, \"nbt\":{\"Potion\": \"minecraft:thick\"}}],\"results\": [{\"fluid\": \"calemicrime:ammonium_sulfate_solution\"}],\"heatRequirement\": \"heated\"})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 227,
+      "text": "event.shapeless('immersiveengineering:dust_saltpeter', ['thermal:niter_dust', 'thermal:phytogro'])"
+    }
+  ],
+  "thermal:niter_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 25,
+      "text": "'thermal:niter_ore', 'thermal:deepslate_niter_ore',"
+    }
+  ],
+  "thermal:oil_red_sand": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 33,
+      "text": "'thermal:oil_sand', 'thermal:oil_red_sand'];"
+    }
+  ],
+  "thermal:oil_sand": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 33,
+      "text": "'thermal:oil_sand', 'thermal:oil_red_sand'];"
+    }
+  ],
+  "thermal:phyto_grenade": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 712,
+      "text": "event.remove({output: 'thermal:phyto_grenade'})"
+    }
+  ],
+  "thermal:phyto_tnt": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 718,
+      "text": "event.remove({output: 'thermal:phyto_tnt'})"
+    }
+  ],
+  "thermal:phytogro": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 157,
+      "text": "event.custom({\"type\": \"create:crushing\",\"ingredients\": [{\"item\": \"minecraft:bone\"}],\"results\": [{\"item\": \"minecraft:white_dye\",\"count\": 3},{\"item\": \"thermal:phytogro\",\"count\": 1,\"chance\": 0.05}],\"processingTime\": 100})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 224,
+      "text": "event.shapeless('farmersdelight:organic_compost', ['minecraft:dirt', 'minecraft:rotten_flesh', 'minecraft:rotten_flesh', 'farmersdelight:straw', 'farmersdelight:straw', 'thermal:phytogro', 'thermal:phytogro', 'thermal:phytogro', 'thermal:phytogro'])"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 225,
+      "text": "event.shapeless('farmersdelight:organic_compost', ['minecraft:dirt', 'farmersdelight:straw', 'farmersdelight:straw', 'farmersdelight:tree_bark', 'farmersdelight:tree_bark', 'farmersdelight:tree_bark', 'farmersdelight:tree_bark', 'thermal:phytogro', 'thermal:phytogro'])"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 227,
+      "text": "event.shapeless('immersiveengineering:dust_saltpeter', ['thermal:niter_dust', 'thermal:phytogro'])"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 251,
+      "text": "event.shaped('supplementaries:planter', ['BPB','BDB','BBB'], {B: 'minecraft:brick', D: 'minecraft:dirt', P: 'thermal:phytogro'})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 259,
+      "text": "event.shapeless('8x thermal:phytogro', ['#forge:sand', 'thermal:apatite_dust', 'thermal:apatite_dust', 'minecraft:charcoal'])"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 274,
+      "text": "event.recipes.createMechanicalCrafting('thermal:machine_insolator', ['AEKFI','ELJLF','DCHCD','FBGBE','IFKEA'], {A: 'immersiveengineering:heavy_engineering',B: 'thermal:device_tree_extractor',C: 'immersiveengineering:ethanol_bucket',D: 'thermal:charge_bench',E: 'thermal:enderium_gear',F: 'thermal:lumium_gear',G: 'create:precision_mechanism',H: 'culturaldelights:avocado_crate',I: 'immersiveengineering:light_engineering',J: 'thermal:rf_coil',K: 'thermal:phytogro',L: 'thermal:enderium_glass'})"
+    }
+  ],
+  "thermal:phytogro_2": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 729,
+      "text": "event.remove({id: 'thermal:phytogro_2'})"
+    }
+  ],
+  "thermal:phytogro_4": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 730,
+      "text": "event.remove({id: 'thermal:phytogro_4'})"
+    }
+  ],
+  "thermal:phytogro_8": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 731,
+      "text": "event.remove({id: 'thermal:phytogro_8'})"
+    }
+  ],
+  "thermal:phytosoil": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 720,
+      "text": "event.remove({output: 'thermal:phytosoil'})"
+    }
+  ],
+  "thermal:potion_infuser": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 728,
+      "text": "event.remove({output: 'thermal:potion_infuser'})"
+    }
+  ],
+  "thermal:press": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 275,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:oak_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 276,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:spruce_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 277,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:birch_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 278,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:dark_oak_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 279,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:jungle_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 280,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:acacia_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 250}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 281,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:crimson_stem\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 282,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:warped_stem\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 283,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_oak_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 284,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"create:zinc_ingot\"}],\"result\": [{\"item\": \"createaddition:zinc_sheet\",\"count\": 1}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 285,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"create:brass_ingot\"}],\"result\": [{\"item\": \"create:brass_sheet\",\"count\": 1}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 286,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_spruce_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 287,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_birch_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 288,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_dark_oak_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 289,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_jungle_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 290,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_acacia_log\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 250}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 291,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_crimson_stem\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 292,
+      "text": "event.custom({\"type\": \"thermal:press\",\"ingredients\": [{\"item\": \"minecraft:stripped_warped_stem\"}],\"result\": [{\"fluid\": \"thermal:latex\",\"amount\": 50}],\"energy\": 4000})"
+    }
+  ],
+  "thermal:pulverizer": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 264,
+      "text": "event.custom({\"type\": \"thermal:pulverizer\",\"ingredient\": {\"value\": [{\"item\": \"minecraft:coal\"}],\"count\": 1},\"result\": [{\"item\": \"lazierae2:coal_dust\",\"count\": 1}],\"experience\": 0.1})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 265,
+      "text": "event.custom({\"type\": \"thermal:pulverizer\",\"ingredient\": {\"value\": [{\"item\": \"minecraft:blaze_rod\"}],\"count\": 1},\"result\": [{\"item\": \"minecraft:blaze_powder\",\"count\": 3}],\"experience\": 0.1})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 266,
+      "text": "event.custom({\"type\": \"thermal:pulverizer\",\"ingredient\": {\"value\": [{\"tag\": \"forge:coal_coke\"}],\"count\": 1},\"result\": [{\"item\": \"immersiveengineering:dust_coke\",\"count\": 1}],\"experience\": 0.1})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 267,
+      "text": "event.custom({\"type\": \"thermal:pulverizer\",\"ingredient\": {\"value\": [{\"item\": \"create:raw_zinc\"}],\"count\": 1},\"result\": [{\"item\": \"create:crushed_raw_zinc\",\"count\": 1}],\"experience\": 0.1})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 268,
+      "text": "event.custom({\"type\": \"thermal:pulverizer\",\"ingredient\": {\"value\": [{\"item\": \"ashleyscrimeadditions:opium_crystal\"}],\"count\": 1},\"result\": [{\"item\": \"ashleyscrimeadditions:powdered_opium\",\"count\": 1}],\"experience\": 0.1})"
+    }
+  ],
+  "thermal:redstone": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 297,
+      "text": "event.custom({\"type\": \"tconstruct:melting\",\"ingredient\": {\"item\": \"minecraft:redstone\"},\"result\": {\"fluid\": \"thermal:redstone\",\"amount\": 100},\"temperature\": 850,\"time\": 160})"
+    }
+  ],
+  "thermal:redstone_grenade": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 711,
+      "text": "event.remove({output: 'thermal:redstone_grenade'})"
+    }
+  ],
+  "thermal:redstone_tnt": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 717,
+      "text": "event.remove({output: 'thermal:redstone_tnt'})"
+    }
+  ],
+  "thermal:refined_fuel": [
+    {
+      "file": "server_scripts/FluidTags.js",
+      "line": 2,
+      "text": "onEvent('tags.fluids', event => {event.add('forge:refined_fuel', 'thermal:refined_fuel')})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 235,
+      "text": "event.recipes.immersivepetroleum.hydrotreater({time: 5, energy: 1024, result: { fluid: \"thermal:refined_fuel\", amount: 25, }, input: { tag: \"forge:light_oil\", amount: 25}, secondary_input: { tag: \"forge:ethanol\", amount: 100}})"
+    }
+  ],
+  "thermal:rf_coil": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 260,
+      "text": "event.shaped('thermal:dynamo_lapidary', ['ARA','NFN','GLG'], {R: 'thermal:rf_coil', N: 'minecraft:netherite_ingot', F: 'ae2:cell_component_4k', A: 'minecraft:air', L: 'minecraft:redstone', G: 'thermal:enderium_gear'})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 261,
+      "text": "event.shaped('thermal:dynamo_gourmand', ['ARA','ICI','ULU'], {R: 'thermal:rf_coil', I: 'minecraft:iron_ingot', C: 'thermal:copper_gear', A: 'minecraft:air', L: 'minecraft:redstone', U: '#forge:ingots/uranium'})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 274,
+      "text": "event.recipes.createMechanicalCrafting('thermal:machine_insolator', ['AEKFI','ELJLF','DCHCD','FBGBE','IFKEA'], {A: 'immersiveengineering:heavy_engineering',B: 'thermal:device_tree_extractor',C: 'immersiveengineering:ethanol_bucket',D: 'thermal:charge_bench',E: 'thermal:enderium_gear',F: 'thermal:lumium_gear',G: 'create:precision_mechanism',H: 'culturaldelights:avocado_crate',I: 'immersiveengineering:light_engineering',J: 'thermal:rf_coil',K: 'thermal:phytogro',L: 'thermal:enderium_glass'})"
+    }
+  ],
+  "thermal:rose_gold_dust": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 164,
+      "text": "event.custom({\"type\": \"create:crushing\",\"ingredients\": [{\"tag\": \"forge:ingots/rose_gold\"}],\"results\": [{\"item\": \"thermal:rose_gold_dust\",\"count\": 1}],\"processingTime\": 200})"
+    }
+  ],
+  "thermal:rubber": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 254,
+      "text": "event.shapeless('nifty:rubber_raw', ['thermal:rubber'])"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 271,
+      "text": "event.custom({\"type\": \"thermal:chiller\",\"ingredients\": [{\"fluid\": \"thermal:latex\",\"amount\": 1000}],\"result\": [{\"item\": \"thermal:rubber\",\"count\": 4}],\"energy\": 16000})"
+    }
+  ],
+  "thermal:rubber_3": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 700,
+      "text": "event.remove({id: 'thermal:rubber_3'})"
+    }
+  ],
+  "thermal:rubber_from_dandelion": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 699,
+      "text": "event.remove({id: 'thermal:rubber_from_dandelion'})"
+    }
+  ],
+  "thermal:rubber_from_vine": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 698,
+      "text": "event.remove({id: 'thermal:rubber_from_vine'})"
+    }
+  ],
+  "thermal:signalum_ingot": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 249,
+      "text": "event.shaped('sophisticatedbackpacks:crafting_upgrade', ['ACA','IUI','ASA'], {A: 'minecraft:air', C: 'minecraft:crafting_table', U: 'sophisticatedbackpacks:upgrade_base', S: 'thermal:signalum_ingot', I: 'minecraft:iron_ingot'})"
+    }
+  ],
+  "thermal:silver_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 29,
+      "text": "'thermal:silver_ore', 'thermal:deepslate_silver_ore',"
+    }
+  ],
+  "thermal:smelting/gunpowder_from_spores_smelting": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 694,
+      "text": "event.remove({id: 'thermal:smelting/gunpowder_from_spores_smelting'})"
+    }
+  ],
+  "thermal:steel_ingot": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 723,
+      "text": "event.remove({output: 'thermal:steel_ingot'})"
+    }
+  ],
+  "thermal:sulfur": [
+    {
+      "file": "data/thermal/loot_tables/blocks/sulfur_ore.json",
+      "line": 46,
+      "text": "\"name\": \"thermal:sulfur\""
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 273,
+      "text": "event.custom({\"type\": \"thermal:crystallizer\",\"ingredients\": [{\"fluid\": \"minecraft:water\",\"amount\": 500},{\"item\": \"thermal:sulfur_dust\", \"count\": 1}],\"result\": [{\"item\": \"thermal:sulfur\"}]})"
+    }
+  ],
+  "thermal:sulfur_dust": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 7,
+      "text": "event.shapeless('minecraft:blaze_powder', ['create:powdered_obsidian', 'minecraft:gunpowder', 'thermal:sulfur_dust'])"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 133,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"item\": \"thermal:sulfur_dust\", \"count\": 1},{\"item\": \"thermal:niter_dust\", \"count\": 1},{\"fluid\": \"create:potion\", \"amount\": 250, \"nbt\":{\"Potion\": \"minecraft:thick\"}}],\"results\": [{\"fluid\": \"calemicrime:ammonium_sulfate_solution\"}],\"heatRequirement\": \"heated\"})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 273,
+      "text": "event.custom({\"type\": \"thermal:crystallizer\",\"ingredients\": [{\"fluid\": \"minecraft:water\",\"amount\": 500},{\"item\": \"thermal:sulfur_dust\", \"count\": 1}],\"result\": [{\"item\": \"thermal:sulfur\"}]})"
+    }
+  ],
+  "thermal:sulfur_ore": [
+    {
+      "file": "data/thermal/loot_tables/blocks/sulfur_ore.json",
+      "line": 28,
+      "text": "\"name\": \"thermal:sulfur_ore\""
+    },
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 26,
+      "text": "'thermal:sulfur_ore', 'thermal:deepslate_sulfur_ore',"
+    }
+  ],
+  "thermal:tar": [
+    {
+      "file": "server_scripts/ItemTags.js",
+      "line": 4,
+      "text": "event.add('forge:slimeballs', 'thermal:tar')"
+    }
+  ],
+  "thermal:tar_block": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 150,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"fluid\": \"ashleyscrimeadditions:hydrochloric_acid_fluid\", \"amount\": 1000}, {\"item\": \"calemicrime:psilocybin_mushroom\", \"count\": 1}, {\"item\": \"thermal:tar_block\", \"count\": 1}, {\"item\": \"calemicrime:heroin\", \"count\": 1}], \"results\": [{\"item\": \"calemicrime:black_tar_heroin\"}], \"heatRequirement\": \"superheated\"})"
+    }
+  ],
+  "thermal:tea": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 132,
+      "text": "event.custom({\"type\": \"create:mixing\",\"ingredients\": [{\"item\": \"thermal:tea\", \"count\": 1},{\"fluid\": \"minecraft:water\", \"amount\": 250},{\"fluidTag\": \"forge:milk\", \"amount\": 250,}],\"results\": [{\"fluid\": \"create:tea\", \"amount\": 500}],\"heatRequirement\": \"heated\"})"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 219,
+      "text": "event.shapeless('thermal:tea', ['delightful:green_tea_leaf'])"
+    },
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 220,
+      "text": "event.shapeless('delightful:green_tea_leaf', ['thermal:tea'])"
+    }
+  ],
+  "thermal:tin_ore": [
+    {
+      "file": "server_scripts/CaveSystemBreaking.js",
+      "line": 27,
+      "text": "'thermal:tin_ore', 'thermal:deepslate_tin_ore',"
+    }
+  ],
+  "thermal:tools/guidebook": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 665,
+      "text": "event.remove({id: 'thermal:tools/guidebook'})"
+    }
+  ],
+  "thermal:watering_can": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 722,
+      "text": "event.remove({output: 'thermal:watering_can'})"
+    }
+  ],
+  "thermal:wrench": [
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 702,
+      "text": "event.remove({output: 'thermal:wrench'})"
+    }
+  ],
+  "thermal:xp_crystal": [
+    {
+      "file": "server_scripts/RecipeAddition.js",
+      "line": 253,
+      "text": "event.shaped('thermal:xp_crystal', ['ALA','ECE','ALA'], {A: 'minecraft:air', L: 'minecraft:lapis_lazuli', E: 'minecraft:emerald', C: 'create:experience_nugget'})"
+    },
+    {
+      "file": "server_scripts/RemoveRecipes.js",
+      "line": 727,
+      "text": "event.remove({output: 'thermal:xp_crystal'})"
+    }
+  ]
+}
